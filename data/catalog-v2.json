@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-28T11:56:56.548Z",
-  "sourceCommit": "27a32e19fa46f3624506e408e1ff701fb7fd3c79c3acdc458d19b33d8f85ae61",
+  "updatedAt": "2026-11-28T20:16:09.106Z",
+  "sourceCommit": "f8fe4af9c88986d181a50398e12563da6d93969492224274fa147a0b55bfca31",
   "source": {
     "repository": "Ericwong5021/deepseek-plugin-store",
     "registry": "registry/plugins",
@@ -419,7 +419,7 @@
       }
     ],
     "rankings": {
-      "generatedAt": "2026-11-28T11:56:56.548Z",
+      "generatedAt": "2026-11-28T20:16:09.106Z",
       "eligibleCount": 575,
       "popular": {
         "method": "current-github-stars",
@@ -665,8 +665,8 @@
           "zhenyu98-dsh-context-doctor",
           "anionex-dsh-turn-rewind",
           "perrylink-dsh-doublecheck",
-          "nagi-ovo-dsh-ads",
           "stardustlc666-dsh-email",
+          "nagi-ovo-dsh-ads",
           "xiaoyuyu6420-dsh-backup",
           "anweat-dsh-web-search-pro",
           "perrylink-dsh-github",
@@ -767,8 +767,8 @@
           "zhenyu98-dsh-context-doctor": 46,
           "anionex-dsh-turn-rewind": 45,
           "perrylink-dsh-doublecheck": 39,
-          "nagi-ovo-dsh-ads": 38,
           "stardustlc666-dsh-email": 38,
+          "nagi-ovo-dsh-ads": 36,
           "xiaoyuyu6420-dsh-backup": 34,
           "anweat-dsh-web-search-pro": 30,
           "perrylink-dsh-github": 29,
@@ -926,13 +926,13 @@
             "from": "2026-09-08T18:45:35.146Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
-          "nagi-ovo-dsh-ads": {
-            "from": "2026-10-28T06:53:39.503Z",
-            "to": "2026-11-27T20:01:01.069Z"
-          },
           "stardustlc666-dsh-email": {
             "from": "2026-09-08T18:45:35.146Z",
             "to": "2026-11-26T19:06:59.570Z"
+          },
+          "nagi-ovo-dsh-ads": {
+            "from": "2026-10-29T13:14:12.996Z",
+            "to": "2026-11-28T20:16:09.106Z"
           },
           "xiaoyuyu6420-dsh-backup": {
             "from": "2026-09-08T18:45:35.146Z",
@@ -24153,17 +24153,13 @@
       "observations": {
         "repository": "ccch1mneyyy/dsh-TUI",
         "github": {
-          "stars": 8374,
+          "stars": 8386,
           "license": "MIT",
           "archived": false,
-          "lastPushAt": "2026-11-28T11:29:16Z",
+          "lastPushAt": "2026-11-28T17:40:23Z",
           "latestReleaseAt": "2026-11-01T03:37:37Z",
-          "capturedAt": "2026-11-28T11:56:56.548Z",
+          "capturedAt": "2026-11-28T20:16:09.106Z",
           "starHistory": [
-            {
-              "capturedAt": "2026-10-29T13:14:12.996Z",
-              "stars": 6171
-            },
             {
               "capturedAt": "2026-10-29T23:20:45.121Z",
               "stars": 6192
@@ -24519,6 +24515,10 @@
             {
               "capturedAt": "2026-11-28T11:56:56.548Z",
               "stars": 8374
+            },
+            {
+              "capturedAt": "2026-11-28T20:16:09.106Z",
+              "stars": 8386
             }
           ]
         },
@@ -24537,7 +24537,7 @@
             "github-topic"
           ],
           "firstSeenAt": "2026-08-14T00:00:00Z",
-          "lastSeenAt": "2026-11-28T11:56:56.548Z"
+          "lastSeenAt": "2026-11-28T20:16:09.106Z"
         },
         "failures": [],
         "lastSuccessfulAt": "2026-11-03T02:56:42.794Z"
@@ -93054,17 +93054,13 @@
       "observations": {
         "repository": "Nagi-ovo/dsh-ads",
         "github": {
-          "stars": 737,
+          "stars": 738,
           "license": "BSD-3-Clause",
           "archived": false,
           "lastPushAt": "2026-11-15T23:07:58Z",
           "latestReleaseAt": null,
-          "capturedAt": "2026-11-27T20:01:01.069Z",
+          "capturedAt": "2026-11-28T20:16:09.106Z",
           "starHistory": [
-            {
-              "capturedAt": "2026-10-01T06:05:40.007Z",
-              "stars": 642
-            },
             {
               "capturedAt": "2026-10-01T19:36:08.798Z",
               "stars": 643
@@ -93420,6 +93416,10 @@
             {
               "capturedAt": "2026-11-27T20:01:01.069Z",
               "stars": 737
+            },
+            {
+              "capturedAt": "2026-11-28T20:16:09.106Z",
+              "stars": 738
             }
           ]
         },
@@ -93438,7 +93438,7 @@
             "github-topic"
           ],
           "firstSeenAt": "2026-08-13T00:00:00Z",
-          "lastSeenAt": "2026-11-27T20:01:01.069Z"
+          "lastSeenAt": "2026-11-28T20:16:09.106Z"
         },
         "failures": [],
         "lastSuccessfulAt": "2026-11-02T20:49:57.945Z"
@@ -97685,17 +97685,13 @@
       "observations": {
         "repository": "omdsh-dev/DSH-better-sidebar",
         "github": {
-          "stars": 5366,
+          "stars": 5370,
           "license": "MIT",
           "archived": false,
-          "lastPushAt": "2026-11-27T13:45:45Z",
+          "lastPushAt": "2026-11-28T16:30:30Z",
           "latestReleaseAt": "2026-10-27T15:08:45Z",
-          "capturedAt": "2026-11-28T11:56:56.548Z",
+          "capturedAt": "2026-11-28T20:16:09.106Z",
           "starHistory": [
-            {
-              "capturedAt": "2026-10-28T19:38:00.972Z",
-              "stars": 4693
-            },
             {
               "capturedAt": "2026-10-29T00:02:58.371Z",
               "stars": 4695
@@ -98051,6 +98047,10 @@
             {
               "capturedAt": "2026-11-28T11:56:56.548Z",
               "stars": 5366
+            },
+            {
+              "capturedAt": "2026-11-28T20:16:09.106Z",
+              "stars": 5370
             }
           ]
         },
@@ -98069,7 +98069,7 @@
             "github-topic"
           ],
           "firstSeenAt": "2026-08-13T00:00:00Z",
-          "lastSeenAt": "2026-11-28T11:56:56.548Z"
+          "lastSeenAt": "2026-11-28T20:16:09.106Z"
         },
         "failures": [],
         "lastSuccessfulAt": "2026-11-03T02:56:42.794Z"
@@ -126013,17 +126013,13 @@
       "observations": {
         "repository": "Small-tailqwq/dsh-deep-whale",
         "github": {
-          "stars": 3156,
+          "stars": 3155,
           "license": "NOASSERTION",
           "archived": false,
           "lastPushAt": "2026-11-27T15:29:29Z",
           "latestReleaseAt": "2026-10-20T14:56:21Z",
-          "capturedAt": "2026-11-27T20:01:01.069Z",
+          "capturedAt": "2026-11-28T20:16:09.106Z",
           "starHistory": [
-            {
-              "capturedAt": "2026-10-23T22:17:47.827Z",
-              "stars": 2818
-            },
             {
               "capturedAt": "2026-10-24T05:58:37.553Z",
               "stars": 2821
@@ -126379,6 +126375,10 @@
             {
               "capturedAt": "2026-11-27T20:01:01.069Z",
               "stars": 3156
+            },
+            {
+              "capturedAt": "2026-11-28T20:16:09.106Z",
+              "stars": 3155
             }
           ]
         },
@@ -126397,7 +126397,7 @@
             "github-topic"
           ],
           "firstSeenAt": "2026-08-14T00:00:00Z",
-          "lastSeenAt": "2026-11-27T20:01:01.069Z"
+          "lastSeenAt": "2026-11-28T20:16:09.106Z"
         },
         "failures": [],
         "lastSuccessfulAt": "2026-11-03T02:56:42.794Z"
@@ -167824,9 +167824,9 @@
   ],
   "candidateSummary": {
     "total": 37155,
-    "checked": 33873,
-    "unchecked": 3282,
-    "admissionReady": 28017,
+    "checked": 34106,
+    "unchecked": 3049,
+    "admissionReady": 28224,
     "hidden": 37155
   }
 }
