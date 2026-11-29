@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T08:53:37.062Z",
-  "sourceCommit": "482129440dc7b13a7bb88a48a8b68f2a8d89d6974b92d48a8be4a6cba9daea92",
+  "updatedAt": "2026-11-29T17:57:08.017Z",
+  "sourceCommit": "768ee3be6055ddeffc9b0e8b27c0952fb344050925795c8aef6f61c60f944c26",
   "source": {
     "provider": "registry-v2",
     "repository": "Ericwong5021/deepseek-plugin-store",
@@ -393,8 +393,8 @@
       "fullName": "ccch1mneyyy/dsh-TUI",
       "url": "https://github.com/ccch1mneyyy/dsh-TUI",
       "description": "解决DSH 官方尚无终端 TUI 痛点的补位之作，献给偏爱cli的各位极客：Claude Code 风格全屏交互终端插件——像素鲸鱼顶栏、实时工作状态行、思考流式展开、双击 Esc 回滚、上下文进度条 + TPS 仪表。npm 一键安装。",
-      "stars": 8404,
-      "pushedAt": "2026-11-29T08:46:58Z",
+      "stars": 8422,
+      "pushedAt": "2026-11-29T17:33:50Z",
       "license": "MIT",
       "archived": false,
       "isPlugin": true,
@@ -427,11 +427,11 @@
         "topic": "dsh-plugin"
       },
       "github": {
-        "stars": 8404,
+        "stars": 8422,
         "license": "MIT",
-        "lastPushAt": "2026-11-29T08:46:58Z",
+        "lastPushAt": "2026-11-29T17:33:50Z",
         "archived": false,
-        "capturedAt": "2026-11-29T08:53:37.062Z"
+        "capturedAt": "2026-11-29T17:57:08.017Z"
       },
       "compatibility": {
         "manifestFound": true,
@@ -592,8 +592,8 @@
       "fullName": "omdsh-dev/DSH-better-sidebar",
       "url": "https://github.com/omdsh-dev/DSH-better-sidebar",
       "description": "一个侧边栏的完整工作台，支持三方拓展注册新Tab页面，内置文件渲染编辑/终端/Git/子代理",
-      "stars": 5373,
-      "pushedAt": "2026-11-28T16:30:30Z",
+      "stars": 5376,
+      "pushedAt": "2026-11-29T16:42:40Z",
       "license": "MIT",
       "archived": false,
       "isPlugin": true,
@@ -627,11 +627,11 @@
         "topic": "dsh-plugin"
       },
       "github": {
-        "stars": 5373,
+        "stars": 5376,
         "license": "MIT",
-        "lastPushAt": "2026-11-28T16:30:30Z",
+        "lastPushAt": "2026-11-29T16:42:40Z",
         "archived": false,
-        "capturedAt": "2026-11-29T08:53:37.062Z"
+        "capturedAt": "2026-11-29T17:57:08.017Z"
       },
       "compatibility": {
         "manifestFound": true,
@@ -13479,6 +13479,54 @@
       }
     },
     {
+      "fullName": "Small-tailqwq/dsh-deepcel",
+      "url": "https://github.com/Small-tailqwq/dsh-deepcel",
+      "description": "一款模仿 excel 的 dsh 皮肤",
+      "stars": 17,
+      "pushedAt": "2026-10-11T10:53:33Z",
+      "license": "BSD-3-Clause",
+      "archived": false,
+      "isPlugin": true,
+      "npmName": "@smalltailqwq/dsh-client-ui-skin-deepcel",
+      "category": {
+        "id": "editor-picks",
+        "title": "编辑精选 / Editor Picks"
+      },
+      "addedAt": "2026-08-14",
+      "slug": "small-tailqwq-dsh-deepcel",
+      "name": "Small-tailqwq/dsh-deepcel",
+      "summary": "一款模仿 excel 的 dsh 皮肤",
+      "tags": [
+        "theme"
+      ],
+      "repositoryUrl": "https://github.com/Small-tailqwq/dsh-deepcel",
+      "installSpec": "github:Small-tailqwq/dsh-deepcel",
+      "author": "Small-tailqwq",
+      "featured": true,
+      "status": "active",
+      "source": {
+        "type": "editor-pick",
+        "origins": [
+          "editor-pick",
+          "github-topic"
+        ],
+        "file": "data/editor-picks.json",
+        "topic": "dsh-plugin"
+      },
+      "github": {
+        "stars": 17,
+        "license": "BSD-3-Clause",
+        "lastPushAt": "2026-10-11T10:53:33Z",
+        "archived": false,
+        "capturedAt": "2026-11-29T17:57:08.017Z"
+      },
+      "compatibility": {
+        "manifestFound": true,
+        "manifestPath": "package.json:dsh.bundle",
+        "checkedAt": "2026-10-14T13:48:10.384Z"
+      }
+    },
+    {
       "fullName": "Xilin3/dsh-prompt-persona",
       "url": "https://github.com/Xilin3/dsh-prompt-persona",
       "description": "DSH plugin: edit the system prompt (deployment persona) from the Settings page, with live preview.",
@@ -14184,54 +14232,6 @@
         "manifestFound": false,
         "manifestPath": null,
         "checkedAt": "2026-08-14T10:30:21.295Z"
-      }
-    },
-    {
-      "fullName": "Small-tailqwq/dsh-deepcel",
-      "url": "https://github.com/Small-tailqwq/dsh-deepcel",
-      "description": "一款模仿 excel 的 dsh 皮肤",
-      "stars": 16,
-      "pushedAt": "2026-10-11T10:53:33Z",
-      "license": "BSD-3-Clause",
-      "archived": false,
-      "isPlugin": true,
-      "npmName": "@smalltailqwq/dsh-client-ui-skin-deepcel",
-      "category": {
-        "id": "editor-picks",
-        "title": "编辑精选 / Editor Picks"
-      },
-      "addedAt": "2026-08-14",
-      "slug": "small-tailqwq-dsh-deepcel",
-      "name": "Small-tailqwq/dsh-deepcel",
-      "summary": "一款模仿 excel 的 dsh 皮肤",
-      "tags": [
-        "theme"
-      ],
-      "repositoryUrl": "https://github.com/Small-tailqwq/dsh-deepcel",
-      "installSpec": "github:Small-tailqwq/dsh-deepcel",
-      "author": "Small-tailqwq",
-      "featured": true,
-      "status": "active",
-      "source": {
-        "type": "editor-pick",
-        "origins": [
-          "editor-pick",
-          "github-topic"
-        ],
-        "file": "data/editor-picks.json",
-        "topic": "dsh-plugin"
-      },
-      "github": {
-        "stars": 16,
-        "license": "BSD-3-Clause",
-        "lastPushAt": "2026-10-11T10:53:33Z",
-        "archived": false,
-        "capturedAt": "2026-11-26T19:06:59.570Z"
-      },
-      "compatibility": {
-        "manifestFound": true,
-        "manifestPath": "package.json:dsh.bundle",
-        "checkedAt": "2026-10-14T13:48:10.384Z"
       }
     },
     {
