@@ -1,81 +1,81 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-11-29T01:23:57.042Z",
+  "checkedAt": "2026-11-29T08:54:54.056Z",
   "status": "partial",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/README.md",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "ok"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/README.zh.md",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "ok"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/index.html",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "failed"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/zh/index.html",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "failed"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/sitemap.xml",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "failed"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/feed.xml",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "failed"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/zh/feed.xml",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "failed"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/plugins.json",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "failed"
     },
     {
       "url": "https://api.github.com/repos/awesome-dsh-plugin/awesome-dsh-plugin",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "ok"
     },
     {
       "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "ok"
     },
     {
       "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pulls?q=is%3Apr+is%3Aopen",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "ok"
     },
     {
       "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/issues?q=is%3Aissue+is%3Aopen",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "ok"
     },
     {
       "url": "https://awesome-dsh-plugin.com/",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "ok"
     },
     {
       "url": "https://awesome-dsh-plugin.com/sitemap.xml",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "ok"
     },
     {
       "url": "https://awesome-dsh-plugin.com/feed.xml",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
       "status": "ok"
     }
   ],
@@ -84,8 +84,8 @@
     "website": "https://awesome-dsh-plugin.com/",
     "repositoryReachable": true,
     "websiteReachable": true,
-    "stars": 25828,
-    "forks": 10059,
+    "stars": 25840,
+    "forks": 10087,
     "commitCount": 23155,
     "openPullRequests": 0,
     "openPullRequestNumbers": [],
@@ -237,77 +237,8 @@
         "kind": "content/data"
       }
     ],
-    "newCommits": [
-      {
-        "sha": "72c0d1253ea3fd60e88217d2719b567844c4e306",
-        "date": "2026-11-29T06:52:12+08:00",
-        "title": "chore: post-merge route disclosure for #19589 (11-29 r3)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/72c0d1253ea3fd60e88217d2719b567844c4e306",
-        "files": [
-          "M\tREADME.md",
-          "M\tREADME.zh.md",
-          "M\tdata/plugins/liaoyuqing__model-failover-manager.yml"
-        ]
-      },
-      {
-        "sha": "0543bd328e84a789e206156083f2e1218cb69967",
-        "date": "2026-11-28T22:51:09Z",
-        "title": "chore: regenerate READMEs from data/plugins",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/0543bd328e84a789e206156083f2e1218cb69967",
-        "files": [
-          "M\tREADME.md",
-          "M\tREADME.zh.md"
-        ]
-      },
-      {
-        "sha": "8cb0f1cc9a805ed6808076c1d3ff3ab5390e1ec4",
-        "date": "2026-11-29T06:50:59+08:00",
-        "title": "Disclose the LAN gateway token and CORS policy in the entry (#19589)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/8cb0f1cc9a805ed6808076c1d3ff3ab5390e1ec4",
-        "files": [
-          "M\tdata/plugins/liaoyuqing__model-failover-manager.yml"
-        ]
-      },
-      {
-        "sha": "d023f62647392fc22124d331cb8a15d7c060afef",
-        "date": "2026-11-29T06:50:55+08:00",
-        "title": "Add zhilincom/dsh-plugin-bulk-update (#19686)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/d023f62647392fc22124d331cb8a15d7c060afef",
-        "files": [
-          "A\tdata/plugins/zhilincom__dsh-plugin-bulk-update.yml"
-        ]
-      }
-    ],
-    "changedFiles": [
-      {
-        "commitSha": "72c0d1253ea3fd60e88217d2719b567844c4e306",
-        "value": "M\tREADME.md"
-      },
-      {
-        "commitSha": "72c0d1253ea3fd60e88217d2719b567844c4e306",
-        "value": "M\tREADME.zh.md"
-      },
-      {
-        "commitSha": "72c0d1253ea3fd60e88217d2719b567844c4e306",
-        "value": "M\tdata/plugins/liaoyuqing__model-failover-manager.yml"
-      },
-      {
-        "commitSha": "0543bd328e84a789e206156083f2e1218cb69967",
-        "value": "M\tREADME.md"
-      },
-      {
-        "commitSha": "0543bd328e84a789e206156083f2e1218cb69967",
-        "value": "M\tREADME.zh.md"
-      },
-      {
-        "commitSha": "8cb0f1cc9a805ed6808076c1d3ff3ab5390e1ec4",
-        "value": "M\tdata/plugins/liaoyuqing__model-failover-manager.yml"
-      },
-      {
-        "commitSha": "d023f62647392fc22124d331cb8a15d7c060afef",
-        "value": "A\tdata/plugins/zhilincom__dsh-plugin-bulk-update.yml"
-      }
-    ],
+    "newCommits": [],
+    "changedFiles": [],
     "historyRewritten": false,
     "recoveredFromHistory": false,
     "recoveryCompletedAt": "2026-08-14T05:57:52.118Z",
@@ -272126,12 +272057,12 @@
         ]
       }
     ],
-    "contentFingerprint": "b2feb5867b48d0517474b26b4ed386a5883f4f256640c73c0922bfcecd965384",
-    "websiteFingerprint": "26f74d72a1d2c7305337c3a09038e168c5bfeceaecbf17c64a2dc385d37923f8",
+    "contentFingerprint": "a61391173f8c19caeacee3a5fd1d9f1a2478ee9f70339f00c68a6a5b92e70748",
+    "websiteFingerprint": "b7427ddc1bcab736e78854d4946ea29e8ebe920dda5aee62ec44044c64eafb62",
     "rawFingerprints": {
       "raw:README.md": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/README.md",
-        "checkedAt": "2026-11-29T01:23:57.042Z",
+        "checkedAt": "2026-11-29T08:54:54.056Z",
         "status": "ok",
         "length": 5060322,
         "fingerprint": "78a63cba68cb93ce8c92cca7f07c244206a3b687f483c1fcbb7875f37b209edb",
@@ -272140,7 +272071,7 @@
       },
       "raw:README.zh.md": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/README.zh.md",
-        "checkedAt": "2026-11-29T01:23:57.042Z",
+        "checkedAt": "2026-11-29T08:54:54.056Z",
         "status": "ok",
         "length": 2721286,
         "fingerprint": "188eef921b5f4fb5cef97c8f5e724d146d0b5061561ec785edc6cb304f1ab927",
@@ -272149,7 +272080,7 @@
       },
       "raw:docs/index.html": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/index.html",
-        "checkedAt": "2026-11-29T01:23:57.042Z",
+        "checkedAt": "2026-11-29T08:54:54.056Z",
         "status": "failed",
         "length": 14,
         "fingerprint": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
@@ -272158,7 +272089,7 @@
       },
       "raw:docs/zh/index.html": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/zh/index.html",
-        "checkedAt": "2026-11-29T01:23:57.042Z",
+        "checkedAt": "2026-11-29T08:54:54.056Z",
         "status": "failed",
         "length": 14,
         "fingerprint": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
@@ -272167,7 +272098,7 @@
       },
       "raw:docs/sitemap.xml": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/sitemap.xml",
-        "checkedAt": "2026-11-29T01:23:57.042Z",
+        "checkedAt": "2026-11-29T08:54:54.056Z",
         "status": "failed",
         "length": 14,
         "fingerprint": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
@@ -272176,7 +272107,7 @@
       },
       "raw:docs/feed.xml": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/feed.xml",
-        "checkedAt": "2026-11-29T01:23:57.042Z",
+        "checkedAt": "2026-11-29T08:54:54.056Z",
         "status": "failed",
         "length": 14,
         "fingerprint": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
@@ -272185,7 +272116,7 @@
       },
       "raw:docs/zh/feed.xml": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/zh/feed.xml",
-        "checkedAt": "2026-11-29T01:23:57.042Z",
+        "checkedAt": "2026-11-29T08:54:54.056Z",
         "status": "failed",
         "length": 14,
         "fingerprint": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
@@ -272194,7 +272125,7 @@
       },
       "raw:docs/plugins.json": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/plugins.json",
-        "checkedAt": "2026-11-29T01:23:57.042Z",
+        "checkedAt": "2026-11-29T08:54:54.056Z",
         "status": "failed",
         "length": 14,
         "fingerprint": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
@@ -299895,9 +299826,9 @@
     "historicalSnapshotCount": 24,
     "source": {
       "catalog": "data/catalog-v2.json",
-      "checkedAt": "2026-11-29T01:23:57.042Z",
-      "updatedAt": "2026-11-29T01:22:37.190Z",
-      "sourceCommit": "5d873f12ac31441997311e8896dd5aa23a022f64a7918227a6edc72621e4252e",
+      "checkedAt": "2026-11-29T08:54:54.056Z",
+      "updatedAt": "2026-11-29T08:53:37.062Z",
+      "sourceCommit": "482129440dc7b13a7bb88a48a8b68f2a8d89d6974b92d48a8be4a6cba9daea92",
       "siteRoot": "/Users/wangyidong/project/deepseek-plugin-store-site",
       "siteSourceAvailable": false,
       "siteCatalogPluginCount": null
@@ -299931,16 +299862,15 @@
     }
   ],
   "change": {
-    "commitChanged": true,
+    "commitChanged": false,
     "websiteChanged": true,
     "contentChanged": true,
-    "previousCommit": "d31bb391931a402c354abe95cda600a649a2a076",
-    "previousContentFingerprint": "47018d850cc7010f89a5ac272d8678af9ba202cdcbb541883de08bfde3a97d23",
+    "previousCommit": "72c0d1253ea3fd60e88217d2719b567844c4e306",
+    "previousContentFingerprint": "b2feb5867b48d0517474b26b4ed386a5883f4f256640c73c0922bfcecd965384",
     "summary": [
-      "4 new upstream commits",
       "website home fingerprint changed",
       "raw or website content fingerprint changed",
-      "metrics changed: stars 25827 -> 25828, forks 10050 -> 10059, pluginEntries 13752 -> 13753, indexedPages 27494 -> 27556"
+      "metrics changed: stars 25828 -> 25840, forks 10059 -> 10087"
     ]
   },
   "processing": {
@@ -353642,13 +353572,6 @@
   ],
   "history": [
     {
-      "checkedAt": "2026-11-18T04:31:31.464Z",
-      "contentFingerprint": "7b5f5e97d3f52773459bf8f74c61cbf53105f8dd96037bc32cf778dc500217e2",
-      "upstreamCommit": "29b3ed46e2e41a2732870cd6802726c0487853f2",
-      "status": "partial",
-      "summary": "21 new upstream commits; website home fingerprint changed; raw or website content fingerprint changed; metrics changed: stars 25004 -> 25016, forks 8824 -> 8855, pluginEntries 11733 -> 11744, websiteAdvertisedPluginEntries 11733 -> 11744, indexedPages 23516 -> 23538"
-    },
-    {
       "checkedAt": "2026-11-18T22:05:55.175Z",
       "contentFingerprint": "7c1cc0b9b1a3af47d05e2c85f3e033b8a72090365348683e550b8900cd4e3d19",
       "upstreamCommit": "c541a043b11257e60a14fed2232b15be21ea5ae8",
@@ -353808,6 +353731,13 @@
       "upstreamCommit": "72c0d1253ea3fd60e88217d2719b567844c4e306",
       "status": "partial",
       "summary": "4 new upstream commits; website home fingerprint changed; raw or website content fingerprint changed; metrics changed: stars 25827 -> 25828, forks 10050 -> 10059, pluginEntries 13752 -> 13753, indexedPages 27494 -> 27556"
+    },
+    {
+      "checkedAt": "2026-11-29T08:54:54.056Z",
+      "contentFingerprint": "a61391173f8c19caeacee3a5fd1d9f1a2478ee9f70339f00c68a6a5b92e70748",
+      "upstreamCommit": "72c0d1253ea3fd60e88217d2719b567844c4e306",
+      "status": "partial",
+      "summary": "website home fingerprint changed; raw or website content fingerprint changed; metrics changed: stars 25828 -> 25840, forks 10059 -> 10087"
     }
   ]
 }
