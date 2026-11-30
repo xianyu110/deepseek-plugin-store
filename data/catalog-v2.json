@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-29T17:57:08.017Z",
-  "sourceCommit": "768ee3be6055ddeffc9b0e8b27c0952fb344050925795c8aef6f61c60f944c26",
+  "updatedAt": "2026-11-30T00:25:27.192Z",
+  "sourceCommit": "c949d3321a343015c8da1d98183b491ce234e5145c3d519445a376f3598904de",
   "source": {
     "repository": "Ericwong5021/deepseek-plugin-store",
     "registry": "registry/plugins",
@@ -419,7 +419,7 @@
       }
     ],
     "rankings": {
-      "generatedAt": "2026-11-29T17:57:08.017Z",
+      "generatedAt": "2026-11-30T00:25:27.192Z",
       "eligibleCount": 575,
       "popular": {
         "method": "current-github-stars",
@@ -24153,17 +24153,13 @@
       "observations": {
         "repository": "ccch1mneyyy/dsh-TUI",
         "github": {
-          "stars": 8422,
+          "stars": 8426,
           "license": "MIT",
           "archived": false,
-          "lastPushAt": "2026-11-29T17:33:50Z",
+          "lastPushAt": "2026-11-29T22:37:31Z",
           "latestReleaseAt": "2026-11-01T03:37:37Z",
-          "capturedAt": "2026-11-29T17:57:08.017Z",
+          "capturedAt": "2026-11-30T00:25:27.192Z",
           "starHistory": [
-            {
-              "capturedAt": "2026-10-30T16:43:01.687Z",
-              "stars": 6308
-            },
             {
               "capturedAt": "2026-10-30T21:33:17.647Z",
               "stars": 6335
@@ -24519,6 +24515,10 @@
             {
               "capturedAt": "2026-11-29T17:57:08.017Z",
               "stars": 8422
+            },
+            {
+              "capturedAt": "2026-11-30T00:25:27.192Z",
+              "stars": 8426
             }
           ]
         },
@@ -24537,7 +24537,7 @@
             "github-topic"
           ],
           "firstSeenAt": "2026-08-14T00:00:00Z",
-          "lastSeenAt": "2026-11-29T17:57:08.017Z"
+          "lastSeenAt": "2026-11-30T00:25:27.192Z"
         },
         "failures": [],
         "lastSuccessfulAt": "2026-11-03T02:56:42.794Z"
@@ -167827,10 +167827,10 @@
     }
   ],
   "candidateSummary": {
-    "total": 37192,
-    "checked": 34812,
-    "unchecked": 2380,
-    "admissionReady": 28854,
-    "hidden": 37192
+    "total": 37240,
+    "checked": 35039,
+    "unchecked": 2201,
+    "admissionReady": 29053,
+    "hidden": 37240
   }
 }
