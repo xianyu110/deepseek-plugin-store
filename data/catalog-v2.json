@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-06T00:12:47.330Z",
-  "sourceCommit": "e335ff5bbae935f9b1cb45bfbfc5c20c29652c44f66bdeab0d7ab449d781a1de",
+  "updatedAt": "2026-12-06T07:45:26.157Z",
+  "sourceCommit": "d3174c4d8fc31b6512f983d002221c00bf9e3fbaa6e1522d06f10a63a7a7edac",
   "source": {
     "repository": "Ericwong5021/deepseek-plugin-store",
     "registry": "registry/plugins",
@@ -419,7 +419,7 @@
       }
     ],
     "rankings": {
-      "generatedAt": "2026-12-06T00:12:47.330Z",
+      "generatedAt": "2026-12-06T07:45:26.157Z",
       "eligibleCount": 575,
       "popular": {
         "method": "current-github-stars",
@@ -754,7 +754,7 @@
           "liustack-modsearch": 125,
           "nwflower-dsh-chat-import": 52,
           "laynechai-superpowers-dsh": 34,
-          "nagi-ovo-dsh-ads": 31,
+          "nagi-ovo-dsh-ads": 32,
           "aik358-dsh-auto-memory": 25,
           "hsiangnianian-dsh-auto-continue": 25,
           "anionex-dsh-vision-toolkit": 23,
@@ -875,7 +875,7 @@
             "to": "2026-11-26T19:06:59.570Z"
           },
           "nagi-ovo-dsh-ads": {
-            "from": "2026-11-05T11:07:19.128Z",
+            "from": "2026-11-06T07:01:54.705Z",
             "to": "2026-12-05T01:02:58.927Z"
           },
           "aik358-dsh-auto-memory": {
@@ -24153,17 +24153,13 @@
       "observations": {
         "repository": "ccch1mneyyy/dsh-TUI",
         "github": {
-          "stars": 8724,
+          "stars": 8737,
           "license": "MIT",
           "archived": false,
-          "lastPushAt": "2026-12-05T23:29:02Z",
+          "lastPushAt": "2026-12-06T07:43:59Z",
           "latestReleaseAt": "2026-11-01T03:37:37Z",
-          "capturedAt": "2026-12-06T00:12:47.330Z",
+          "capturedAt": "2026-12-06T07:45:26.157Z",
           "starHistory": [
-            {
-              "capturedAt": "2026-10-31T15:22:59.716Z",
-              "stars": 6416
-            },
             {
               "capturedAt": "2026-10-31T19:23:33.365Z",
               "stars": 6425
@@ -24519,6 +24515,10 @@
             {
               "capturedAt": "2026-12-05T18:07:35.814Z",
               "stars": 8724
+            },
+            {
+              "capturedAt": "2026-12-06T07:45:26.157Z",
+              "stars": 8737
             }
           ]
         },
@@ -24537,7 +24537,7 @@
             "github-topic"
           ],
           "firstSeenAt": "2026-08-14T00:00:00Z",
-          "lastSeenAt": "2026-12-06T00:12:47.330Z"
+          "lastSeenAt": "2026-12-06T07:45:26.157Z"
         },
         "failures": [],
         "lastSuccessfulAt": "2026-11-03T02:56:42.794Z"
@@ -97685,17 +97685,13 @@
       "observations": {
         "repository": "omdsh-dev/DSH-better-sidebar",
         "github": {
-          "stars": 5431,
+          "stars": 5434,
           "license": "MIT",
           "archived": false,
-          "lastPushAt": "2026-12-04T07:20:05Z",
+          "lastPushAt": "2026-12-06T07:10:01Z",
           "latestReleaseAt": "2026-10-27T15:08:45Z",
-          "capturedAt": "2026-12-05T18:07:35.814Z",
+          "capturedAt": "2026-12-06T07:45:26.157Z",
           "starHistory": [
-            {
-              "capturedAt": "2026-10-30T16:43:01.687Z",
-              "stars": 4760
-            },
             {
               "capturedAt": "2026-10-30T21:33:17.647Z",
               "stars": 4759
@@ -98051,6 +98047,10 @@
             {
               "capturedAt": "2026-12-05T18:07:35.814Z",
               "stars": 5431
+            },
+            {
+              "capturedAt": "2026-12-06T07:45:26.157Z",
+              "stars": 5434
             }
           ]
         },
@@ -98069,7 +98069,7 @@
             "github-topic"
           ],
           "firstSeenAt": "2026-08-13T00:00:00Z",
-          "lastSeenAt": "2026-12-05T18:07:35.814Z"
+          "lastSeenAt": "2026-12-06T07:45:26.157Z"
         },
         "failures": [],
         "lastSuccessfulAt": "2026-11-03T02:56:42.794Z"
@@ -167828,9 +167828,9 @@
   ],
   "candidateSummary": {
     "total": 37938,
-    "checked": 35673,
-    "unchecked": 2265,
-    "admissionReady": 29573,
+    "checked": 35804,
+    "unchecked": 2134,
+    "admissionReady": 29680,
     "hidden": 37938
   }
 }
