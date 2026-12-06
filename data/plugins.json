@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:45:26.157Z",
-  "sourceCommit": "d3174c4d8fc31b6512f983d002221c00bf9e3fbaa6e1522d06f10a63a7a7edac",
+  "updatedAt": "2026-12-06T17:14:28.454Z",
+  "sourceCommit": "237b1b009c14045f825b3b6dbdc7a11229a0cf655a451b264847504e895937c4",
   "source": {
     "provider": "registry-v2",
     "repository": "Ericwong5021/deepseek-plugin-store",
@@ -393,8 +393,8 @@
       "fullName": "ccch1mneyyy/dsh-TUI",
       "url": "https://github.com/ccch1mneyyy/dsh-TUI",
       "description": "解决DSH 官方尚无终端 TUI 痛点的补位之作，献给偏爱cli的各位极客：Claude Code 风格全屏交互终端插件——像素鲸鱼顶栏、实时工作状态行、思考流式展开、双击 Esc 回滚、上下文进度条 + TPS 仪表。npm 一键安装。",
-      "stars": 8737,
-      "pushedAt": "2026-12-06T07:43:59Z",
+      "stars": 8757,
+      "pushedAt": "2026-12-06T17:05:06Z",
       "license": "MIT",
       "archived": false,
       "isPlugin": true,
@@ -427,11 +427,11 @@
         "topic": "dsh-plugin"
       },
       "github": {
-        "stars": 8737,
+        "stars": 8757,
         "license": "MIT",
-        "lastPushAt": "2026-12-06T07:43:59Z",
+        "lastPushAt": "2026-12-06T17:05:06Z",
         "archived": false,
-        "capturedAt": "2026-12-06T07:45:26.157Z"
+        "capturedAt": "2026-12-06T17:14:28.454Z"
       },
       "compatibility": {
         "manifestFound": true,
@@ -592,7 +592,7 @@
       "fullName": "omdsh-dev/DSH-better-sidebar",
       "url": "https://github.com/omdsh-dev/DSH-better-sidebar",
       "description": "一个侧边栏的完整工作台，支持三方拓展注册新Tab页面，内置文件渲染编辑/终端/Git/子代理",
-      "stars": 5434,
+      "stars": 5439,
       "pushedAt": "2026-12-06T07:10:01Z",
       "license": "MIT",
       "archived": false,
@@ -627,11 +627,11 @@
         "topic": "dsh-plugin"
       },
       "github": {
-        "stars": 5434,
+        "stars": 5439,
         "license": "MIT",
         "lastPushAt": "2026-12-06T07:10:01Z",
         "archived": false,
-        "capturedAt": "2026-12-06T07:45:26.157Z"
+        "capturedAt": "2026-12-06T17:14:28.454Z"
       },
       "compatibility": {
         "manifestFound": true,
@@ -833,7 +833,7 @@
       "fullName": "Small-tailqwq/dsh-deep-whale",
       "url": "https://github.com/Small-tailqwq/dsh-deep-whale",
       "description": "DSH Web 鲸鱼娘皮肤系列(深海女仆工坊 maid-atelier)——CC BY-NC-SA 4.0",
-      "stars": 3171,
+      "stars": 3173,
       "pushedAt": "2026-12-01T04:48:13Z",
       "license": "NOASSERTION",
       "archived": false,
@@ -865,11 +865,11 @@
         "topic": "dsh-plugin"
       },
       "github": {
-        "stars": 3171,
+        "stars": 3173,
         "license": "NOASSERTION",
         "lastPushAt": "2026-12-01T04:48:13Z",
         "archived": false,
-        "capturedAt": "2026-12-05T18:07:35.814Z"
+        "capturedAt": "2026-12-06T17:14:28.454Z"
       },
       "compatibility": {
         "manifestFound": false,
@@ -9909,54 +9909,6 @@
       }
     },
     {
-      "fullName": "omdsh-dev/dsh-gomoku",
-      "url": "https://github.com/omdsh-dev/dsh-gomoku",
-      "description": "在DSH中与AI下五子棋，也可以让AI对局，看哪个AI棋力更强",
-      "stars": 31,
-      "pushedAt": "2026-10-03T15:03:59Z",
-      "license": "MIT",
-      "archived": false,
-      "isPlugin": true,
-      "npmName": "@yejiming/dsh-gomoku",
-      "category": {
-        "id": "editor-picks",
-        "title": "编辑精选 / Editor Picks"
-      },
-      "addedAt": "2026-08-13",
-      "slug": "omdsh-dev-dsh-gomoku",
-      "name": "omdsh-dev/dsh-gomoku",
-      "summary": "在DSH中与AI下五子棋，也可以让AI对局，看哪个AI棋力更强",
-      "tags": [
-        "editor-picks"
-      ],
-      "repositoryUrl": "https://github.com/omdsh-dev/dsh-gomoku",
-      "installSpec": "github:omdsh-dev/dsh-gomoku",
-      "author": "omdsh-dev",
-      "featured": true,
-      "status": "active",
-      "source": {
-        "type": "editor-pick",
-        "origins": [
-          "editor-pick",
-          "github-topic"
-        ],
-        "file": "data/editor-picks.json",
-        "topic": "dsh-plugin"
-      },
-      "github": {
-        "stars": 31,
-        "license": "MIT",
-        "lastPushAt": "2026-10-03T15:03:59Z",
-        "archived": false,
-        "capturedAt": "2026-11-25T04:20:00.486Z"
-      },
-      "compatibility": {
-        "manifestFound": true,
-        "manifestPath": "package.json:dsh.bundle",
-        "checkedAt": "2026-10-12T15:39:29.727Z"
-      }
-    },
-    {
       "fullName": "william-jin-cmu/dsh-vision",
       "url": "https://github.com/william-jin-cmu/dsh-vision",
       "description": "dsh 插件：给纯文本 DeepSeek 加视觉——view_image 工具桥接任意 OpenAI 兼容 VLM（默认智谱免费档，实测 4 厂商 10 模型）",
@@ -10002,6 +9954,54 @@
         "manifestFound": false,
         "manifestPath": null,
         "checkedAt": "2026-08-14T10:30:21.295Z"
+      }
+    },
+    {
+      "fullName": "omdsh-dev/dsh-gomoku",
+      "url": "https://github.com/omdsh-dev/dsh-gomoku",
+      "description": "在DSH中与AI下五子棋，也可以让AI对局，看哪个AI棋力更强",
+      "stars": 30,
+      "pushedAt": "2026-10-03T15:03:59Z",
+      "license": "MIT",
+      "archived": false,
+      "isPlugin": true,
+      "npmName": "@yejiming/dsh-gomoku",
+      "category": {
+        "id": "editor-picks",
+        "title": "编辑精选 / Editor Picks"
+      },
+      "addedAt": "2026-08-13",
+      "slug": "omdsh-dev-dsh-gomoku",
+      "name": "omdsh-dev/dsh-gomoku",
+      "summary": "在DSH中与AI下五子棋，也可以让AI对局，看哪个AI棋力更强",
+      "tags": [
+        "editor-picks"
+      ],
+      "repositoryUrl": "https://github.com/omdsh-dev/dsh-gomoku",
+      "installSpec": "github:omdsh-dev/dsh-gomoku",
+      "author": "omdsh-dev",
+      "featured": true,
+      "status": "active",
+      "source": {
+        "type": "editor-pick",
+        "origins": [
+          "editor-pick",
+          "github-topic"
+        ],
+        "file": "data/editor-picks.json",
+        "topic": "dsh-plugin"
+      },
+      "github": {
+        "stars": 30,
+        "license": "MIT",
+        "lastPushAt": "2026-10-03T15:03:59Z",
+        "archived": false,
+        "capturedAt": "2026-12-06T17:14:28.454Z"
+      },
+      "compatibility": {
+        "manifestFound": true,
+        "manifestPath": "package.json:dsh.bundle",
+        "checkedAt": "2026-10-12T15:39:29.727Z"
       }
     },
     {
