@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-11T03:35:24.604Z",
-  "sourceCommit": "35975692c769461abedc6e1cb87a8e85e202d832fdc5b27c6d52259bae494461",
+  "updatedAt": "2026-12-11T21:00:14.009Z",
+  "sourceCommit": "b2dd5e4fd6e794a745059c6322b29165be44947acf62ddee80f64db9a431c1f8",
   "source": {
     "repository": "Ericwong5021/deepseek-plugin-store",
     "registry": "registry/plugins",
@@ -419,7 +419,7 @@
       }
     ],
     "rankings": {
-      "generatedAt": "2026-12-11T03:35:24.604Z",
+      "generatedAt": "2026-12-11T21:00:14.009Z",
       "eligibleCount": 575,
       "popular": {
         "method": "current-github-stars",
@@ -537,6 +537,7 @@
         "method": "latest-github-push",
         "limit": 100,
         "items": [
+          "nagi-ovo-dsh-ads",
           "chnjames-dsh-plugin-market",
           "starfie1d1272-dsh-builtin-toggles",
           "fly3366-deepjit",
@@ -595,7 +596,6 @@
           "fuhefei-dsh-sentinel",
           "letter2025-dsh-tool-search",
           "letter2025-dsh-approval-llm",
-          "nagi-ovo-dsh-ads",
           "nagi-ovo-dsh-visualize",
           "microherox-dsh-exa-mcp",
           "green-dalii-dsh-shift-router",
@@ -847,8 +847,8 @@
             "to": "2026-11-27T20:01:01.069Z"
           },
           "nagi-ovo-dsh-ads": {
-            "from": "2026-11-10T09:58:08.438Z",
-            "to": "2026-12-11T03:35:24.604Z"
+            "from": "2026-11-11T06:39:37.044Z",
+            "to": "2026-12-11T21:00:14.009Z"
           },
           "nwflower-dsh-chat-import": {
             "from": "2026-11-10T17:55:33.683Z",
@@ -24093,17 +24093,13 @@
       "observations": {
         "repository": "ccch1mneyyy/dsh-TUI",
         "github": {
-          "stars": 8888,
+          "stars": 8919,
           "license": "MIT",
           "archived": false,
-          "lastPushAt": "2026-12-11T03:10:14Z",
+          "lastPushAt": "2026-12-11T18:35:21Z",
           "latestReleaseAt": "2026-11-01T03:37:37Z",
-          "capturedAt": "2026-12-11T03:35:24.604Z",
+          "capturedAt": "2026-12-11T21:00:14.009Z",
           "starHistory": [
-            {
-              "capturedAt": "2026-11-01T13:36:12.407Z",
-              "stars": 6488
-            },
             {
               "capturedAt": "2026-11-01T18:58:30.600Z",
               "stars": 6514
@@ -24459,6 +24455,10 @@
             {
               "capturedAt": "2026-12-11T03:35:24.604Z",
               "stars": 8888
+            },
+            {
+              "capturedAt": "2026-12-11T21:00:14.009Z",
+              "stars": 8919
             }
           ]
         },
@@ -24477,7 +24477,7 @@
             "github-topic"
           ],
           "firstSeenAt": "2026-08-14T00:00:00Z",
-          "lastSeenAt": "2026-12-11T03:35:24.604Z"
+          "lastSeenAt": "2026-12-11T21:00:14.009Z"
         },
         "failures": [],
         "lastSuccessfulAt": "2026-11-03T02:56:42.794Z"
@@ -92994,17 +92994,13 @@
       "observations": {
         "repository": "Nagi-ovo/dsh-ads",
         "github": {
-          "stars": 749,
+          "stars": 750,
           "license": "BSD-3-Clause",
           "archived": false,
-          "lastPushAt": "2026-11-15T23:07:58Z",
+          "lastPushAt": "2026-12-11T14:58:44Z",
           "latestReleaseAt": null,
-          "capturedAt": "2026-12-11T03:35:24.604Z",
+          "capturedAt": "2026-12-11T21:00:14.009Z",
           "starHistory": [
-            {
-              "capturedAt": "2026-10-02T23:01:47.467Z",
-              "stars": 645
-            },
             {
               "capturedAt": "2026-10-03T02:03:47.496Z",
               "stars": 646
@@ -93360,6 +93356,10 @@
             {
               "capturedAt": "2026-12-11T03:35:24.604Z",
               "stars": 749
+            },
+            {
+              "capturedAt": "2026-12-11T21:00:14.009Z",
+              "stars": 750
             }
           ]
         },
@@ -93378,7 +93378,7 @@
             "github-topic"
           ],
           "firstSeenAt": "2026-08-13T00:00:00Z",
-          "lastSeenAt": "2026-12-11T03:35:24.604Z"
+          "lastSeenAt": "2026-12-11T21:00:14.009Z"
         },
         "failures": [],
         "lastSuccessfulAt": "2026-11-02T20:49:57.945Z"
@@ -97625,17 +97625,13 @@
       "observations": {
         "repository": "omdsh-dev/DSH-better-sidebar",
         "github": {
-          "stars": 5461,
+          "stars": 5465,
           "license": "MIT",
           "archived": false,
-          "lastPushAt": "2026-12-10T14:56:55Z",
+          "lastPushAt": "2026-12-11T20:46:21Z",
           "latestReleaseAt": "2026-10-27T15:08:45Z",
-          "capturedAt": "2026-12-11T03:35:24.604Z",
+          "capturedAt": "2026-12-11T21:00:14.009Z",
           "starHistory": [
-            {
-              "capturedAt": "2026-10-31T15:22:59.716Z",
-              "stars": 4774
-            },
             {
               "capturedAt": "2026-10-31T19:23:33.365Z",
               "stars": 4782
@@ -97991,6 +97987,10 @@
             {
               "capturedAt": "2026-12-11T03:35:24.604Z",
               "stars": 5461
+            },
+            {
+              "capturedAt": "2026-12-11T21:00:14.009Z",
+              "stars": 5465
             }
           ]
         },
@@ -98009,7 +98009,7 @@
             "github-topic"
           ],
           "firstSeenAt": "2026-08-13T00:00:00Z",
-          "lastSeenAt": "2026-12-11T03:35:24.604Z"
+          "lastSeenAt": "2026-12-11T21:00:14.009Z"
         },
         "failures": [],
         "lastSuccessfulAt": "2026-11-03T02:56:42.794Z"
@@ -167771,10 +167771,10 @@
     }
   ],
   "candidateSummary": {
-    "total": 38240,
-    "checked": 36269,
-    "unchecked": 1971,
-    "admissionReady": 30067,
-    "hidden": 38240
+    "total": 38510,
+    "checked": 36372,
+    "unchecked": 2138,
+    "admissionReady": 30143,
+    "hidden": 38510
   }
 }
