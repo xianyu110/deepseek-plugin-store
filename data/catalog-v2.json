@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-16T01:19:18.609Z",
-  "sourceCommit": "47df05227727c22df130936f24ed6e2ea3558cd43445eee37ba8cc9bdb2089d8",
+  "updatedAt": "2026-12-16T21:48:16.076Z",
+  "sourceCommit": "87f6173b372b6bad6a3feabffdc7fd09636199bc456f531c4322ea6c0a0ffb68",
   "source": {
     "repository": "Ericwong5021/deepseek-plugin-store",
     "registry": "registry/plugins",
@@ -419,7 +419,7 @@
       }
     ],
     "rankings": {
-      "generatedAt": "2026-12-16T01:19:18.609Z",
+      "generatedAt": "2026-12-16T21:48:16.076Z",
       "eligibleCount": 575,
       "popular": {
         "method": "current-github-stars",
@@ -653,47 +653,42 @@
           "nagi-ovo-dsh-ads",
           "nwflower-dsh-chat-import",
           "hsiangnianian-dsh-auto-continue",
+          "franksong2702-dsh-codex-connect",
           "aik358-dsh-auto-memory",
           "anionex-dsh-turn-rewind",
-          "franksong2702-dsh-codex-connect",
+          "anionex-dsh-computer-use",
+          "xiaoyuyu6420-dsh-backup",
+          "awesome-dsh-plugin-dsh-find-plugin",
           "huiliyi37-dsh-tianshu-tui",
           "laynechai-superpowers-dsh",
-          "awesome-dsh-plugin-dsh-find-plugin",
-          "xiaoyuyu6420-dsh-backup",
-          "anionex-dsh-computer-use",
           "stardustlc666-dsh-email",
-          "akira399-dsh-godot-skill",
-          "nagi-ovo-dsh-visualize",
-          "tqsy114514-dsh-ui-appearance",
-          "zhenyu98-dsh-context-doctor",
+          "anionex-dsh-vision-toolkit",
           "anweat-dsh-web-search-pro",
-          "perrylink-dsh-github",
-          "amethystluna-embedded-workbench",
+          "nagi-ovo-dsh-visualize",
           "perrylink-dsh-checkpoint-rewind",
           "perrylink-dsh-doublecheck",
+          "perrylink-dsh-github",
           "perrylink-dsh-lsp-actions",
-          "1475505-dsh-plugin-miliastra-toolbox",
-          "anionex-dsh-vision-toolkit",
+          "tqsy114514-dsh-ui-appearance",
+          "zhenyu98-dsh-context-doctor",
+          "akira399-dsh-godot-skill",
+          "amethystluna-embedded-workbench",
           "ayase34-gal-view",
-          "crazyshout-dsh-ssh-remote",
-          "dingyi222666-dsh-session-notification",
           "stardustlc666-dsh-calendar",
           "tecfancy-dsh-deeptutor",
-          "chinesezjc-dsh-interconnect",
+          "1475505-dsh-plugin-miliastra-toolbox",
+          "crazyshout-dsh-ssh-remote",
+          "dingyi222666-dsh-session-notification",
           "kunjinkao-os-dsh-mobile-gui-agent",
           "leechen298-code2skill",
-          "moeblack-dsh-message-edit",
           "omdsh-dev-dsh-advisor",
           "omdsh-dev-dsh-lark",
           "omdsh-dev-dsh-llm-fallbacks",
-          "ox0400-dsh-vault",
           "perrylink-dsh-background-agents",
           "studyzy-dsh-lazy-tools",
           "addxing-function-testing",
-          "bill9109-dsh-conversation-share",
-          "bugmaker2-dsh-plugin-template",
           "ccq1-dsh-side-panel",
-          "chushixixin-dsh-harness-mcp-server",
+          "chinesezjc-dsh-interconnect",
           "congchuanling-dot-dsh-telegram-relay",
           "detpecca-dsh-llm-wiki",
           "drfccv-dsh-theme-neko",
@@ -712,17 +707,19 @@
           "luck9star-dsh-gateway-provider",
           "lunw-shopline-ai-toolkit-dsh",
           "maxhou-infinity-dsh-scout",
+          "moeblack-dsh-message-edit",
           "moximxxx-dsh-find-skill",
           "oceanxuikun-dsh-eva-theme-plugin",
+          "omdsh-dev-dsh-deep-research",
           "omdsh-dev-dsh-minigames",
           "omdsh-dev-dsh-shuttle",
           "pixlunalab-dsh-pixluna",
           "realguan-dsh-mermaid-preview",
-          "sanqi-normal-dsh-webui-market-plugin",
           "sliverp-deepseek-harness-wecom",
           "spirtxiaoqi7-mindspace-dsh-session-memory",
           "stardustlc666-dsh-rss",
           "stardustlc666-dsh-slack",
+          "titanwings-dsh-automation",
           "why913-dshx",
           "wingoo-codex-plugin-dsh",
           "yelebai-dsh-plugin-marketplace",
@@ -730,54 +727,49 @@
           "zp-home-dsh-recommend"
         ],
         "deltas": {
-          "dsh-market-dsh-market": 1361,
-          "bowenliang123-dsh-context": 507,
-          "omdsh-dev-dsh-genui": 82,
-          "liustack-modsearch": 68,
+          "dsh-market-dsh-market": 1029,
+          "bowenliang123-dsh-context": 372,
+          "omdsh-dev-dsh-genui": 62,
+          "liustack-modsearch": 54,
           "nagi-ovo-dsh-ads": 23,
-          "nwflower-dsh-chat-import": 22,
-          "hsiangnianian-dsh-auto-continue": 17,
-          "aik358-dsh-auto-memory": 12,
-          "anionex-dsh-turn-rewind": 11,
-          "franksong2702-dsh-codex-connect": 11,
-          "huiliyi37-dsh-tianshu-tui": 11,
-          "laynechai-superpowers-dsh": 11,
-          "awesome-dsh-plugin-dsh-find-plugin": 9,
-          "xiaoyuyu6420-dsh-backup": 9,
-          "anionex-dsh-computer-use": 8,
-          "stardustlc666-dsh-email": 7,
-          "akira399-dsh-godot-skill": 6,
-          "nagi-ovo-dsh-visualize": 6,
-          "tqsy114514-dsh-ui-appearance": 6,
-          "zhenyu98-dsh-context-doctor": 6,
-          "anweat-dsh-web-search-pro": 5,
-          "perrylink-dsh-github": 5,
-          "amethystluna-embedded-workbench": 4,
+          "nwflower-dsh-chat-import": 14,
+          "hsiangnianian-dsh-auto-continue": 12,
+          "franksong2702-dsh-codex-connect": 10,
+          "aik358-dsh-auto-memory": 8,
+          "anionex-dsh-turn-rewind": 8,
+          "anionex-dsh-computer-use": 7,
+          "xiaoyuyu6420-dsh-backup": 7,
+          "awesome-dsh-plugin-dsh-find-plugin": 6,
+          "huiliyi37-dsh-tianshu-tui": 6,
+          "laynechai-superpowers-dsh": 6,
+          "stardustlc666-dsh-email": 5,
+          "anionex-dsh-vision-toolkit": 4,
+          "anweat-dsh-web-search-pro": 4,
+          "nagi-ovo-dsh-visualize": 4,
           "perrylink-dsh-checkpoint-rewind": 4,
           "perrylink-dsh-doublecheck": 4,
+          "perrylink-dsh-github": 4,
           "perrylink-dsh-lsp-actions": 4,
-          "1475505-dsh-plugin-miliastra-toolbox": 3,
-          "anionex-dsh-vision-toolkit": 3,
+          "tqsy114514-dsh-ui-appearance": 4,
+          "zhenyu98-dsh-context-doctor": 4,
+          "akira399-dsh-godot-skill": 3,
+          "amethystluna-embedded-workbench": 3,
           "ayase34-gal-view": 3,
-          "crazyshout-dsh-ssh-remote": 3,
-          "dingyi222666-dsh-session-notification": 3,
           "stardustlc666-dsh-calendar": 3,
           "tecfancy-dsh-deeptutor": 3,
-          "chinesezjc-dsh-interconnect": 2,
+          "1475505-dsh-plugin-miliastra-toolbox": 2,
+          "crazyshout-dsh-ssh-remote": 2,
+          "dingyi222666-dsh-session-notification": 2,
           "kunjinkao-os-dsh-mobile-gui-agent": 2,
           "leechen298-code2skill": 2,
-          "moeblack-dsh-message-edit": 2,
           "omdsh-dev-dsh-advisor": 2,
           "omdsh-dev-dsh-lark": 2,
           "omdsh-dev-dsh-llm-fallbacks": 2,
-          "ox0400-dsh-vault": 2,
           "perrylink-dsh-background-agents": 2,
           "studyzy-dsh-lazy-tools": 2,
           "addxing-function-testing": 1,
-          "bill9109-dsh-conversation-share": 1,
-          "bugmaker2-dsh-plugin-template": 1,
           "ccq1-dsh-side-panel": 1,
-          "chushixixin-dsh-harness-mcp-server": 1,
+          "chinesezjc-dsh-interconnect": 1,
           "congchuanling-dot-dsh-telegram-relay": 1,
           "detpecca-dsh-llm-wiki": 1,
           "drfccv-dsh-theme-neko": 1,
@@ -796,17 +788,19 @@
           "luck9star-dsh-gateway-provider": 1,
           "lunw-shopline-ai-toolkit-dsh": 1,
           "maxhou-infinity-dsh-scout": 1,
+          "moeblack-dsh-message-edit": 1,
           "moximxxx-dsh-find-skill": 1,
           "oceanxuikun-dsh-eva-theme-plugin": 1,
+          "omdsh-dev-dsh-deep-research": 1,
           "omdsh-dev-dsh-minigames": 1,
           "omdsh-dev-dsh-shuttle": 1,
           "pixlunalab-dsh-pixluna": 1,
           "realguan-dsh-mermaid-preview": 1,
-          "sanqi-normal-dsh-webui-market-plugin": 1,
           "sliverp-deepseek-harness-wecom": 1,
           "spirtxiaoqi7-mindspace-dsh-session-memory": 1,
           "stardustlc666-dsh-rss": 1,
           "stardustlc666-dsh-slack": 1,
+          "titanwings-dsh-automation": 1,
           "why913-dshx": 1,
           "wingoo-codex-plugin-dsh": 1,
           "yelebai-dsh-plugin-marketplace": 1,
@@ -815,19 +809,19 @@
         },
         "windows": {
           "dsh-market-dsh-market": {
-            "from": "2026-11-13T22:41:41.331Z",
+            "from": "2026-11-16T20:32:23.298Z",
             "to": "2026-11-27T20:01:01.069Z"
           },
           "bowenliang123-dsh-context": {
-            "from": "2026-11-13T22:41:41.331Z",
+            "from": "2026-11-16T20:32:23.298Z",
             "to": "2026-11-27T20:01:01.069Z"
           },
           "omdsh-dev-dsh-genui": {
-            "from": "2026-11-13T22:41:41.331Z",
+            "from": "2026-11-16T20:32:23.298Z",
             "to": "2026-11-27T20:01:01.069Z"
           },
           "liustack-modsearch": {
-            "from": "2026-11-13T22:41:41.331Z",
+            "from": "2026-11-16T20:32:23.298Z",
             "to": "2026-11-27T20:01:01.069Z"
           },
           "nagi-ovo-dsh-ads": {
@@ -835,75 +829,59 @@
             "to": "2026-12-13T02:59:43.539Z"
           },
           "nwflower-dsh-chat-import": {
-            "from": "2026-11-13T22:41:41.331Z",
+            "from": "2026-11-16T20:32:23.298Z",
             "to": "2026-11-27T20:01:01.069Z"
           },
           "hsiangnianian-dsh-auto-continue": {
-            "from": "2026-11-13T22:41:41.331Z",
+            "from": "2026-11-16T09:52:30.788Z",
+            "to": "2026-11-26T19:06:59.570Z"
+          },
+          "franksong2702-dsh-codex-connect": {
+            "from": "2026-11-16T09:52:30.788Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
           "aik358-dsh-auto-memory": {
-            "from": "2026-11-13T22:41:41.331Z",
+            "from": "2026-11-16T20:32:23.298Z",
             "to": "2026-11-27T20:01:01.069Z"
           },
           "anionex-dsh-turn-rewind": {
-            "from": "2026-11-13T22:41:41.331Z",
-            "to": "2026-11-27T20:01:01.069Z"
-          },
-          "franksong2702-dsh-codex-connect": {
-            "from": "2026-11-13T22:41:41.331Z",
-            "to": "2026-11-26T19:06:59.570Z"
-          },
-          "huiliyi37-dsh-tianshu-tui": {
-            "from": "2026-11-13T22:41:41.331Z",
-            "to": "2026-11-26T19:06:59.570Z"
-          },
-          "laynechai-superpowers-dsh": {
-            "from": "2026-11-13T22:41:41.331Z",
-            "to": "2026-11-26T19:06:59.570Z"
-          },
-          "awesome-dsh-plugin-dsh-find-plugin": {
-            "from": "2026-11-13T22:41:41.331Z",
-            "to": "2026-11-26T19:06:59.570Z"
-          },
-          "xiaoyuyu6420-dsh-backup": {
-            "from": "2026-11-13T22:41:41.331Z",
+            "from": "2026-11-16T20:32:23.298Z",
             "to": "2026-11-27T20:01:01.069Z"
           },
           "anionex-dsh-computer-use": {
-            "from": "2026-11-13T22:41:41.331Z",
+            "from": "2026-11-16T20:32:23.298Z",
             "to": "2026-11-27T20:01:01.069Z"
           },
-          "stardustlc666-dsh-email": {
-            "from": "2026-11-13T22:41:41.331Z",
+          "xiaoyuyu6420-dsh-backup": {
+            "from": "2026-11-16T09:52:30.788Z",
+            "to": "2026-11-27T20:01:01.069Z"
+          },
+          "awesome-dsh-plugin-dsh-find-plugin": {
+            "from": "2026-11-16T20:32:23.298Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
-          "akira399-dsh-godot-skill": {
-            "from": "2026-11-13T22:41:41.331Z",
+          "huiliyi37-dsh-tianshu-tui": {
+            "from": "2026-11-16T09:52:30.788Z",
+            "to": "2026-11-26T19:06:59.570Z"
+          },
+          "laynechai-superpowers-dsh": {
+            "from": "2026-11-16T20:32:23.298Z",
+            "to": "2026-11-26T19:06:59.570Z"
+          },
+          "stardustlc666-dsh-email": {
+            "from": "2026-11-16T09:52:30.788Z",
+            "to": "2026-11-26T19:06:59.570Z"
+          },
+          "anionex-dsh-vision-toolkit": {
+            "from": "2026-11-16T20:32:23.298Z",
+            "to": "2026-11-27T20:01:01.069Z"
+          },
+          "anweat-dsh-web-search-pro": {
+            "from": "2026-11-16T09:52:30.788Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
           "nagi-ovo-dsh-visualize": {
-            "from": "2026-11-13T22:41:41.331Z",
-            "to": "2026-11-26T19:06:59.570Z"
-          },
-          "tqsy114514-dsh-ui-appearance": {
-            "from": "2026-11-13T22:41:41.331Z",
-            "to": "2026-11-27T20:01:01.069Z"
-          },
-          "zhenyu98-dsh-context-doctor": {
-            "from": "2026-11-10T17:55:33.683Z",
-            "to": "2026-11-26T19:06:59.570Z"
-          },
-          "anweat-dsh-web-search-pro": {
-            "from": "2026-11-10T17:55:33.683Z",
-            "to": "2026-11-26T19:06:59.570Z"
-          },
-          "perrylink-dsh-github": {
-            "from": "2026-11-13T22:41:41.331Z",
-            "to": "2026-11-26T19:06:59.570Z"
-          },
-          "amethystluna-embedded-workbench": {
-            "from": "2026-11-06T15:08:56.530Z",
+            "from": "2026-11-16T20:32:23.298Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
           "perrylink-dsh-checkpoint-rewind": {
@@ -914,28 +892,32 @@
             "from": "2026-11-03T10:59:31.258Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
+          "perrylink-dsh-github": {
+            "from": "2026-11-16T09:52:30.788Z",
+            "to": "2026-11-26T19:06:59.570Z"
+          },
           "perrylink-dsh-lsp-actions": {
             "from": "2026-11-10T17:55:33.683Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
-          "1475505-dsh-plugin-miliastra-toolbox": {
-            "from": "2026-11-11T22:03:24.822Z",
+          "tqsy114514-dsh-ui-appearance": {
+            "from": "2026-11-16T09:52:30.788Z",
+            "to": "2026-11-27T20:01:01.069Z"
+          },
+          "zhenyu98-dsh-context-doctor": {
+            "from": "2026-11-16T09:52:30.788Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
-          "anionex-dsh-vision-toolkit": {
-            "from": "2026-11-13T22:41:41.331Z",
-            "to": "2026-11-27T20:01:01.069Z"
+          "akira399-dsh-godot-skill": {
+            "from": "2026-11-16T09:52:30.788Z",
+            "to": "2026-11-26T19:06:59.570Z"
+          },
+          "amethystluna-embedded-workbench": {
+            "from": "2026-11-16T20:32:23.298Z",
+            "to": "2026-11-26T19:06:59.570Z"
           },
           "ayase34-gal-view": {
             "from": "2026-11-10T17:55:33.683Z",
-            "to": "2026-11-26T19:06:59.570Z"
-          },
-          "crazyshout-dsh-ssh-remote": {
-            "from": "2026-11-11T22:03:24.822Z",
-            "to": "2026-11-26T19:06:59.570Z"
-          },
-          "dingyi222666-dsh-session-notification": {
-            "from": "2026-11-03T10:59:31.258Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
           "stardustlc666-dsh-calendar": {
@@ -946,8 +928,16 @@
             "from": "2026-11-10T17:55:33.683Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
-          "chinesezjc-dsh-interconnect": {
-            "from": "2026-11-13T22:41:41.331Z",
+          "1475505-dsh-plugin-miliastra-toolbox": {
+            "from": "2026-11-16T09:52:30.788Z",
+            "to": "2026-11-26T19:06:59.570Z"
+          },
+          "crazyshout-dsh-ssh-remote": {
+            "from": "2026-11-16T09:52:30.788Z",
+            "to": "2026-11-26T19:06:59.570Z"
+          },
+          "dingyi222666-dsh-session-notification": {
+            "from": "2026-11-16T09:52:30.788Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
           "kunjinkao-os-dsh-mobile-gui-agent": {
@@ -956,10 +946,6 @@
           },
           "leechen298-code2skill": {
             "from": "2026-11-03T10:59:31.258Z",
-            "to": "2026-11-26T19:06:59.570Z"
-          },
-          "moeblack-dsh-message-edit": {
-            "from": "2026-11-13T22:41:41.331Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
           "omdsh-dev-dsh-advisor": {
@@ -974,10 +960,6 @@
             "from": "2026-11-10T17:55:33.683Z",
             "to": "2026-11-20T03:27:16.374Z"
           },
-          "ox0400-dsh-vault": {
-            "from": "2026-11-03T10:59:31.258Z",
-            "to": "2026-11-16T09:52:30.788Z"
-          },
           "perrylink-dsh-background-agents": {
             "from": "2026-11-03T10:59:31.258Z",
             "to": "2026-11-26T19:06:59.570Z"
@@ -990,21 +972,13 @@
             "from": "2026-08-14T10:30:21.295Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
-          "bill9109-dsh-conversation-share": {
-            "from": "2026-11-03T10:59:31.258Z",
-            "to": "2026-11-16T09:52:30.788Z"
-          },
-          "bugmaker2-dsh-plugin-template": {
-            "from": "2026-11-11T22:03:24.822Z",
-            "to": "2026-11-16T09:52:30.788Z"
-          },
           "ccq1-dsh-side-panel": {
             "from": "2026-08-29T14:32:34.143Z",
             "to": "2026-11-20T03:27:16.374Z"
           },
-          "chushixixin-dsh-harness-mcp-server": {
-            "from": "2026-11-10T17:55:33.683Z",
-            "to": "2026-11-16T09:52:30.788Z"
+          "chinesezjc-dsh-interconnect": {
+            "from": "2026-11-16T09:52:30.788Z",
+            "to": "2026-11-26T19:06:59.570Z"
           },
           "congchuanling-dot-dsh-telegram-relay": {
             "from": "2026-11-03T10:59:31.258Z",
@@ -1078,12 +1052,20 @@
             "from": "2026-11-03T10:59:31.258Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
+          "moeblack-dsh-message-edit": {
+            "from": "2026-11-16T09:52:30.788Z",
+            "to": "2026-11-26T19:06:59.570Z"
+          },
           "moximxxx-dsh-find-skill": {
             "from": "2026-11-03T10:59:31.258Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
           "oceanxuikun-dsh-eva-theme-plugin": {
             "from": "2026-09-08T18:45:35.146Z",
+            "to": "2026-11-26T19:06:59.570Z"
+          },
+          "omdsh-dev-dsh-deep-research": {
+            "from": "2026-11-16T09:52:30.788Z",
             "to": "2026-11-26T19:06:59.570Z"
           },
           "omdsh-dev-dsh-minigames": {
@@ -1102,10 +1084,6 @@
             "from": "2026-11-03T10:59:31.258Z",
             "to": "2026-11-17T22:27:56.708Z"
           },
-          "sanqi-normal-dsh-webui-market-plugin": {
-            "from": "2026-11-03T10:59:31.258Z",
-            "to": "2026-11-16T09:52:30.788Z"
-          },
           "sliverp-deepseek-harness-wecom": {
             "from": "2026-08-16T14:11:14.437Z",
             "to": "2026-11-20T03:27:16.374Z"
@@ -1121,6 +1099,10 @@
           "stardustlc666-dsh-slack": {
             "from": "2026-11-03T10:59:31.258Z",
             "to": "2026-11-27T20:01:01.069Z"
+          },
+          "titanwings-dsh-automation": {
+            "from": "2026-11-16T20:32:23.298Z",
+            "to": "2026-11-26T19:06:59.570Z"
           },
           "why913-dshx": {
             "from": "2026-11-03T10:59:31.258Z",
@@ -24045,17 +24027,13 @@
       "observations": {
         "repository": "ccch1mneyyy/dsh-TUI",
         "github": {
-          "stars": 9066,
+          "stars": 9104,
           "license": "MIT",
           "archived": false,
-          "lastPushAt": "2026-12-16T00:44:19Z",
+          "lastPushAt": "2026-12-16T19:22:32Z",
           "latestReleaseAt": "2026-11-01T03:37:37Z",
-          "capturedAt": "2026-12-16T01:19:18.609Z",
+          "capturedAt": "2026-12-16T21:48:16.076Z",
           "starHistory": [
-            {
-              "capturedAt": "2026-11-03T10:59:31.258Z",
-              "stars": 6687
-            },
             {
               "capturedAt": "2026-11-03T18:28:32.444Z",
               "stars": 6714
@@ -24411,6 +24389,10 @@
             {
               "capturedAt": "2026-12-16T01:19:18.609Z",
               "stars": 9066
+            },
+            {
+              "capturedAt": "2026-12-16T21:48:16.076Z",
+              "stars": 9104
             }
           ]
         },
@@ -24429,7 +24411,7 @@
             "github-topic"
           ],
           "firstSeenAt": "2026-08-14T00:00:00Z",
-          "lastSeenAt": "2026-12-16T01:19:18.609Z"
+          "lastSeenAt": "2026-12-16T21:48:16.076Z"
         },
         "failures": [],
         "lastSuccessfulAt": "2026-11-03T02:56:42.794Z"
@@ -97577,17 +97559,13 @@
       "observations": {
         "repository": "omdsh-dev/DSH-better-sidebar",
         "github": {
-          "stars": 5494,
+          "stars": 5506,
           "license": "MIT",
           "archived": false,
-          "lastPushAt": "2026-12-13T17:18:24Z",
+          "lastPushAt": "2026-12-16T12:10:05Z",
           "latestReleaseAt": "2026-10-27T15:08:45Z",
-          "capturedAt": "2026-12-16T01:19:18.609Z",
+          "capturedAt": "2026-12-16T21:48:16.076Z",
           "starHistory": [
-            {
-              "capturedAt": "2026-11-02T02:34:35.769Z",
-              "stars": 4808
-            },
             {
               "capturedAt": "2026-11-02T11:22:37.325Z",
               "stars": 4825
@@ -97943,6 +97921,10 @@
             {
               "capturedAt": "2026-12-16T01:19:18.609Z",
               "stars": 5494
+            },
+            {
+              "capturedAt": "2026-12-16T21:48:16.076Z",
+              "stars": 5506
             }
           ]
         },
@@ -97961,7 +97943,7 @@
             "github-topic"
           ],
           "firstSeenAt": "2026-08-13T00:00:00Z",
-          "lastSeenAt": "2026-12-16T01:19:18.609Z"
+          "lastSeenAt": "2026-12-16T21:48:16.076Z"
         },
         "failures": [],
         "lastSuccessfulAt": "2026-11-03T02:56:42.794Z"
@@ -125909,17 +125891,13 @@
       "observations": {
         "repository": "Small-tailqwq/dsh-deep-whale",
         "github": {
-          "stars": 3199,
+          "stars": 3204,
           "license": "NOASSERTION",
           "archived": false,
           "lastPushAt": "2026-12-15T10:38:02Z",
           "latestReleaseAt": "2026-10-20T14:56:21Z",
-          "capturedAt": "2026-12-16T01:19:18.609Z",
+          "capturedAt": "2026-12-16T21:48:16.076Z",
           "starHistory": [
-            {
-              "capturedAt": "2026-10-26T13:19:20.094Z",
-              "stars": 2878
-            },
             {
               "capturedAt": "2026-10-26T19:23:40.307Z",
               "stars": 2888
@@ -126275,6 +126253,10 @@
             {
               "capturedAt": "2026-12-16T01:19:18.609Z",
               "stars": 3199
+            },
+            {
+              "capturedAt": "2026-12-16T21:48:16.076Z",
+              "stars": 3204
             }
           ]
         },
@@ -126293,7 +126275,7 @@
             "github-topic"
           ],
           "firstSeenAt": "2026-08-14T00:00:00Z",
-          "lastSeenAt": "2026-12-16T01:19:18.609Z"
+          "lastSeenAt": "2026-12-16T21:48:16.076Z"
         },
         "failures": [],
         "lastSuccessfulAt": "2026-11-03T02:56:42.794Z"
@@ -167723,10 +167705,10 @@
     }
   ],
   "candidateSummary": {
-    "total": 38851,
-    "checked": 36851,
-    "unchecked": 2000,
-    "admissionReady": 30512,
-    "hidden": 38851
+    "total": 38953,
+    "checked": 36911,
+    "unchecked": 2042,
+    "admissionReady": 30572,
+    "hidden": 38953
   }
 }
