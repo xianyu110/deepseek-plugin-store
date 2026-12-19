@@ -1,81 +1,81 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-19T02:18:24.059Z",
+  "checkedAt": "2026-12-19T08:03:51.733Z",
   "status": "partial",
   "sources": [
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/README.md",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "ok"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/README.zh.md",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "ok"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/index.html",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "failed"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/zh/index.html",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "failed"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/sitemap.xml",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "failed"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/feed.xml",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "failed"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/zh/feed.xml",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "failed"
     },
     {
       "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/plugins.json",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "failed"
     },
     {
       "url": "https://api.github.com/repos/awesome-dsh-plugin/awesome-dsh-plugin",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "ok"
     },
     {
       "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "ok"
     },
     {
       "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pulls?q=is%3Apr+is%3Aopen",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "ok"
     },
     {
       "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/issues?q=is%3Aissue+is%3Aopen",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "ok"
     },
     {
       "url": "https://awesome-dsh-plugin.com/",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "ok"
     },
     {
       "url": "https://awesome-dsh-plugin.com/sitemap.xml",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "ok"
     },
     {
       "url": "https://awesome-dsh-plugin.com/feed.xml",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
       "status": "ok"
     }
   ],
@@ -84,8 +84,8 @@
     "website": "https://awesome-dsh-plugin.com/",
     "repositoryReachable": true,
     "websiteReachable": true,
-    "stars": 26856,
-    "forks": 11870,
+    "stars": 26871,
+    "forks": 11890,
     "commitCount": 27636,
     "openPullRequests": 0,
     "openPullRequestNumbers": [],
@@ -119,8 +119,8 @@
       "Just for Fun"
     ],
     "categoryCount": 23,
-    "indexedPages": 3346,
-    "independentPluginPages": 1651,
+    "indexedPages": 3386,
+    "independentPluginPages": 1671,
     "recentAddedPages": [
       {
         "title": "mono-kit/dsh-sidechat-enhancements",
@@ -237,2219 +237,8 @@
         "kind": "content/data"
       }
     ],
-    "newCommits": [
-      {
-        "sha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "date": "2026-12-19T07:11:40+08:00",
-        "title": "chore: post-merge disclosures, zh desc, rename dates, revert shared screenshots, README sync (2026-12-19 R3)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/edb224dca23869b2220cf6bc55975a50bf853256",
-        "files": [
-          "M\tREADME.md",
-          "M\tREADME.zh.md",
-          "M\tdata/added-dates.json",
-          "M\tdata/plugins/ALexoyXD__dsh-free-time.yml",
-          "M\tdata/plugins/Anlerway__dsh-session-navigator.yml",
-          "M\tdata/plugins/HattabbI4__dsh-peak-notify.yml",
-          "M\tdata/plugins/JiuXiangZ__dsh-folder-grant.yml",
-          "M\tdata/plugins/KawaiiSparkle__dsh-newapi-pricing.yml",
-          "M\tdata/plugins/LBL667__dsh-image-engine.yml",
-          "M\tdata/plugins/LBL667__dsh-skills-engine.yml",
-          "M\tdata/plugins/SilverIodide42__dsh-session-consistency.yml",
-          "M\tdata/plugins/cpf505213159__dsh-season-fx.yml",
-          "M\tdata/plugins/fengmingdian-2__dsh-reply-overlay.yml",
-          "M\tdata/plugins/fengmingdian-2__dsh-screen-answer.yml",
-          "M\tdata/plugins/hu-p__hp-dsh-agent--packages-dsh-copy-library.yml",
-          "M\tdata/plugins/lsyan-l__dsh-session-delete-menu.yml",
-          "M\tdata/plugins/ohalo__session-handoff-summary.yml",
-          "M\tdata/plugins/qingweimahuadong__dsh-conversation-snapshot-restore-delete.yml",
-          "M\tdata/plugins/temotee2103__dsh-swoop.yml",
-          "M\tdata/screenshots.json"
-        ]
-      },
-      {
-        "sha": "41fe03ae661acc60118032913739decb8ef2f1cf",
-        "date": "2026-12-18T23:09:25Z",
-        "title": "chore: regenerate READMEs from data/plugins",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/41fe03ae661acc60118032913739decb8ef2f1cf",
-        "files": [
-          "M\tREADME.md",
-          "M\tREADME.zh.md"
-        ]
-      },
-      {
-        "sha": "c7d0362cb353abda0f6e7c301bb7e14f4fc9545b",
-        "date": "2026-12-19T07:09:23+08:00",
-        "title": "Add mono-kit/dsh-sidechat-enhancements (#24486)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/c7d0362cb353abda0f6e7c301bb7e14f4fc9545b",
-        "files": [
-          "A\tdata/plugins/mono-kit__dsh-sidechat-enhancements.yml"
-        ]
-      },
-      {
-        "sha": "e359b657cd93ae8b8e3b309d4555cdaa2d7388e2",
-        "date": "2026-12-19T07:09:19+08:00",
-        "title": "Remove G57651/dsh-diy-layout (#24485)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/e359b657cd93ae8b8e3b309d4555cdaa2d7388e2",
-        "files": [
-          "D\tdata/plugins/G57651__dsh-diy-layout.yml"
-        ]
-      },
-      {
-        "sha": "d77d4f08ecd5d41e9463ba9c8d5b9a18b3148908",
-        "date": "2026-12-19T07:09:16+08:00",
-        "title": "Add Nuo-cl/dsh-arknights-skins to Themes (#24483)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/d77d4f08ecd5d41e9463ba9c8d5b9a18b3148908",
-        "files": [
-          "A\tdata/plugins/Nuo-cl__dsh-arknights-skins.yml"
-        ]
-      },
-      {
-        "sha": "5747647a92f956e7c343189dadb05f27a4aa9128",
-        "date": "2026-12-19T07:09:12+08:00",
-        "title": "Remove G57651/dsh-one-click-restart, dsh-session-manager and dsh-dual-checkin (#24482)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/5747647a92f956e7c343189dadb05f27a4aa9128",
-        "files": [
-          "D\tdata/plugins/G57651__dsh-dual-checkin.yml",
-          "D\tdata/plugins/G57651__dsh-one-click-restart.yml"
-        ]
-      },
-      {
-        "sha": "8c263f4fdd5dadb2daae813f579fbdfb5c8df563",
-        "date": "2026-12-19T07:09:09+08:00",
-        "title": "Add HattabbI4/dsh-peak-notify (#24479)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/8c263f4fdd5dadb2daae813f579fbdfb5c8df563",
-        "files": [
-          "A\tdata/plugins/HattabbI4__dsh-peak-notify.yml"
-        ]
-      },
-      {
-        "sha": "118732c51f449ff584d720e6c2f3d0e9edbfc7a9",
-        "date": "2026-12-19T07:09:05+08:00",
-        "title": "Update description for buxu777/dsh-theme-buxu (#24478)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/118732c51f449ff584d720e6c2f3d0e9edbfc7a9",
-        "files": [
-          "M\tdata/plugins/buxu777__dsh-theme-buxu.yml"
-        ]
-      },
-      {
-        "sha": "778ece11884803af4d5bbfe2ba813ae5aecaf394",
-        "date": "2026-12-19T07:09:01+08:00",
-        "title": "chore(catalog): remove HTTP route admission note for dsh-enhance-prompt (#24476)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/778ece11884803af4d5bbfe2ba813ae5aecaf394",
-        "files": [
-          "M\tdata/plugins/diegosouzacdv__dsh-enhance-prompt.yml"
-        ]
-      },
-      {
-        "sha": "1e2d5632e330d2455ba4ef8e0d226278daa09143",
-        "date": "2026-12-19T07:08:57+08:00",
-        "title": "Add dsh-spend-ledger usage catalog entry (#24475)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/1e2d5632e330d2455ba4ef8e0d226278daa09143",
-        "files": [
-          "A\tdata/plugins/xiaobaga281__dsh-spend-ledger.yml"
-        ]
-      },
-      {
-        "sha": "e4005add71c8b72702631c58f7dab6cc3ac73d84",
-        "date": "2026-12-19T07:08:54+08:00",
-        "title": "Update spartawhy117/dsh-token-dash: 2.8.0 description (four entries, unified refresh, multi-agent sidebar) (#24474)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/e4005add71c8b72702631c58f7dab6cc3ac73d84",
-        "files": [
-          "M\tdata/plugins/spartawhy117__dsh-token-dash.yml"
-        ]
-      },
-      {
-        "sha": "1079c8826695b2a5ac7bbefde433634d26f0e661",
-        "date": "2026-12-18T23:08:49Z",
-        "title": "chore: regenerate READMEs from data/plugins",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/1079c8826695b2a5ac7bbefde433634d26f0e661",
-        "files": [
-          "M\tREADME.md",
-          "M\tREADME.zh.md"
-        ]
-      },
-      {
-        "sha": "89faa169fccd4722ef07952dd219ac81039f4011",
-        "date": "2026-12-19T07:08:46+08:00",
-        "title": "Add qingweimahuadong/dsh-shot-attach entry (#24473)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/89faa169fccd4722ef07952dd219ac81039f4011",
-        "files": [
-          "M\tdata/plugins/qingweimahuadong__dsh-shot-attach.yml"
-        ]
-      },
-      {
-        "sha": "69726b1303aa9cbefc8237d2633ff1a5340560f2",
-        "date": "2026-12-19T07:08:43+08:00",
-        "title": "Add qingweimahuadong/dsh-session-bettertoolbar entry (#24471)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/69726b1303aa9cbefc8237d2633ff1a5340560f2",
-        "files": [
-          "M\tdata/plugins/qingweimahuadong__dsh-session-bettertoolbar.yml"
-        ]
-      },
-      {
-        "sha": "4771fac57a4aacda4cac8c69cf0d9e1763a7cb1b",
-        "date": "2026-12-19T07:08:39+08:00",
-        "title": "Add qingweimahuadong/dsh-conversation-snapshot-restore-delete entry (#24470)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/4771fac57a4aacda4cac8c69cf0d9e1763a7cb1b",
-        "files": [
-          "M\tdata/plugins/qingweimahuadong__dsh-conversation-snapshot-restore-delete.yml"
-        ]
-      },
-      {
-        "sha": "51a1dba21368d2996089c279c70f130baef1fe94",
-        "date": "2026-12-19T07:08:35+08:00",
-        "title": "Add qingweimahuadong/dsh-approval-brief entry (#24469)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/51a1dba21368d2996089c279c70f130baef1fe94",
-        "files": [
-          "M\tdata/plugins/qingweimahuadong__dsh-approval-brief.yml"
-        ]
-      },
-      {
-        "sha": "4df48db766b4f7614a1e82a4ff955cff26ec9954",
-        "date": "2026-12-19T07:08:32+08:00",
-        "title": "chore(plugins): remove route-admission note for awaYFawa/dsh-fastboot (#24468)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/4df48db766b4f7614a1e82a4ff955cff26ec9954",
-        "files": [
-          "M\tdata/plugins/awaYFawa__dsh-fastboot.yml"
-        ]
-      },
-      {
-        "sha": "0a545a7de1f0f7778703bdfac610948e4098a6cd",
-        "date": "2026-12-19T07:08:28+08:00",
-        "title": "Add shuhe-ya/dsh-global-instructions (#24458)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/0a545a7de1f0f7778703bdfac610948e4098a6cd",
-        "files": [
-          "A\tdata/plugins/shuhe-ya__dsh-global-instructions.yml"
-        ]
-      },
-      {
-        "sha": "6cd37f65d6afc9276aabda3e9e50d28bc3775b69",
-        "date": "2026-12-19T07:08:25+08:00",
-        "title": "Add Konata9/dsh-terminal-toggle (#24455)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/6cd37f65d6afc9276aabda3e9e50d28bc3775b69",
-        "files": [
-          "A\tdata/plugins/Konata9__dsh-terminal-toggle.yml"
-        ]
-      },
-      {
-        "sha": "9096269fb989c050b46ef0bd02936489fac54aef",
-        "date": "2026-12-19T07:08:21+08:00",
-        "title": "Add Haozisa/dsh-body (#24450)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/9096269fb989c050b46ef0bd02936489fac54aef",
-        "files": [
-          "A\tdata/plugins/Haozisa__dsh-body.yml"
-        ]
-      },
-      {
-        "sha": "6c9955a30a1f31de7db15b41983821a930233b13",
-        "date": "2026-12-19T07:08:17+08:00",
-        "title": "Add JiangFanGao/dsh-api-quota (usage) (#24448)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/6c9955a30a1f31de7db15b41983821a930233b13",
-        "files": [
-          "A\tdata/plugins/JiangFanGao__dsh-api-quota.yml"
-        ]
-      },
-      {
-        "sha": "470f2d410149dbeb2ae0f0f79989cc9f72fb3800",
-        "date": "2026-12-19T07:08:13+08:00",
-        "title": "Use a stable release asset URL for dsh-model-hub (#24445)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/470f2d410149dbeb2ae0f0f79989cc9f72fb3800",
-        "files": [
-          "M\tdata/plugins/gqjason__dsh-model-hub.yml"
-        ]
-      },
-      {
-        "sha": "6f401d9820fd6770e06818ec7fe738e5469e67ef",
-        "date": "2026-12-19T07:08:10+08:00",
-        "title": "Add announcement-skill — announcement and contract compliance toolkit (#24444)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/6f401d9820fd6770e06818ec7fe738e5469e67ef",
-        "files": [
-          "A\tdata/plugins/xiaciyiding24__announcement-skill.yml"
-        ]
-      },
-      {
-        "sha": "3d4cf9e8ba84aefa089e1bd63f4cc5949029993b",
-        "date": "2026-12-19T07:08:06+08:00",
-        "title": "Update dsh-lanes description to 13 tools (#24442)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/3d4cf9e8ba84aefa089e1bd63f4cc5949029993b",
-        "files": [
-          "M\tdata/plugins/qiyuxi24__dsh-lanes.yml"
-        ]
-      },
-      {
-        "sha": "14f8a8cda37aabb1c0163d2d159245800febf4aa",
-        "date": "2026-12-19T07:08:03+08:00",
-        "title": "Add Yilin1in/dsh-peak-valley-scheduler (#24441)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/14f8a8cda37aabb1c0163d2d159245800febf4aa",
-        "files": [
-          "A\tdata/plugins/Yilin1in__dsh-peak-valley-scheduler.yml"
-        ]
-      },
-      {
-        "sha": "3f5d5f6d302855adb99f8e738480567a153543c0",
-        "date": "2026-12-19T07:07:59+08:00",
-        "title": "Add ArstraOBY/dsh-easy-style plugin (#24436)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/3f5d5f6d302855adb99f8e738480567a153543c0",
-        "files": [
-          "A\tdata/plugins/ArstraOBY__dsh-easy-style.yml"
-        ]
-      },
-      {
-        "sha": "a26dd65b199b2ff15a57fac61e0386a108cf4463",
-        "date": "2026-12-19T07:07:55+08:00",
-        "title": "Update kyle123740/dsh-message-recall description for v0.3.2 (#24434)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/a26dd65b199b2ff15a57fac61e0386a108cf4463",
-        "files": [
-          "M\tdata/plugins/kyle123740__dsh-message-recall.yml"
-        ]
-      },
-      {
-        "sha": "142a7a28de34565780f33f35ceb8c89a923eacf9",
-        "date": "2026-12-19T07:07:52+08:00",
-        "title": "Add MeliodasYa/dsh-jwt-audit (#24431)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/142a7a28de34565780f33f35ceb8c89a923eacf9",
-        "files": [
-          "A\tdata/plugins/MeliodasYa__dsh-jwt-audit.yml"
-        ]
-      },
-      {
-        "sha": "4453b14a609047d353de73c23a81a751c7657e7c",
-        "date": "2026-12-19T07:07:48+08:00",
-        "title": "Add MeliodasYa/dsh-proto-guard (#24430)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/4453b14a609047d353de73c23a81a751c7657e7c",
-        "files": [
-          "A\tdata/plugins/MeliodasYa__dsh-proto-guard.yml"
-        ]
-      },
-      {
-        "sha": "bd31833a3a5420361e75fbc3cb090b25319d9143",
-        "date": "2026-12-19T07:07:45+08:00",
-        "title": "Add MeliodasYa/dsh-deserialize-guard (#24429)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/bd31833a3a5420361e75fbc3cb090b25319d9143",
-        "files": [
-          "A\tdata/plugins/MeliodasYa__dsh-deserialize-guard.yml"
-        ]
-      },
-      {
-        "sha": "90a39ccdb4ee2eea36c67c731c74faa3f6cca6bf",
-        "date": "2026-12-19T07:07:41+08:00",
-        "title": "Add MeliodasYa/dsh-path-guard (#24428)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/90a39ccdb4ee2eea36c67c731c74faa3f6cca6bf",
-        "files": [
-          "A\tdata/plugins/MeliodasYa__dsh-path-guard.yml"
-        ]
-      },
-      {
-        "sha": "b4f2f1e6734c96ceff6dc2d0c664bb844f68ece0",
-        "date": "2026-12-19T07:07:38+08:00",
-        "title": "Add MeliodasYa/dsh-race-guard (#24427)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/b4f2f1e6734c96ceff6dc2d0c664bb844f68ece0",
-        "files": [
-          "A\tdata/plugins/MeliodasYa__dsh-race-guard.yml"
-        ]
-      },
-      {
-        "sha": "069354cd1d95114eed19ef49e8f7e5a7f1f0c502",
-        "date": "2026-12-19T07:07:34+08:00",
-        "title": "Update dsh-task-sweep description for 0.3.14 optional task-action auto-fold (#24425)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/069354cd1d95114eed19ef49e8f7e5a7f1f0c502",
-        "files": [
-          "M\tdata/plugins/42586152__dsh-task-sweep.yml"
-        ]
-      },
-      {
-        "sha": "3aa87409080aa23988409332ad81468e840339e8",
-        "date": "2026-12-18T23:07:29Z",
-        "title": "chore: regenerate READMEs from data/plugins",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/3aa87409080aa23988409332ad81468e840339e8",
-        "files": [
-          "M\tREADME.md",
-          "M\tREADME.zh.md"
-        ]
-      },
-      {
-        "sha": "bb9834a887350ee2f18069f93eae123f5887d0a4",
-        "date": "2026-12-19T07:07:26+08:00",
-        "title": "Bump LiuzhongjiKevin/dsh-session-fork-pr tarball to v0.5.2 (#24423)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/bb9834a887350ee2f18069f93eae123f5887d0a4",
-        "files": [
-          "M\tdata/plugins/LiuzhongjiKevin__dsh-session-fork-pr.yml"
-        ]
-      },
-      {
-        "sha": "8378756eac34664282bdfa3c2dba9e6c07dea788",
-        "date": "2026-12-19T07:07:23+08:00",
-        "title": "Add plugin: dsh-idea-board (#24422)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/8378756eac34664282bdfa3c2dba9e6c07dea788",
-        "files": [
-          "A\tdata/plugins/mingren8888__dsh-idea-board.yml"
-        ]
-      },
-      {
-        "sha": "7d488f007fdac62819d1bef9db0f30475f14638c",
-        "date": "2026-12-19T07:07:19+08:00",
-        "title": "chore: update dsh-question-shield tarball to v0.2.0 (#24420)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/7d488f007fdac62819d1bef9db0f30475f14638c",
-        "files": [
-          "M\tdata/plugins/skyskyskyl__dsh-question-shield.yml"
-        ]
-      },
-      {
-        "sha": "14146903e94d47476824aaf854197197776b2027",
-        "date": "2026-12-19T07:07:16+08:00",
-        "title": "Update CanaryJing whale-maid preset to v3.3.0 for DSH 0.3 (#24417)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/14146903e94d47476824aaf854197197776b2027",
-        "files": [
-          "M\tdata/plugins/CanaryJing__dsh-big-fat-whale-maid-adaptive.yml"
-        ]
-      },
-      {
-        "sha": "0f2bf952309cb451c6a47d2e5793677652510c6d",
-        "date": "2026-12-19T07:07:12+08:00",
-        "title": "Update DomCraft (v0.3.6) and ClaimDiff (v0.2.10) tarballs (#24414)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/0f2bf952309cb451c6a47d2e5793677652510c6d",
-        "files": [
-          "M\tdata/plugins/gifts1912__ClaimDiff--packages-harness.yml",
-          "M\tdata/plugins/gifts1912__frontend-ui-design-linter-domcraft--packages-harness.yml"
-        ]
-      },
-      {
-        "sha": "4b6e9db247c0890a5d91221c3fa5f73ee4d76dac",
-        "date": "2026-12-19T07:07:08+08:00",
-        "title": "Update Anlerway/dsh-session-navigator description (#24411)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/4b6e9db247c0890a5d91221c3fa5f73ee4d76dac",
-        "files": [
-          "M\tdata/plugins/Anlerway__dsh-session-navigator.yml"
-        ]
-      },
-      {
-        "sha": "5eb41a12477fc8a955a4fe60ec1e6d54d9634e78",
-        "date": "2026-12-19T07:07:05+08:00",
-        "title": "Update dsh-document-reader description (v2.2.0: notes editor, drag to reorder, backlinks, note tool) (#24409)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/5eb41a12477fc8a955a4fe60ec1e6d54d9634e78",
-        "files": [
-          "M\tdata/plugins/wangjianghu__dsh-document-reader.yml"
-        ]
-      },
-      {
-        "sha": "a9797e90f41f34e1a35e36cb980d6b43e1f7d2a8",
-        "date": "2026-12-19T07:07:01+08:00",
-        "title": "Add entry for erlingmijiang/dsh-llm-wiki-plus (#24407)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/a9797e90f41f34e1a35e36cb980d6b43e1f7d2a8",
-        "files": [
-          "A\tdata/plugins/erlingmijiang__dsh-llm-wiki-plus.yml"
-        ]
-      },
-      {
-        "sha": "4b5a0a46cabeaf512aff77e885b2e2797cd82268",
-        "date": "2026-12-19T07:06:57+08:00",
-        "title": "feat: add nzyaltair/dsh-custom-theme (#24406)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/4b5a0a46cabeaf512aff77e885b2e2797cd82268",
-        "files": [
-          "A\tdata/plugins/nzyaltair__dsh-custom-theme.yml"
-        ]
-      },
-      {
-        "sha": "172b5bc1f8aa97a534cb3c8dacfb8c94ee5afb3f",
-        "date": "2026-12-19T07:06:54+08:00",
-        "title": "Add ccr-wer/dsh-xmarket (#24405)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/172b5bc1f8aa97a534cb3c8dacfb8c94ee5afb3f",
-        "files": [
-          "A\tdata/plugins/ccr-wer__dsh-xmarket.yml"
-        ]
-      },
-      {
-        "sha": "a50722b05429bf5b4e9f4f1954695209801b9086",
-        "date": "2026-12-19T07:06:50+08:00",
-        "title": "Update Yu-tao-Li/dsh-computer-use-win description for v0.7.1 (#24404)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/a50722b05429bf5b4e9f4f1954695209801b9086",
-        "files": [
-          "M\tdata/plugins/Yu-tao-Li__dsh-computer-use-win.yml"
-        ]
-      },
-      {
-        "sha": "0a5e8fab356261af9b1cf99477099771e6b8b1ec",
-        "date": "2026-12-19T07:06:46+08:00",
-        "title": "Add session-handoff-summary plugin entry (#24403)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/0a5e8fab356261af9b1cf99477099771e6b8b1ec",
-        "files": [
-          "A\tdata/plugins/ohalo__session-handoff-summary.yml"
-        ]
-      },
-      {
-        "sha": "e8d398c097695e629f64eb6fc5e9c4ebd66968d0",
-        "date": "2026-12-19T07:06:42+08:00",
-        "title": "Add MoYu-YYDS666/dsh-hide-update-button to ui (#24402)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/e8d398c097695e629f64eb6fc5e9c4ebd66968d0",
-        "files": [
-          "A\tdata/plugins/MoYu-YYDS666__dsh-hide-update-button.yml"
-        ]
-      },
-      {
-        "sha": "2e978ba250d79a91a0525513c7ab7802fde16e09",
-        "date": "2026-12-19T07:06:39+08:00",
-        "title": "docs: refresh dsh-turn-sieve for 1.4.3 with concise bilingual descriptions (#24401)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/2e978ba250d79a91a0525513c7ab7802fde16e09",
-        "files": [
-          "M\tdata/plugins/GuYou9799__dsh-turn-sieve.yml"
-        ]
-      },
-      {
-        "sha": "d50e7260bfcb80ba23f1418d5138e2a2c5ee20be",
-        "date": "2026-12-19T07:06:35+08:00",
-        "title": "Rename plugin listing to dsh-myintent (#24400)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/d50e7260bfcb80ba23f1418d5138e2a2c5ee20be",
-        "files": [
-          "D\tdata/plugins/angel291592__Intent-Router.yml",
-          "A\tdata/plugins/angel291592__dsh-myintent.yml"
-        ]
-      },
-      {
-        "sha": "b9dc9fa240342301306d25c7453fd6f986aeb082",
-        "date": "2026-12-19T07:06:31+08:00",
-        "title": "Update DoYourWeb to 0.3.1 for native DSH Computer Use (#24399)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/b9dc9fa240342301306d25c7453fd6f986aeb082",
-        "files": [
-          "M\tdata/plugins/SheepofSheep__dsh-doyourweb.yml"
-        ]
-      },
-      {
-        "sha": "27fec81d646c59652e7ba98200543f414cc9390e",
-        "date": "2026-12-19T07:06:27+08:00",
-        "title": "Add dsh-toolkit plan-goal, contract-dashboard and model-defaults (#24398)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/27fec81d646c59652e7ba98200543f414cc9390e",
-        "files": [
-          "A\tdata/plugins/Kascox__dsh-toolkit-contract-dashboard.yml",
-          "A\tdata/plugins/Kascox__dsh-toolkit-model-defaults.yml",
-          "A\tdata/plugins/Kascox__dsh-toolkit-plan-goal.yml"
-        ]
-      },
-      {
-        "sha": "0f03df16b69512169b428fd489bf20100034f319",
-        "date": "2026-12-19T07:06:24+08:00",
-        "title": "Update 1234ab484/dsh-question native support note (#24397)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/0f03df16b69512169b428fd489bf20100034f319",
-        "files": [
-          "M\tdata/plugins/1234ab484__dsh-question.yml"
-        ]
-      },
-      {
-        "sha": "eb35d580542bb9196fbf390eb6293115cc3a4f5d",
-        "date": "2026-12-19T07:06:20+08:00",
-        "title": "Update icanfinish11/dsh-context-mode description (#24396)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/eb35d580542bb9196fbf390eb6293115cc3a4f5d",
-        "files": [
-          "M\tdata/plugins/icanfinish11__dsh-context-mode.yml"
-        ]
-      },
-      {
-        "sha": "e56e8146a997a5902d0dbad4a91aedd399accab5",
-        "date": "2026-12-19T07:06:16+08:00",
-        "title": "Update SilverIodide42/dsh-session-consistency tarball to v0.1.4 (#24395)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/e56e8146a997a5902d0dbad4a91aedd399accab5",
-        "files": [
-          "M\tdata/plugins/SilverIodide42__dsh-session-consistency.yml"
-        ]
-      },
-      {
-        "sha": "ad2b8b31649d09c362daf92ab63ec0a0e448ebbc",
-        "date": "2026-12-19T07:06:13+08:00",
-        "title": "Add 0disoft/dsh-natural-korean to Identity & Communication (#24394)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/ad2b8b31649d09c362daf92ab63ec0a0e448ebbc",
-        "files": [
-          "A\tdata/plugins/0disoft__dsh-natural-korean.yml"
-        ]
-      },
-      {
-        "sha": "9fc78108c54557231fb4b1848c8df58858b176f3",
-        "date": "2026-12-19T07:06:09+08:00",
-        "title": "Update dsh-desktop-notify for DSH 0.3.0-rc.4 (#24393)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/9fc78108c54557231fb4b1848c8df58858b176f3",
-        "files": [
-          "M\tdata/plugins/HonestShine__dsh-desktop-notify.yml"
-        ]
-      },
-      {
-        "sha": "b69ffa6224b538c27bc9811336a39d8e477f7be6",
-        "date": "2026-12-19T07:06:05+08:00",
-        "title": "dsh-shell-switch: add pwsh/PowerShell to the description (#24391)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/b69ffa6224b538c27bc9811336a39d8e477f7be6",
-        "files": [
-          "M\tdata/plugins/tianxingdao__dsh-shell-switch.yml"
-        ]
-      },
-      {
-        "sha": "bf49250bb227bed03dfb5045e136ba435cc10696",
-        "date": "2026-12-19T07:06:01+08:00",
-        "title": "Add dsh-brand-holo (#24390)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/bf49250bb227bed03dfb5045e136ba435cc10696",
-        "files": [
-          "A\tdata/plugins/mwell3671__dsh-brand-holo.yml"
-        ]
-      },
-      {
-        "sha": "bfe7311d3e0ae47a1646994ebfdb509503e59e5c",
-        "date": "2026-12-19T07:05:58+08:00",
-        "title": "Add yuchengpersonal/dsh-workspace-folders (#24389)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/bfe7311d3e0ae47a1646994ebfdb509503e59e5c",
-        "files": [
-          "A\tdata/plugins/yuchengpersonal__dsh-workspace-folders.yml"
-        ]
-      },
-      {
-        "sha": "20d24b7e890ce3c557ad69d9b5e10b9decfa1c63",
-        "date": "2026-12-18T23:05:52Z",
-        "title": "chore: regenerate READMEs from data/plugins",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/20d24b7e890ce3c557ad69d9b5e10b9decfa1c63",
-        "files": [
-          "M\tREADME.md",
-          "M\tREADME.zh.md"
-        ]
-      },
-      {
-        "sha": "f5fa3b17b32d6d53aedc76a0e8cecd24a2b253e8",
-        "date": "2026-12-19T07:05:49+08:00",
-        "title": "Point the usage-panel-plus entry at the 0.3.1 release (#24388)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/f5fa3b17b32d6d53aedc76a0e8cecd24a2b253e8",
-        "files": [
-          "M\tdata/plugins/SilverIodide42__dsh-usage-panel-plus.yml"
-        ]
-      },
-      {
-        "sha": "1bf013d7672d7b9865be7baa2bd24bb6f683a13d",
-        "date": "2026-12-19T07:05:46+08:00",
-        "title": "Update mzzsfy/dsh-plugin description: usage-panel (#24387)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/1bf013d7672d7b9865be7baa2bd24bb6f683a13d",
-        "files": [
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-usage-panel.yml"
-        ]
-      },
-      {
-        "sha": "5c872e90cb444de89c68ef44c66d73c8edf14e5d",
-        "date": "2026-12-19T07:05:42+08:00",
-        "title": "Update mzzsfy/dsh-plugin descriptions: shell-select, stock-assistant, turn-notify (#24386)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/5c872e90cb444de89c68ef44c66d73c8edf14e5d",
-        "files": [
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-shell-select.yml",
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-stock-assistant.yml",
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-turn-notify.yml"
-        ]
-      },
-      {
-        "sha": "1319b8cbe6c5c4ae05b29d803c22a130d0e824f6",
-        "date": "2026-12-19T07:05:39+08:00",
-        "title": "Update mzzsfy/dsh-plugin descriptions: maintain, session-manager, settings-nav-icons (#24385)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/1319b8cbe6c5c4ae05b29d803c22a130d0e824f6",
-        "files": [
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-maintain.yml",
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-session-manager.yml",
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-settings-nav-icons.yml"
-        ]
-      },
-      {
-        "sha": "bba3a733605be90a62ce1bf1f1780968d999bef8",
-        "date": "2026-12-19T07:05:35+08:00",
-        "title": "Add LiuZhiDun/continue-learning (#24384)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/bba3a733605be90a62ce1bf1f1780968d999bef8",
-        "files": [
-          "A\tdata/plugins/LiuZhiDun__continue-learning.yml"
-        ]
-      },
-      {
-        "sha": "d469798c150cae0a4d57467f63451f0f4d2df527",
-        "date": "2026-12-18T23:05:29Z",
-        "title": "chore: regenerate READMEs from data/plugins",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/d469798c150cae0a4d57467f63451f0f4d2df527",
-        "files": [
-          "M\tREADME.md",
-          "M\tREADME.zh.md"
-        ]
-      },
-      {
-        "sha": "244abe678abc65381243b99b988dc8b6d152b47b",
-        "date": "2026-12-19T07:04:59+08:00",
-        "title": "Update mzzsfy/dsh-plugin descriptions: cron-board, keep-working, llm-pi-gateway (#24383)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/244abe678abc65381243b99b988dc8b6d152b47b",
-        "files": [
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-cron-board.yml",
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-keep-working.yml",
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-llm-pi-gateway.yml"
-        ]
-      },
-      {
-        "sha": "2e61062f1b651cbf16bb04dfc5443415b01b8186",
-        "date": "2026-12-19T07:04:56+08:00",
-        "title": "Update mzzsfy/dsh-plugin descriptions: auto-trust-all, bug-perf, context-manager (#24382)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/2e61062f1b651cbf16bb04dfc5443415b01b8186",
-        "files": [
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-auto-trust-all.yml",
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-bug-perf.yml",
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-context-manager.yml"
-        ]
-      },
-      {
-        "sha": "2459c9673626363d6124f2601b572831a54483fb",
-        "date": "2026-12-19T07:04:53+08:00",
-        "title": "Update BOlantha/dsh-composer-beam to v1.3.1 (#24381)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/2459c9673626363d6124f2601b572831a54483fb",
-        "files": [
-          "M\tdata/plugins/BOlantha__dsh-composer-beam.yml"
-        ]
-      },
-      {
-        "sha": "d5f076873faec5da0391fc2fd5e37b6ddd3715f8",
-        "date": "2026-12-19T07:04:49+08:00",
-        "title": "Update mzzsfy/dsh-plugin descriptions: tool-gate, think-expand, usage-dash (#24380)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/d5f076873faec5da0391fc2fd5e37b6ddd3715f8",
-        "files": [
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-think-expand.yml",
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-tool-gate.yml",
-          "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-usage-dash.yml"
-        ]
-      },
-      {
-        "sha": "3f2d0cfdb44c28e339c7ed060b01c075eb0b6152",
-        "date": "2026-12-19T07:04:45+08:00",
-        "title": "Add JiuXiangZ/dsh-folder-grant (#24379)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/3f2d0cfdb44c28e339c7ed060b01c075eb0b6152",
-        "files": [
-          "A\tdata/plugins/JiuXiangZ__dsh-folder-grant.yml"
-        ]
-      },
-      {
-        "sha": "146db01c04b33136e35eda0db72dd0f76a86a7c6",
-        "date": "2026-12-19T07:04:41+08:00",
-        "title": "Add Wakefile to identity plugins (#24378)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/146db01c04b33136e35eda0db72dd0f76a86a7c6",
-        "files": [
-          "A\tdata/plugins/airkate36__Wakefile.yml"
-        ]
-      },
-      {
-        "sha": "7270c38a457559cee5982e50ebd61d2324266e38",
-        "date": "2026-12-19T07:04:38+08:00",
-        "title": "Add xqcherry/dsh-fast-gpt (#24377)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/7270c38a457559cee5982e50ebd61d2324266e38",
-        "files": [
-          "A\tdata/plugins/xqcherry__dsh-fast-gpt.yml"
-        ]
-      },
-      {
-        "sha": "69c4ed360796c85a79dcb0667fc179cb1c2bcebd",
-        "date": "2026-12-19T07:04:34+08:00",
-        "title": "Update zhangj1164/dsh-mega-plugins#dsh-telemetry entry: retry transient EPERM/EBUSY writes (#24374)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/69c4ed360796c85a79dcb0667fc179cb1c2bcebd",
-        "files": [
-          "M\tdata/plugins/zhangj1164__dsh-mega-plugins--packages-telemetry-dsh-telemetry.yml"
-        ]
-      },
-      {
-        "sha": "86a96e50c2835ec0889cfd3d5d6454eedf8e043a",
-        "date": "2026-12-19T07:04:30+08:00",
-        "title": "Update fengmingdian-2 entries: route auth, manual start, Chinese descriptions (#24372)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/86a96e50c2835ec0889cfd3d5d6454eedf8e043a",
-        "files": [
-          "M\tdata/plugins/fengmingdian-2__dsh-reply-overlay.yml",
-          "M\tdata/plugins/fengmingdian-2__dsh-screen-answer.yml"
-        ]
-      },
-      {
-        "sha": "b0e29be3eb8d3f3fb7ed6f7e98ef7242935be192",
-        "date": "2026-12-19T07:04:26+08:00",
-        "title": "market: dsh-pdf-workbench 2.1.0 — tarball (#24371)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/b0e29be3eb8d3f3fb7ed6f7e98ef7242935be192",
-        "files": [
-          "M\tdata/plugins/minggemofashi__dsh-pdf-workbench.yml"
-        ]
-      },
-      {
-        "sha": "e3687d1dd7d5385df8feee06543358e4609f7914",
-        "date": "2026-12-19T07:04:23+08:00",
-        "title": "Add Resell Pro to the DeepSeek Harness tools catalog (#24369)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/e3687d1dd7d5385df8feee06543358e4609f7914",
-        "files": [
-          "A\tdata/plugins/flipradar__resell-pro-claude-plugin.yml"
-        ]
-      },
-      {
-        "sha": "8c0426f52e90535474d73e4745d7f25abe00bc5f",
-        "date": "2026-12-19T07:04:19+08:00",
-        "title": "Add dsh-chatlike to the plugin catalog (#24368)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/8c0426f52e90535474d73e4745d7f25abe00bc5f",
-        "files": [
-          "A\tdata/plugins/ADgirmy__dsh-chatlike.yml"
-        ]
-      },
-      {
-        "sha": "45299dd9bdbb9d4c532d6087c5b7790e53de9afd",
-        "date": "2026-12-19T07:04:15+08:00",
-        "title": "Add ryanmovie/dsh-mobile-selection-quote (#24366)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/45299dd9bdbb9d4c532d6087c5b7790e53de9afd",
-        "files": [
-          "A\tdata/plugins/ryanmovie__dsh-mobile-selection-quote.yml"
-        ]
-      },
-      {
-        "sha": "58c195b610b3533255e87e572e7dcdb83a076578",
-        "date": "2026-12-19T07:04:11+08:00",
-        "title": "Add DingLiPlus/dsh-t3-model-picker-enhanced (#24363)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/58c195b610b3533255e87e572e7dcdb83a076578",
-        "files": [
-          "A\tdata/plugins/DingLiPlus__dsh-t3-model-picker-enhanced.yml"
-        ]
-      },
-      {
-        "sha": "3bd1dd4de8d0e37f68765b60e549c230d5c0d5eb",
-        "date": "2026-12-19T07:04:08+08:00",
-        "title": "Update DSH-SKILL-FORGE entry: batch export, global skill guidance and DSH 0.3.0 compatibility (#24362)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/3bd1dd4de8d0e37f68765b60e549c230d5c0d5eb",
-        "files": [
-          "M\tdata/plugins/state-Blomm__DSH-SKILL-FORGE.yml"
-        ]
-      },
-      {
-        "sha": "8f1d9fdad188ba613452e273474ac78f345801c8",
-        "date": "2026-12-19T07:04:04+08:00",
-        "title": "Update description for shuxidemosheng/dsh-almanac (#24361)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/8f1d9fdad188ba613452e273474ac78f345801c8",
-        "files": [
-          "M\tdata/plugins/shuxidemosheng__dsh-almanac.yml"
-        ]
-      },
-      {
-        "sha": "b8e2b1e9e3d77a2cce06d11b7136ee3edde0e460",
-        "date": "2026-12-19T07:04:01+08:00",
-        "title": "Add fengmingdian-2/reinventing-the-translation-wheel (#24359)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/b8e2b1e9e3d77a2cce06d11b7136ee3edde0e460",
-        "files": [
-          "A\tdata/plugins/fengmingdian-2__reinventing-the-translation-wheel.yml"
-        ]
-      },
-      {
-        "sha": "21ff8afc939cd5d66024747516c499e052e2afca",
-        "date": "2026-12-19T07:03:57+08:00",
-        "title": "Add cjj66696/dsh-swarm-pet (#24358)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/21ff8afc939cd5d66024747516c499e052e2afca",
-        "files": [
-          "A\tdata/plugins/cjj66696__dsh-swarm-pet.yml"
-        ]
-      },
-      {
-        "sha": "a4c4daa4836f2bbdc7ee806c9a9add43e15e70e1",
-        "date": "2026-12-19T07:03:53+08:00",
-        "title": "Add Oldmanspider/CLIP-Monitor to usage (#24357)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/a4c4daa4836f2bbdc7ee806c9a9add43e15e70e1",
-        "files": [
-          "A\tdata/plugins/Oldmanspider__CLIP-Monitor.yml"
-        ]
-      },
-      {
-        "sha": "78e0b715e1430cec8e481b48a038d1acbc396e7b",
-        "date": "2026-12-19T07:03:49+08:00",
-        "title": "Update Azhu9701/dsh-caileme description for 0.8 features (#24356)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/78e0b715e1430cec8e481b48a038d1acbc396e7b",
-        "files": [
-          "M\tdata/plugins/Azhu9701__dsh-caileme.yml"
-        ]
-      },
-      {
-        "sha": "6e9cbe9d0cb170b11c6acd1d4e7b64c0d61ac5d2",
-        "date": "2026-12-19T07:03:45+08:00",
-        "title": "Add 123456azngz-dot/dsh-dag-fanout (#24352)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/6e9cbe9d0cb170b11c6acd1d4e7b64c0d61ac5d2",
-        "files": [
-          "A\tdata/plugins/123456azngz-dot__dsh-dag-fanout.yml"
-        ]
-      },
-      {
-        "sha": "e962befd9190e3651fa49c95748b356544c13108",
-        "date": "2026-12-19T07:03:42+08:00",
-        "title": "Add Hy-ou/dsh-theme-levitate theme (#24351)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/e962befd9190e3651fa49c95748b356544c13108",
-        "files": [
-          "A\tdata/plugins/Hy-ou__dsh-theme-levitate.yml"
-        ]
-      },
-      {
-        "sha": "8b3967f9005eb780ef835f7fa6224a2264511647",
-        "date": "2026-12-19T07:03:38+08:00",
-        "title": "Add metal-huang/dsh-session-recap#dsh-session-recap (#24350)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/8b3967f9005eb780ef835f7fa6224a2264511647",
-        "files": [
-          "A\tdata/plugins/metal-huang__dsh-session-recap--packages-dsh-session-recap.yml"
-        ]
-      },
-      {
-        "sha": "ea6fec507ef69d7bc4356b5240769ab21bbd1baf",
-        "date": "2026-12-19T07:03:34+08:00",
-        "title": "Update Kingzhoudk/dsh-grill: standard/hard/max levels and host-enforced gate (#24349)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/ea6fec507ef69d7bc4356b5240769ab21bbd1baf",
-        "files": [
-          "M\tdata/plugins/Kingzhoudk__dsh-grill.yml"
-        ]
-      },
-      {
-        "sha": "c96afd1d4556aadd360109c61538b7c027a8e860",
-        "date": "2026-12-19T07:03:30+08:00",
-        "title": "Add Cheso Image and Poster plugins (#24348)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/c96afd1d4556aadd360109c61538b7c027a8e860",
-        "files": [
-          "A\tdata/plugins/cheso-ai-platform__dsh-cheso-image.yml",
-          "A\tdata/plugins/cheso-ai-platform__dsh-cheso-poster.yml"
-        ]
-      },
-      {
-        "sha": "40328644ae12c116ae9567d8c3c2556f2c81ab58",
-        "date": "2026-12-19T07:03:26+08:00",
-        "title": "Add Cheso PPT and Video plugins (#24347)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/40328644ae12c116ae9567d8c3c2556f2c81ab58",
-        "files": [
-          "A\tdata/plugins/cheso-ai-platform__dsh-cheso-ppt.yml",
-          "A\tdata/plugins/cheso-ai-platform__dsh-cheso-video.yml"
-        ]
-      },
-      {
-        "sha": "f4358c3023957165688b06bdc7a9156624dc2199",
-        "date": "2026-12-19T07:03:23+08:00",
-        "title": "Add dsh-copy-library plugin (#24345)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/f4358c3023957165688b06bdc7a9156624dc2199",
-        "files": [
-          "A\tdata/plugins/hu-p__hp-dsh-agent--packages-dsh-copy-library.yml"
-        ]
-      },
-      {
-        "sha": "543125b3df4075623cdb34203b1fd6aa2ada3985",
-        "date": "2026-12-19T07:03:19+08:00",
-        "title": "Add icon to dsh-conversation-finder entry (#24344)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/543125b3df4075623cdb34203b1fd6aa2ada3985",
-        "files": [
-          "M\tdata/plugins/weedlu__dsh-conversation-finder.yml"
-        ]
-      },
-      {
-        "sha": "695a8adb5aec1f344ea18845c0bfaf4df1d1f4ad",
-        "date": "2026-12-19T07:03:15+08:00",
-        "title": "Add Gigi1231899/dsh-plugin-career_mentor (#24343)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/695a8adb5aec1f344ea18845c0bfaf4df1d1f4ad",
-        "files": [
-          "A\tdata/plugins/Gigi1231899__dsh-plugin-career_mentor.yml"
-        ]
-      },
-      {
-        "sha": "5d5fab50e3b557abcd11bcff1b670d0cc03c7530",
-        "date": "2026-12-19T07:03:11+08:00",
-        "title": "Add icon to dsh-browser-element-picker entry (#24342)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/5d5fab50e3b557abcd11bcff1b670d0cc03c7530",
-        "files": [
-          "M\tdata/plugins/weedlu__dsh-browser-element-picker.yml"
-        ]
-      },
-      {
-        "sha": "3f1e30ee19dff13491bf6e3ab3966641d7f4c7c1",
-        "date": "2026-12-19T07:03:08+08:00",
-        "title": "Add Antigravity, Devin and Baidu DuMate model providers from lili-luo (#24338)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/3f1e30ee19dff13491bf6e3ab3966641d7f4c7c1",
-        "files": [
-          "A\tdata/plugins/lili-luo__dsh-plugin-bundle--dsh-llm-antigravity-acp.yml",
-          "A\tdata/plugins/lili-luo__dsh-plugin-bundle--dsh-llm-devin-acp.yml",
-          "A\tdata/plugins/lili-luo__dsh-plugin-bundle--dsh-llm-dumate.yml"
-        ]
-      },
-      {
-        "sha": "ca6c6802b390d04c368fa9da56149290fbe204d0",
-        "date": "2026-12-19T07:03:04+08:00",
-        "title": "Add adamcjm/dsh-workbuddy-sky-theme (#24336)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/ca6c6802b390d04c368fa9da56149290fbe204d0",
-        "files": [
-          "A\tdata/plugins/adamcjm__dsh-workbuddy-sky-theme.yml"
-        ]
-      },
-      {
-        "sha": "10b1d2cee8ede30fa53e24dbd56704eff5446530",
-        "date": "2026-12-19T07:03:00+08:00",
-        "title": "chore(entry): bump prebuilt release tarball for NewSpringWei/dsh-subagent-acp-ui to v0.1.4 (#24328)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/10b1d2cee8ede30fa53e24dbd56704eff5446530",
-        "files": [
-          "M\tdata/plugins/NewSpringWei__dsh-subagent-acp-ui.yml"
-        ]
-      },
-      {
-        "sha": "50e5612f61678352d1849b43a9ade4bfda40cfeb",
-        "date": "2026-12-19T07:02:57+08:00",
-        "title": "Update KeepFix and WarmPass: repositories renamed (#24327)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/50e5612f61678352d1849b43a9ade4bfda40cfeb",
-        "files": [
-          "D\tdata/plugins/gifts1912__KeepFix--packages-harness.yml",
-          "D\tdata/plugins/gifts1912__WarmPass--packages-harness.yml",
-          "A\tdata/plugins/gifts1912__ai-chat-history-resume-session-handoff-claude-code-codex-cursor-warmpass--packages-harness.yml",
-          "A\tdata/plugins/gifts1912__code-refactoring-regression-guardrail-git-bug-fix-keepfix--packages-harness.yml"
-        ]
-      },
-      {
-        "sha": "4d617af93f7079ab59077bf2f9737e1a775b9900",
-        "date": "2026-12-19T07:02:53+08:00",
-        "title": "Add aniu66y-source/dsh-tool-call-guard to plugin catalog (#24326)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/4d617af93f7079ab59077bf2f9737e1a775b9900",
-        "files": [
-          "A\tdata/plugins/aniu66y-source__dsh-tool-call-guard.yml"
-        ]
-      },
-      {
-        "sha": "2a359b3c62c99d02c5bf28ab3dafea6546d86e18",
-        "date": "2026-12-19T07:02:49+08:00",
-        "title": "Update Product Workbench to 0.1.0-alpha.80 and include Chinese search names (#24324)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/2a359b3c62c99d02c5bf28ab3dafea6546d86e18",
-        "files": [
-          "M\tdata/plugins/Ethanyuan802__dsh-product-workbench.yml"
-        ]
-      },
-      {
-        "sha": "3d98b8d85bed890f816f523f45535dd024cf635e",
-        "date": "2026-12-19T07:02:45+08:00",
-        "title": "Update dsh-org-talent catalog entry to 1.38.0 (#24321)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/3d98b8d85bed890f816f523f45535dd024cf635e",
-        "files": [
-          "M\tdata/plugins/MagicMOl__dsh-org-talent.yml"
-        ]
-      },
-      {
-        "sha": "7d8bed6aae3d1b83f87be509bcea6398932af275",
-        "date": "2026-12-19T07:02:41+08:00",
-        "title": "Add keinbk/egressgate#dsh-egressgate (#24320)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/7d8bed6aae3d1b83f87be509bcea6398932af275",
-        "files": [
-          "A\tdata/plugins/keinbk__egressgate--plugins-dsh-egressgate.yml"
-        ]
-      },
-      {
-        "sha": "89c0924a4bf3bbffae86ae35d16a059caf093c71",
-        "date": "2026-12-19T07:02:38+08:00",
-        "title": "Add Rndlab/live-subscriber to Tools (#24318)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/89c0924a4bf3bbffae86ae35d16a059caf093c71",
-        "files": [
-          "A\tdata/plugins/Rndlab__live-subscriber.yml"
-        ]
-      },
-      {
-        "sha": "f13c98b8ac7f433e5bd7b1267003717079cbd9b1",
-        "date": "2026-12-19T07:02:34+08:00",
-        "title": "Update ashtina980-arch/dsh-ai-girl-office description (#24314)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/f13c98b8ac7f433e5bd7b1267003717079cbd9b1",
-        "files": [
-          "M\tdata/plugins/ashtina980-arch__dsh-ai-girl-office.yml"
-        ]
-      },
-      {
-        "sha": "ebb54359d0d50229438c28e5a75f749c62cda3e1",
-        "date": "2026-12-19T07:02:31+08:00",
-        "title": "Add raccoon0v0/dsh-auto-session-grouper to the plugin list (#24294)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/ebb54359d0d50229438c28e5a75f749c62cda3e1",
-        "files": [
-          "A\tdata/plugins/raccoon0v0__dsh-auto-session-grouper.yml"
-        ]
-      },
-      {
-        "sha": "2b5edc136cadbb96f923ba18269266d8d13acc19",
-        "date": "2026-12-19T07:02:27+08:00",
-        "title": "Add dsh-agenthub to plugin catalog (#24280)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/2b5edc136cadbb96f923ba18269266d8d13acc19",
-        "files": [
-          "A\tdata/plugins/inner-purity__dsh-agenthub.yml"
-        ]
-      },
-      {
-        "sha": "08f66529d5561cd0f266693465ce75f8a4b05e54",
-        "date": "2026-12-19T07:02:23+08:00",
-        "title": "Add caticat/dsh-desk-pet v0.5.0 (像素大肥鱼) to UI plugins (#24240)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/08f66529d5561cd0f266693465ce75f8a4b05e54",
-        "files": [
-          "A\tdata/plugins/caticat__dsh-desk-pet.yml"
-        ]
-      },
-      {
-        "sha": "ca05c008fff5fe5b92cc703c040fdf85ce63b22c",
-        "date": "2026-12-19T07:02:20+08:00",
-        "title": "upload some changes of Genshinbro101/dsh-Real-time-interaction (#24214)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/ca05c008fff5fe5b92cc703c040fdf85ce63b22c",
-        "files": [
-          "A\tdata/plugins/Genshinbro101__dsh-Real-time-interaction.yml"
-        ]
-      },
-      {
-        "sha": "2df17e78a75722cc62c1766a766d460be9a81c1f",
-        "date": "2026-12-19T07:02:16+08:00",
-        "title": "Update dsh-claude-pet entry for 0.5.0 liquid glass (#24212)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/2df17e78a75722cc62c1766a766d460be9a81c1f",
-        "files": [
-          "M\tdata/plugins/JERRY-hub26__dsh-claude-pet.yml"
-        ]
-      },
-      {
-        "sha": "84a2d046848af2cb5a36c38dd782dc7f676da65e",
-        "date": "2026-12-19T07:02:13+08:00",
-        "title": "Add Kyle-li-marshall/dsh-figma-arkui (#24175)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/84a2d046848af2cb5a36c38dd782dc7f676da65e",
-        "files": [
-          "A\tdata/plugins/Kyle-li-marshall__dsh-figma-arkui.yml"
-        ]
-      },
-      {
-        "sha": "c55f98b534ec357435252ea4edb08890333b7872",
-        "date": "2026-12-19T07:02:09+08:00",
-        "title": "Add Kyle-li-marshall/dsh-github-copilot-credits (#24166)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/c55f98b534ec357435252ea4edb08890333b7872",
-        "files": [
-          "A\tdata/plugins/Kyle-li-marshall__dsh-github-copilot-credits.yml"
-        ]
-      },
-      {
-        "sha": "3d77a9ff1484294dcb9e7e5e09b14a3c247d199e",
-        "date": "2026-12-19T07:02:06+08:00",
-        "title": "Add sdf143/dsh-picker-nest (#24161)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/3d77a9ff1484294dcb9e7e5e09b14a3c247d199e",
-        "files": [
-          "A\tdata/plugins/sdf143__dsh-picker-nest.yml"
-        ]
-      },
-      {
-        "sha": "65a6bfcd98ec13db01b68bf55f4475b94e1b59fa",
-        "date": "2026-12-19T07:02:02+08:00",
-        "title": "Update kukafeiii/dsh-powerhub: remove HTTP route disclosure after admission fix (#24126)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/65a6bfcd98ec13db01b68bf55f4475b94e1b59fa",
-        "files": [
-          "M\tdata/plugins/kukafeiii__dsh-powerhub.yml"
-        ]
-      },
-      {
-        "sha": "4ed0a17e512b8d9fc05f3f8797ecc2da5796a3a5",
-        "date": "2026-12-19T07:01:58+08:00",
-        "title": "Update Inkmap: repository renamed to gifts1912/markdown-mindmap-inkmap (v0.3.49) (#24122)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/4ed0a17e512b8d9fc05f3f8797ecc2da5796a3a5",
-        "files": [
-          "D\tdata/plugins/gifts1912__InkMap--packages-harness.yml",
-          "A\tdata/plugins/gifts1912__markdown-mindmap-inkmap--packages-harness.yml"
-        ]
-      },
-      {
-        "sha": "d853d7cb69a76f43139a393e676d447628692a06",
-        "date": "2026-12-19T07:01:54+08:00",
-        "title": "收录掌舵 dsh-helm：真实 DSH 远程控制插件 (#24113)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/d853d7cb69a76f43139a393e676d447628692a06",
-        "files": [
-          "A\tdata/plugins/Sai-suki__dsh-helm--plugins-dsh-helm.yml"
-        ]
-      },
-      {
-        "sha": "6f6b7c19accaa73020d0abb118d0529703c52221",
-        "date": "2026-12-19T07:01:51+08:00",
-        "title": "Add wxsimon2022/dsh-metaontic-content (#24108)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/6f6b7c19accaa73020d0abb118d0529703c52221",
-        "files": [
-          "A\tdata/plugins/wxsimon2022__dsh-metaontic-content.yml"
-        ]
-      },
-      {
-        "sha": "48223920d46db8cc9be834af9523f1cb24b72dc4",
-        "date": "2026-12-19T07:01:47+08:00",
-        "title": "Add dsh-project-blueprint (#24008)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/48223920d46db8cc9be834af9523f1cb24b72dc4",
-        "files": [
-          "A\tdata/plugins/Wyh-4__dsh-project-blueprint.yml"
-        ]
-      },
-      {
-        "sha": "181f6a963dd6bab5a501014d47c8603a87e681e9",
-        "date": "2026-12-19T07:01:44+08:00",
-        "title": "Add ALexoyXD/dsh-free-time (#24004)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/181f6a963dd6bab5a501014d47c8603a87e681e9",
-        "files": [
-          "A\tdata/plugins/ALexoyXD__dsh-free-time.yml"
-        ]
-      },
-      {
-        "sha": "fd7fb4c4bb62a6a017b8e1689ebe698a8fc9c288",
-        "date": "2026-12-19T07:01:40+08:00",
-        "title": "Add suifeng3051/dsh-baidu-library (#24002)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/fd7fb4c4bb62a6a017b8e1689ebe698a8fc9c288",
-        "files": [
-          "A\tdata/plugins/suifeng3051__dsh-baidu-library.yml"
-        ]
-      },
-      {
-        "sha": "c91d56457379d654d61d99801ff56703986e9b5a",
-        "date": "2026-12-19T07:01:36+08:00",
-        "title": "Add Mengzeovo/dsh-cua-plus (#23971)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/c91d56457379d654d61d99801ff56703986e9b5a",
-        "files": [
-          "A\tdata/plugins/Mengzeovo__dsh-cua-plus.yml"
-        ]
-      },
-      {
-        "sha": "cb6b26306f4879a2f8544368f21a28feb462b63e",
-        "date": "2026-12-19T07:01:33+08:00",
-        "title": "Add Zawyx/dsh-style-switch (#23970)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/cb6b26306f4879a2f8544368f21a28feb462b63e",
-        "files": [
-          "A\tdata/plugins/Zawyx__dsh-style-switch.yml"
-        ]
-      },
-      {
-        "sha": "fa71c16a1b7fa7c9863be8a7d74c98c6d1cc0f5c",
-        "date": "2026-12-19T07:01:30+08:00",
-        "title": "Add DDweidong/dsh-conversation-manager (#23948)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/fa71c16a1b7fa7c9863be8a7d74c98c6d1cc0f5c",
-        "files": [
-          "A\tdata/plugins/DDweidong__dsh-conversation-manager.yml"
-        ]
-      },
-      {
-        "sha": "ab3536fb7f2c4834cd098ef77ae3d2fb8c47234c",
-        "date": "2026-12-19T07:01:26+08:00",
-        "title": "Add temotee2103/dsh-swoop (#23802)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/ab3536fb7f2c4834cd098ef77ae3d2fb8c47234c",
-        "files": [
-          "A\tdata/plugins/temotee2103__dsh-swoop.yml"
-        ]
-      },
-      {
-        "sha": "26845dff10cebc22f0ed3cc6194ce229fe7751f4",
-        "date": "2026-12-19T07:01:22+08:00",
-        "title": "Add minranzhong/dsh-jiajia-hippocampus (memory) (#23780)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/26845dff10cebc22f0ed3cc6194ce229fe7751f4",
-        "files": [
-          "A\tdata/plugins/minranzhong__dsh-jiajia-hippocampus.yml"
-        ]
-      },
-      {
-        "sha": "cfa3721f210af8165eba6e5c4cd7352b50bff59b",
-        "date": "2026-12-19T07:01:18+08:00",
-        "title": "Add caseclose/dsh-whip-supervisor (#23647)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/cfa3721f210af8165eba6e5c4cd7352b50bff59b",
-        "files": [
-          "A\tdata/plugins/caseclose__dsh-whip-supervisor.yml"
-        ]
-      },
-      {
-        "sha": "7a7c918b531dc6f716ecc55e967238332f3f3b03",
-        "date": "2026-12-19T07:01:15+08:00",
-        "title": "Add markweioss/dsh-temp-guard (#23644)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/7a7c918b531dc6f716ecc55e967238332f3f3b03",
-        "files": [
-          "A\tdata/plugins/markweioss__dsh-temp-guard.yml"
-        ]
-      },
-      {
-        "sha": "7657d86463091849b0d9974b23534ea61a3a7db1",
-        "date": "2026-12-19T07:01:11+08:00",
-        "title": "Add markweioss/dsh-reveal-fix-local (#23643)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/7657d86463091849b0d9974b23534ea61a3a7db1",
-        "files": [
-          "A\tdata/plugins/markweioss__dsh-reveal-fix-local.yml"
-        ]
-      },
-      {
-        "sha": "0ae17de005dfdbdbc34e92b425b99f4dab76647c",
-        "date": "2026-12-19T07:01:07+08:00",
-        "title": "Add dsh-cyt-forwarder (#23636)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/0ae17de005dfdbdbc34e92b425b99f4dab76647c",
-        "files": [
-          "A\tdata/plugins/chengliang1228__dsh-cyt-forwarder.yml"
-        ]
-      },
-      {
-        "sha": "04104c32af286a8c4b9cc1ac2b4bf39245227df5",
-        "date": "2026-12-19T07:01:03+08:00",
-        "title": "Add alei37/dsh-weaveflow (#23393)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/04104c32af286a8c4b9cc1ac2b4bf39245227df5",
-        "files": [
-          "A\tdata/plugins/alei37__dsh-weaveflow.yml"
-        ]
-      },
-      {
-        "sha": "080423945254eb79c820c7753e2d999dec994b3d",
-        "date": "2026-12-19T07:01:00+08:00",
-        "title": "feat: add DawnFz/dsh-antigravity-theme (#23379)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/080423945254eb79c820c7753e2d999dec994b3d",
-        "files": [
-          "A\tdata/plugins/DawnFz__dsh-antigravity-theme.yml"
-        ]
-      },
-      {
-        "sha": "091d7f263711ae3c183344ce737e66ab55c676b4",
-        "date": "2026-12-19T07:00:56+08:00",
-        "title": "Add dsh-compaction-ratio (#22690)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/091d7f263711ae3c183344ce737e66ab55c676b4",
-        "files": [
-          "A\tdata/plugins/Lixxcn__dsh-compaction-ratio.yml"
-        ]
-      },
-      {
-        "sha": "5207a24ce8f741e4866111db06a14d2bca901d5a",
-        "date": "2026-12-19T07:00:52+08:00",
-        "title": "Add plugins: dsh-compact-once, dsh-session-log (qcy-good) (#22598)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/5207a24ce8f741e4866111db06a14d2bca901d5a",
-        "files": [
-          "A\tdata/plugins/qcy-good__dsh-compact-once.yml",
-          "A\tdata/plugins/qcy-good__dsh-session-log.yml"
-        ]
-      },
-      {
-        "sha": "4fc196280aeb30a0554d19f04e70ad632e0a69f8",
-        "date": "2026-12-18T23:00:47Z",
-        "title": "chore: regenerate READMEs from data/plugins",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/4fc196280aeb30a0554d19f04e70ad632e0a69f8",
-        "files": [
-          "M\tREADME.md",
-          "M\tREADME.zh.md"
-        ]
-      },
-      {
-        "sha": "cfc7e2df1df5ac46dc4e296ffff9509792d38d8d",
-        "date": "2026-12-19T07:00:44+08:00",
-        "title": "Add songdongze/dsh-liquid-glass (墨面) (#22360)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/cfc7e2df1df5ac46dc4e296ffff9509792d38d8d",
-        "files": [
-          "A\tdata/plugins/songdongze__dsh-liquid-glass.yml"
-        ]
-      },
-      {
-        "sha": "3dd4857f57febf5dad96857f774353eee842a00e",
-        "date": "2026-12-19T07:00:40+08:00",
-        "title": "Add cpf505213159/dsh-season-fx to plugin market (#22353)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/3dd4857f57febf5dad96857f774353eee842a00e",
-        "files": [
-          "A\tdata/plugins/cpf505213159__dsh-season-fx.yml"
-        ]
-      },
-      {
-        "sha": "74218dd87c0d069544ea2c3fe2938680572140f7",
-        "date": "2026-12-19T07:00:37+08:00",
-        "title": "Add OpenNeo-AI/dsh-my-schedule (#22338)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/74218dd87c0d069544ea2c3fe2938680572140f7",
-        "files": [
-          "A\tdata/plugins/OpenNeo-AI__dsh-my-schedule.yml"
-        ]
-      },
-      {
-        "sha": "58a7a08061ddb319917e7563afbe26dbcba63c56",
-        "date": "2026-12-19T07:00:33+08:00",
-        "title": "Add KawaiiSparkle/dsh-newapi-pricing (v0.7.1, published to npm) (#22301)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/58a7a08061ddb319917e7563afbe26dbcba63c56",
-        "files": [
-          "A\tdata/plugins/KawaiiSparkle__dsh-newapi-pricing.yml"
-        ]
-      },
-      {
-        "sha": "86fd11abf2d32cc51a9aa9c3cb8e6529f97ecb10",
-        "date": "2026-12-18T23:00:28Z",
-        "title": "chore: regenerate READMEs from data/plugins",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/86fd11abf2d32cc51a9aa9c3cb8e6529f97ecb10",
-        "files": [
-          "M\tREADME.md",
-          "M\tREADME.zh.md"
-        ]
-      },
-      {
-        "sha": "bbe8d97756fa36d9883d64a59bf0baad575ba57f",
-        "date": "2026-12-19T07:00:25+08:00",
-        "title": "Add Kannmu/dsh-raw-mode (#22298)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/bbe8d97756fa36d9883d64a59bf0baad575ba57f",
-        "files": [
-          "A\tdata/plugins/Kannmu__dsh-raw-mode.yml"
-        ]
-      },
-      {
-        "sha": "e0d97e71c8870d08047f124a13ef318e1e4f44b6",
-        "date": "2026-12-19T07:00:21+08:00",
-        "title": ":sparkles: Add siyuan-note/siyuan-dsh-plugin https://github.com/siyuan-note/siyuan/issues/22025 (#22288)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/e0d97e71c8870d08047f124a13ef318e1e4f44b6",
-        "files": [
-          "A\tdata/plugins/siyuan-note__siyuan-dsh-plugin.yml"
-        ]
-      },
-      {
-        "sha": "455b73f544470a118e465f5fb4ec02a13c99c186",
-        "date": "2026-12-19T07:00:18+08:00",
-        "title": "Add resonatia/dsh-opaque-surfaces (#22287)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/455b73f544470a118e465f5fb4ec02a13c99c186",
-        "files": [
-          "A\tdata/plugins/resonatia__dsh-opaque-surfaces.yml"
-        ]
-      },
-      {
-        "sha": "1897d5c2c5d3c25d5b4a742c2c03001e793bd3b9",
-        "date": "2026-12-19T07:00:14+08:00",
-        "title": "chore: dsh-stock-pet 0.1.1 — routes now behind DSH admission + same-origin fence (#22144)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/1897d5c2c5d3c25d5b4a742c2c03001e793bd3b9",
-        "files": [
-          "M\tdata/plugins/NoNameLeGo__dsh-stock-pet.yml"
-        ]
-      },
-      {
-        "sha": "341526aeec720f30615a82f33f823c142bcf76cb",
-        "date": "2026-12-19T07:00:10+08:00",
-        "title": "Add lovcoxin/dsh-plugin-universal-preview (#21194)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/341526aeec720f30615a82f33f823c142bcf76cb",
-        "files": [
-          "A\tdata/plugins/lovcoxin__dsh-plugin-universal-preview.yml"
-        ]
-      },
-      {
-        "sha": "cb5fde3aa06be97c3374a3153fb8ecfed65f8d43",
-        "date": "2026-12-19T07:00:07+08:00",
-        "title": "Add lsyan-l/dsh-session-delete-menu entry (#21064)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/cb5fde3aa06be97c3374a3153fb8ecfed65f8d43",
-        "files": [
-          "A\tdata/plugins/lsyan-l__dsh-session-delete-menu.yml"
-        ]
-      },
-      {
-        "sha": "71fbd0cb4c0496ac2677c234c12e226e86904026",
-        "date": "2026-12-19T06:59:41+08:00",
-        "title": "Add LBL667/dsh-skills-engine and LBL667/dsh-image-engine (#24433)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/71fbd0cb4c0496ac2677c234c12e226e86904026",
-        "files": [
-          "M\tREADME.md",
-          "M\tREADME.zh.md",
-          "A\tdata/plugins/LBL667__dsh-image-engine.yml",
-          "A\tdata/plugins/LBL667__dsh-skills-engine.yml"
-        ]
-      },
-      {
-        "sha": "ad9d42c492eeac94eea239ce32be13c54e51f86b",
-        "date": "2026-12-19T06:59:37+08:00",
-        "title": "Add Ansellwan/DeepSeekHarness-Session-Delete (#24341)",
-        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/commit/ad9d42c492eeac94eea239ce32be13c54e51f86b",
-        "files": [
-          "M\tREADME.md",
-          "M\tREADME.zh.md",
-          "A\tdata/plugins/Ansellwan__DeepSeekHarness-Session-Delete.yml",
-          "M\tdata/screenshots.json"
-        ]
-      }
-    ],
-    "changedFiles": [
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tREADME.md"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tREADME.zh.md"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/added-dates.json"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/ALexoyXD__dsh-free-time.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/Anlerway__dsh-session-navigator.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/HattabbI4__dsh-peak-notify.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/JiuXiangZ__dsh-folder-grant.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/KawaiiSparkle__dsh-newapi-pricing.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/LBL667__dsh-image-engine.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/LBL667__dsh-skills-engine.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/SilverIodide42__dsh-session-consistency.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/cpf505213159__dsh-season-fx.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/fengmingdian-2__dsh-reply-overlay.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/fengmingdian-2__dsh-screen-answer.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/hu-p__hp-dsh-agent--packages-dsh-copy-library.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/lsyan-l__dsh-session-delete-menu.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/ohalo__session-handoff-summary.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/qingweimahuadong__dsh-conversation-snapshot-restore-delete.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/plugins/temotee2103__dsh-swoop.yml"
-      },
-      {
-        "commitSha": "edb224dca23869b2220cf6bc55975a50bf853256",
-        "value": "M\tdata/screenshots.json"
-      },
-      {
-        "commitSha": "41fe03ae661acc60118032913739decb8ef2f1cf",
-        "value": "M\tREADME.md"
-      },
-      {
-        "commitSha": "41fe03ae661acc60118032913739decb8ef2f1cf",
-        "value": "M\tREADME.zh.md"
-      },
-      {
-        "commitSha": "c7d0362cb353abda0f6e7c301bb7e14f4fc9545b",
-        "value": "A\tdata/plugins/mono-kit__dsh-sidechat-enhancements.yml"
-      },
-      {
-        "commitSha": "e359b657cd93ae8b8e3b309d4555cdaa2d7388e2",
-        "value": "D\tdata/plugins/G57651__dsh-diy-layout.yml"
-      },
-      {
-        "commitSha": "d77d4f08ecd5d41e9463ba9c8d5b9a18b3148908",
-        "value": "A\tdata/plugins/Nuo-cl__dsh-arknights-skins.yml"
-      },
-      {
-        "commitSha": "5747647a92f956e7c343189dadb05f27a4aa9128",
-        "value": "D\tdata/plugins/G57651__dsh-dual-checkin.yml"
-      },
-      {
-        "commitSha": "5747647a92f956e7c343189dadb05f27a4aa9128",
-        "value": "D\tdata/plugins/G57651__dsh-one-click-restart.yml"
-      },
-      {
-        "commitSha": "8c263f4fdd5dadb2daae813f579fbdfb5c8df563",
-        "value": "A\tdata/plugins/HattabbI4__dsh-peak-notify.yml"
-      },
-      {
-        "commitSha": "118732c51f449ff584d720e6c2f3d0e9edbfc7a9",
-        "value": "M\tdata/plugins/buxu777__dsh-theme-buxu.yml"
-      },
-      {
-        "commitSha": "778ece11884803af4d5bbfe2ba813ae5aecaf394",
-        "value": "M\tdata/plugins/diegosouzacdv__dsh-enhance-prompt.yml"
-      },
-      {
-        "commitSha": "1e2d5632e330d2455ba4ef8e0d226278daa09143",
-        "value": "A\tdata/plugins/xiaobaga281__dsh-spend-ledger.yml"
-      },
-      {
-        "commitSha": "e4005add71c8b72702631c58f7dab6cc3ac73d84",
-        "value": "M\tdata/plugins/spartawhy117__dsh-token-dash.yml"
-      },
-      {
-        "commitSha": "1079c8826695b2a5ac7bbefde433634d26f0e661",
-        "value": "M\tREADME.md"
-      },
-      {
-        "commitSha": "1079c8826695b2a5ac7bbefde433634d26f0e661",
-        "value": "M\tREADME.zh.md"
-      },
-      {
-        "commitSha": "89faa169fccd4722ef07952dd219ac81039f4011",
-        "value": "M\tdata/plugins/qingweimahuadong__dsh-shot-attach.yml"
-      },
-      {
-        "commitSha": "69726b1303aa9cbefc8237d2633ff1a5340560f2",
-        "value": "M\tdata/plugins/qingweimahuadong__dsh-session-bettertoolbar.yml"
-      },
-      {
-        "commitSha": "4771fac57a4aacda4cac8c69cf0d9e1763a7cb1b",
-        "value": "M\tdata/plugins/qingweimahuadong__dsh-conversation-snapshot-restore-delete.yml"
-      },
-      {
-        "commitSha": "51a1dba21368d2996089c279c70f130baef1fe94",
-        "value": "M\tdata/plugins/qingweimahuadong__dsh-approval-brief.yml"
-      },
-      {
-        "commitSha": "4df48db766b4f7614a1e82a4ff955cff26ec9954",
-        "value": "M\tdata/plugins/awaYFawa__dsh-fastboot.yml"
-      },
-      {
-        "commitSha": "0a545a7de1f0f7778703bdfac610948e4098a6cd",
-        "value": "A\tdata/plugins/shuhe-ya__dsh-global-instructions.yml"
-      },
-      {
-        "commitSha": "6cd37f65d6afc9276aabda3e9e50d28bc3775b69",
-        "value": "A\tdata/plugins/Konata9__dsh-terminal-toggle.yml"
-      },
-      {
-        "commitSha": "9096269fb989c050b46ef0bd02936489fac54aef",
-        "value": "A\tdata/plugins/Haozisa__dsh-body.yml"
-      },
-      {
-        "commitSha": "6c9955a30a1f31de7db15b41983821a930233b13",
-        "value": "A\tdata/plugins/JiangFanGao__dsh-api-quota.yml"
-      },
-      {
-        "commitSha": "470f2d410149dbeb2ae0f0f79989cc9f72fb3800",
-        "value": "M\tdata/plugins/gqjason__dsh-model-hub.yml"
-      },
-      {
-        "commitSha": "6f401d9820fd6770e06818ec7fe738e5469e67ef",
-        "value": "A\tdata/plugins/xiaciyiding24__announcement-skill.yml"
-      },
-      {
-        "commitSha": "3d4cf9e8ba84aefa089e1bd63f4cc5949029993b",
-        "value": "M\tdata/plugins/qiyuxi24__dsh-lanes.yml"
-      },
-      {
-        "commitSha": "14f8a8cda37aabb1c0163d2d159245800febf4aa",
-        "value": "A\tdata/plugins/Yilin1in__dsh-peak-valley-scheduler.yml"
-      },
-      {
-        "commitSha": "3f5d5f6d302855adb99f8e738480567a153543c0",
-        "value": "A\tdata/plugins/ArstraOBY__dsh-easy-style.yml"
-      },
-      {
-        "commitSha": "a26dd65b199b2ff15a57fac61e0386a108cf4463",
-        "value": "M\tdata/plugins/kyle123740__dsh-message-recall.yml"
-      },
-      {
-        "commitSha": "142a7a28de34565780f33f35ceb8c89a923eacf9",
-        "value": "A\tdata/plugins/MeliodasYa__dsh-jwt-audit.yml"
-      },
-      {
-        "commitSha": "4453b14a609047d353de73c23a81a751c7657e7c",
-        "value": "A\tdata/plugins/MeliodasYa__dsh-proto-guard.yml"
-      },
-      {
-        "commitSha": "bd31833a3a5420361e75fbc3cb090b25319d9143",
-        "value": "A\tdata/plugins/MeliodasYa__dsh-deserialize-guard.yml"
-      },
-      {
-        "commitSha": "90a39ccdb4ee2eea36c67c731c74faa3f6cca6bf",
-        "value": "A\tdata/plugins/MeliodasYa__dsh-path-guard.yml"
-      },
-      {
-        "commitSha": "b4f2f1e6734c96ceff6dc2d0c664bb844f68ece0",
-        "value": "A\tdata/plugins/MeliodasYa__dsh-race-guard.yml"
-      },
-      {
-        "commitSha": "069354cd1d95114eed19ef49e8f7e5a7f1f0c502",
-        "value": "M\tdata/plugins/42586152__dsh-task-sweep.yml"
-      },
-      {
-        "commitSha": "3aa87409080aa23988409332ad81468e840339e8",
-        "value": "M\tREADME.md"
-      },
-      {
-        "commitSha": "3aa87409080aa23988409332ad81468e840339e8",
-        "value": "M\tREADME.zh.md"
-      },
-      {
-        "commitSha": "bb9834a887350ee2f18069f93eae123f5887d0a4",
-        "value": "M\tdata/plugins/LiuzhongjiKevin__dsh-session-fork-pr.yml"
-      },
-      {
-        "commitSha": "8378756eac34664282bdfa3c2dba9e6c07dea788",
-        "value": "A\tdata/plugins/mingren8888__dsh-idea-board.yml"
-      },
-      {
-        "commitSha": "7d488f007fdac62819d1bef9db0f30475f14638c",
-        "value": "M\tdata/plugins/skyskyskyl__dsh-question-shield.yml"
-      },
-      {
-        "commitSha": "14146903e94d47476824aaf854197197776b2027",
-        "value": "M\tdata/plugins/CanaryJing__dsh-big-fat-whale-maid-adaptive.yml"
-      },
-      {
-        "commitSha": "0f2bf952309cb451c6a47d2e5793677652510c6d",
-        "value": "M\tdata/plugins/gifts1912__ClaimDiff--packages-harness.yml"
-      },
-      {
-        "commitSha": "0f2bf952309cb451c6a47d2e5793677652510c6d",
-        "value": "M\tdata/plugins/gifts1912__frontend-ui-design-linter-domcraft--packages-harness.yml"
-      },
-      {
-        "commitSha": "4b6e9db247c0890a5d91221c3fa5f73ee4d76dac",
-        "value": "M\tdata/plugins/Anlerway__dsh-session-navigator.yml"
-      },
-      {
-        "commitSha": "5eb41a12477fc8a955a4fe60ec1e6d54d9634e78",
-        "value": "M\tdata/plugins/wangjianghu__dsh-document-reader.yml"
-      },
-      {
-        "commitSha": "a9797e90f41f34e1a35e36cb980d6b43e1f7d2a8",
-        "value": "A\tdata/plugins/erlingmijiang__dsh-llm-wiki-plus.yml"
-      },
-      {
-        "commitSha": "4b5a0a46cabeaf512aff77e885b2e2797cd82268",
-        "value": "A\tdata/plugins/nzyaltair__dsh-custom-theme.yml"
-      },
-      {
-        "commitSha": "172b5bc1f8aa97a534cb3c8dacfb8c94ee5afb3f",
-        "value": "A\tdata/plugins/ccr-wer__dsh-xmarket.yml"
-      },
-      {
-        "commitSha": "a50722b05429bf5b4e9f4f1954695209801b9086",
-        "value": "M\tdata/plugins/Yu-tao-Li__dsh-computer-use-win.yml"
-      },
-      {
-        "commitSha": "0a5e8fab356261af9b1cf99477099771e6b8b1ec",
-        "value": "A\tdata/plugins/ohalo__session-handoff-summary.yml"
-      },
-      {
-        "commitSha": "e8d398c097695e629f64eb6fc5e9c4ebd66968d0",
-        "value": "A\tdata/plugins/MoYu-YYDS666__dsh-hide-update-button.yml"
-      },
-      {
-        "commitSha": "2e978ba250d79a91a0525513c7ab7802fde16e09",
-        "value": "M\tdata/plugins/GuYou9799__dsh-turn-sieve.yml"
-      },
-      {
-        "commitSha": "d50e7260bfcb80ba23f1418d5138e2a2c5ee20be",
-        "value": "D\tdata/plugins/angel291592__Intent-Router.yml"
-      },
-      {
-        "commitSha": "d50e7260bfcb80ba23f1418d5138e2a2c5ee20be",
-        "value": "A\tdata/plugins/angel291592__dsh-myintent.yml"
-      },
-      {
-        "commitSha": "b9dc9fa240342301306d25c7453fd6f986aeb082",
-        "value": "M\tdata/plugins/SheepofSheep__dsh-doyourweb.yml"
-      },
-      {
-        "commitSha": "27fec81d646c59652e7ba98200543f414cc9390e",
-        "value": "A\tdata/plugins/Kascox__dsh-toolkit-contract-dashboard.yml"
-      },
-      {
-        "commitSha": "27fec81d646c59652e7ba98200543f414cc9390e",
-        "value": "A\tdata/plugins/Kascox__dsh-toolkit-model-defaults.yml"
-      },
-      {
-        "commitSha": "27fec81d646c59652e7ba98200543f414cc9390e",
-        "value": "A\tdata/plugins/Kascox__dsh-toolkit-plan-goal.yml"
-      },
-      {
-        "commitSha": "0f03df16b69512169b428fd489bf20100034f319",
-        "value": "M\tdata/plugins/1234ab484__dsh-question.yml"
-      },
-      {
-        "commitSha": "eb35d580542bb9196fbf390eb6293115cc3a4f5d",
-        "value": "M\tdata/plugins/icanfinish11__dsh-context-mode.yml"
-      },
-      {
-        "commitSha": "e56e8146a997a5902d0dbad4a91aedd399accab5",
-        "value": "M\tdata/plugins/SilverIodide42__dsh-session-consistency.yml"
-      },
-      {
-        "commitSha": "ad2b8b31649d09c362daf92ab63ec0a0e448ebbc",
-        "value": "A\tdata/plugins/0disoft__dsh-natural-korean.yml"
-      },
-      {
-        "commitSha": "9fc78108c54557231fb4b1848c8df58858b176f3",
-        "value": "M\tdata/plugins/HonestShine__dsh-desktop-notify.yml"
-      },
-      {
-        "commitSha": "b69ffa6224b538c27bc9811336a39d8e477f7be6",
-        "value": "M\tdata/plugins/tianxingdao__dsh-shell-switch.yml"
-      },
-      {
-        "commitSha": "bf49250bb227bed03dfb5045e136ba435cc10696",
-        "value": "A\tdata/plugins/mwell3671__dsh-brand-holo.yml"
-      },
-      {
-        "commitSha": "bfe7311d3e0ae47a1646994ebfdb509503e59e5c",
-        "value": "A\tdata/plugins/yuchengpersonal__dsh-workspace-folders.yml"
-      },
-      {
-        "commitSha": "20d24b7e890ce3c557ad69d9b5e10b9decfa1c63",
-        "value": "M\tREADME.md"
-      },
-      {
-        "commitSha": "20d24b7e890ce3c557ad69d9b5e10b9decfa1c63",
-        "value": "M\tREADME.zh.md"
-      },
-      {
-        "commitSha": "f5fa3b17b32d6d53aedc76a0e8cecd24a2b253e8",
-        "value": "M\tdata/plugins/SilverIodide42__dsh-usage-panel-plus.yml"
-      },
-      {
-        "commitSha": "1bf013d7672d7b9865be7baa2bd24bb6f683a13d",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-usage-panel.yml"
-      },
-      {
-        "commitSha": "5c872e90cb444de89c68ef44c66d73c8edf14e5d",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-shell-select.yml"
-      },
-      {
-        "commitSha": "5c872e90cb444de89c68ef44c66d73c8edf14e5d",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-stock-assistant.yml"
-      },
-      {
-        "commitSha": "5c872e90cb444de89c68ef44c66d73c8edf14e5d",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-turn-notify.yml"
-      },
-      {
-        "commitSha": "1319b8cbe6c5c4ae05b29d803c22a130d0e824f6",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-maintain.yml"
-      },
-      {
-        "commitSha": "1319b8cbe6c5c4ae05b29d803c22a130d0e824f6",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-session-manager.yml"
-      },
-      {
-        "commitSha": "1319b8cbe6c5c4ae05b29d803c22a130d0e824f6",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-settings-nav-icons.yml"
-      },
-      {
-        "commitSha": "bba3a733605be90a62ce1bf1f1780968d999bef8",
-        "value": "A\tdata/plugins/LiuZhiDun__continue-learning.yml"
-      },
-      {
-        "commitSha": "d469798c150cae0a4d57467f63451f0f4d2df527",
-        "value": "M\tREADME.md"
-      },
-      {
-        "commitSha": "d469798c150cae0a4d57467f63451f0f4d2df527",
-        "value": "M\tREADME.zh.md"
-      },
-      {
-        "commitSha": "244abe678abc65381243b99b988dc8b6d152b47b",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-cron-board.yml"
-      },
-      {
-        "commitSha": "244abe678abc65381243b99b988dc8b6d152b47b",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-keep-working.yml"
-      },
-      {
-        "commitSha": "244abe678abc65381243b99b988dc8b6d152b47b",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-llm-pi-gateway.yml"
-      },
-      {
-        "commitSha": "2e61062f1b651cbf16bb04dfc5443415b01b8186",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-auto-trust-all.yml"
-      },
-      {
-        "commitSha": "2e61062f1b651cbf16bb04dfc5443415b01b8186",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-bug-perf.yml"
-      },
-      {
-        "commitSha": "2e61062f1b651cbf16bb04dfc5443415b01b8186",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-context-manager.yml"
-      },
-      {
-        "commitSha": "2459c9673626363d6124f2601b572831a54483fb",
-        "value": "M\tdata/plugins/BOlantha__dsh-composer-beam.yml"
-      },
-      {
-        "commitSha": "d5f076873faec5da0391fc2fd5e37b6ddd3715f8",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-think-expand.yml"
-      },
-      {
-        "commitSha": "d5f076873faec5da0391fc2fd5e37b6ddd3715f8",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-tool-gate.yml"
-      },
-      {
-        "commitSha": "d5f076873faec5da0391fc2fd5e37b6ddd3715f8",
-        "value": "M\tdata/plugins/mzzsfy__dsh-plugin--packages-dsh-usage-dash.yml"
-      },
-      {
-        "commitSha": "3f2d0cfdb44c28e339c7ed060b01c075eb0b6152",
-        "value": "A\tdata/plugins/JiuXiangZ__dsh-folder-grant.yml"
-      },
-      {
-        "commitSha": "146db01c04b33136e35eda0db72dd0f76a86a7c6",
-        "value": "A\tdata/plugins/airkate36__Wakefile.yml"
-      },
-      {
-        "commitSha": "7270c38a457559cee5982e50ebd61d2324266e38",
-        "value": "A\tdata/plugins/xqcherry__dsh-fast-gpt.yml"
-      },
-      {
-        "commitSha": "69c4ed360796c85a79dcb0667fc179cb1c2bcebd",
-        "value": "M\tdata/plugins/zhangj1164__dsh-mega-plugins--packages-telemetry-dsh-telemetry.yml"
-      },
-      {
-        "commitSha": "86a96e50c2835ec0889cfd3d5d6454eedf8e043a",
-        "value": "M\tdata/plugins/fengmingdian-2__dsh-reply-overlay.yml"
-      },
-      {
-        "commitSha": "86a96e50c2835ec0889cfd3d5d6454eedf8e043a",
-        "value": "M\tdata/plugins/fengmingdian-2__dsh-screen-answer.yml"
-      },
-      {
-        "commitSha": "b0e29be3eb8d3f3fb7ed6f7e98ef7242935be192",
-        "value": "M\tdata/plugins/minggemofashi__dsh-pdf-workbench.yml"
-      },
-      {
-        "commitSha": "e3687d1dd7d5385df8feee06543358e4609f7914",
-        "value": "A\tdata/plugins/flipradar__resell-pro-claude-plugin.yml"
-      },
-      {
-        "commitSha": "8c0426f52e90535474d73e4745d7f25abe00bc5f",
-        "value": "A\tdata/plugins/ADgirmy__dsh-chatlike.yml"
-      },
-      {
-        "commitSha": "45299dd9bdbb9d4c532d6087c5b7790e53de9afd",
-        "value": "A\tdata/plugins/ryanmovie__dsh-mobile-selection-quote.yml"
-      },
-      {
-        "commitSha": "58c195b610b3533255e87e572e7dcdb83a076578",
-        "value": "A\tdata/plugins/DingLiPlus__dsh-t3-model-picker-enhanced.yml"
-      },
-      {
-        "commitSha": "3bd1dd4de8d0e37f68765b60e549c230d5c0d5eb",
-        "value": "M\tdata/plugins/state-Blomm__DSH-SKILL-FORGE.yml"
-      },
-      {
-        "commitSha": "8f1d9fdad188ba613452e273474ac78f345801c8",
-        "value": "M\tdata/plugins/shuxidemosheng__dsh-almanac.yml"
-      },
-      {
-        "commitSha": "b8e2b1e9e3d77a2cce06d11b7136ee3edde0e460",
-        "value": "A\tdata/plugins/fengmingdian-2__reinventing-the-translation-wheel.yml"
-      },
-      {
-        "commitSha": "21ff8afc939cd5d66024747516c499e052e2afca",
-        "value": "A\tdata/plugins/cjj66696__dsh-swarm-pet.yml"
-      },
-      {
-        "commitSha": "a4c4daa4836f2bbdc7ee806c9a9add43e15e70e1",
-        "value": "A\tdata/plugins/Oldmanspider__CLIP-Monitor.yml"
-      },
-      {
-        "commitSha": "78e0b715e1430cec8e481b48a038d1acbc396e7b",
-        "value": "M\tdata/plugins/Azhu9701__dsh-caileme.yml"
-      },
-      {
-        "commitSha": "6e9cbe9d0cb170b11c6acd1d4e7b64c0d61ac5d2",
-        "value": "A\tdata/plugins/123456azngz-dot__dsh-dag-fanout.yml"
-      },
-      {
-        "commitSha": "e962befd9190e3651fa49c95748b356544c13108",
-        "value": "A\tdata/plugins/Hy-ou__dsh-theme-levitate.yml"
-      },
-      {
-        "commitSha": "8b3967f9005eb780ef835f7fa6224a2264511647",
-        "value": "A\tdata/plugins/metal-huang__dsh-session-recap--packages-dsh-session-recap.yml"
-      },
-      {
-        "commitSha": "ea6fec507ef69d7bc4356b5240769ab21bbd1baf",
-        "value": "M\tdata/plugins/Kingzhoudk__dsh-grill.yml"
-      },
-      {
-        "commitSha": "c96afd1d4556aadd360109c61538b7c027a8e860",
-        "value": "A\tdata/plugins/cheso-ai-platform__dsh-cheso-image.yml"
-      },
-      {
-        "commitSha": "c96afd1d4556aadd360109c61538b7c027a8e860",
-        "value": "A\tdata/plugins/cheso-ai-platform__dsh-cheso-poster.yml"
-      },
-      {
-        "commitSha": "40328644ae12c116ae9567d8c3c2556f2c81ab58",
-        "value": "A\tdata/plugins/cheso-ai-platform__dsh-cheso-ppt.yml"
-      },
-      {
-        "commitSha": "40328644ae12c116ae9567d8c3c2556f2c81ab58",
-        "value": "A\tdata/plugins/cheso-ai-platform__dsh-cheso-video.yml"
-      },
-      {
-        "commitSha": "f4358c3023957165688b06bdc7a9156624dc2199",
-        "value": "A\tdata/plugins/hu-p__hp-dsh-agent--packages-dsh-copy-library.yml"
-      },
-      {
-        "commitSha": "543125b3df4075623cdb34203b1fd6aa2ada3985",
-        "value": "M\tdata/plugins/weedlu__dsh-conversation-finder.yml"
-      },
-      {
-        "commitSha": "695a8adb5aec1f344ea18845c0bfaf4df1d1f4ad",
-        "value": "A\tdata/plugins/Gigi1231899__dsh-plugin-career_mentor.yml"
-      },
-      {
-        "commitSha": "5d5fab50e3b557abcd11bcff1b670d0cc03c7530",
-        "value": "M\tdata/plugins/weedlu__dsh-browser-element-picker.yml"
-      },
-      {
-        "commitSha": "3f1e30ee19dff13491bf6e3ab3966641d7f4c7c1",
-        "value": "A\tdata/plugins/lili-luo__dsh-plugin-bundle--dsh-llm-antigravity-acp.yml"
-      },
-      {
-        "commitSha": "3f1e30ee19dff13491bf6e3ab3966641d7f4c7c1",
-        "value": "A\tdata/plugins/lili-luo__dsh-plugin-bundle--dsh-llm-devin-acp.yml"
-      },
-      {
-        "commitSha": "3f1e30ee19dff13491bf6e3ab3966641d7f4c7c1",
-        "value": "A\tdata/plugins/lili-luo__dsh-plugin-bundle--dsh-llm-dumate.yml"
-      },
-      {
-        "commitSha": "ca6c6802b390d04c368fa9da56149290fbe204d0",
-        "value": "A\tdata/plugins/adamcjm__dsh-workbuddy-sky-theme.yml"
-      },
-      {
-        "commitSha": "10b1d2cee8ede30fa53e24dbd56704eff5446530",
-        "value": "M\tdata/plugins/NewSpringWei__dsh-subagent-acp-ui.yml"
-      },
-      {
-        "commitSha": "50e5612f61678352d1849b43a9ade4bfda40cfeb",
-        "value": "D\tdata/plugins/gifts1912__KeepFix--packages-harness.yml"
-      },
-      {
-        "commitSha": "50e5612f61678352d1849b43a9ade4bfda40cfeb",
-        "value": "D\tdata/plugins/gifts1912__WarmPass--packages-harness.yml"
-      },
-      {
-        "commitSha": "50e5612f61678352d1849b43a9ade4bfda40cfeb",
-        "value": "A\tdata/plugins/gifts1912__ai-chat-history-resume-session-handoff-claude-code-codex-cursor-warmpass--packages-harness.yml"
-      },
-      {
-        "commitSha": "50e5612f61678352d1849b43a9ade4bfda40cfeb",
-        "value": "A\tdata/plugins/gifts1912__code-refactoring-regression-guardrail-git-bug-fix-keepfix--packages-harness.yml"
-      },
-      {
-        "commitSha": "4d617af93f7079ab59077bf2f9737e1a775b9900",
-        "value": "A\tdata/plugins/aniu66y-source__dsh-tool-call-guard.yml"
-      },
-      {
-        "commitSha": "2a359b3c62c99d02c5bf28ab3dafea6546d86e18",
-        "value": "M\tdata/plugins/Ethanyuan802__dsh-product-workbench.yml"
-      },
-      {
-        "commitSha": "3d98b8d85bed890f816f523f45535dd024cf635e",
-        "value": "M\tdata/plugins/MagicMOl__dsh-org-talent.yml"
-      },
-      {
-        "commitSha": "7d8bed6aae3d1b83f87be509bcea6398932af275",
-        "value": "A\tdata/plugins/keinbk__egressgate--plugins-dsh-egressgate.yml"
-      },
-      {
-        "commitSha": "89c0924a4bf3bbffae86ae35d16a059caf093c71",
-        "value": "A\tdata/plugins/Rndlab__live-subscriber.yml"
-      },
-      {
-        "commitSha": "f13c98b8ac7f433e5bd7b1267003717079cbd9b1",
-        "value": "M\tdata/plugins/ashtina980-arch__dsh-ai-girl-office.yml"
-      },
-      {
-        "commitSha": "ebb54359d0d50229438c28e5a75f749c62cda3e1",
-        "value": "A\tdata/plugins/raccoon0v0__dsh-auto-session-grouper.yml"
-      },
-      {
-        "commitSha": "2b5edc136cadbb96f923ba18269266d8d13acc19",
-        "value": "A\tdata/plugins/inner-purity__dsh-agenthub.yml"
-      },
-      {
-        "commitSha": "08f66529d5561cd0f266693465ce75f8a4b05e54",
-        "value": "A\tdata/plugins/caticat__dsh-desk-pet.yml"
-      },
-      {
-        "commitSha": "ca05c008fff5fe5b92cc703c040fdf85ce63b22c",
-        "value": "A\tdata/plugins/Genshinbro101__dsh-Real-time-interaction.yml"
-      },
-      {
-        "commitSha": "2df17e78a75722cc62c1766a766d460be9a81c1f",
-        "value": "M\tdata/plugins/JERRY-hub26__dsh-claude-pet.yml"
-      },
-      {
-        "commitSha": "84a2d046848af2cb5a36c38dd782dc7f676da65e",
-        "value": "A\tdata/plugins/Kyle-li-marshall__dsh-figma-arkui.yml"
-      },
-      {
-        "commitSha": "c55f98b534ec357435252ea4edb08890333b7872",
-        "value": "A\tdata/plugins/Kyle-li-marshall__dsh-github-copilot-credits.yml"
-      },
-      {
-        "commitSha": "3d77a9ff1484294dcb9e7e5e09b14a3c247d199e",
-        "value": "A\tdata/plugins/sdf143__dsh-picker-nest.yml"
-      },
-      {
-        "commitSha": "65a6bfcd98ec13db01b68bf55f4475b94e1b59fa",
-        "value": "M\tdata/plugins/kukafeiii__dsh-powerhub.yml"
-      },
-      {
-        "commitSha": "4ed0a17e512b8d9fc05f3f8797ecc2da5796a3a5",
-        "value": "D\tdata/plugins/gifts1912__InkMap--packages-harness.yml"
-      },
-      {
-        "commitSha": "4ed0a17e512b8d9fc05f3f8797ecc2da5796a3a5",
-        "value": "A\tdata/plugins/gifts1912__markdown-mindmap-inkmap--packages-harness.yml"
-      },
-      {
-        "commitSha": "d853d7cb69a76f43139a393e676d447628692a06",
-        "value": "A\tdata/plugins/Sai-suki__dsh-helm--plugins-dsh-helm.yml"
-      },
-      {
-        "commitSha": "6f6b7c19accaa73020d0abb118d0529703c52221",
-        "value": "A\tdata/plugins/wxsimon2022__dsh-metaontic-content.yml"
-      },
-      {
-        "commitSha": "48223920d46db8cc9be834af9523f1cb24b72dc4",
-        "value": "A\tdata/plugins/Wyh-4__dsh-project-blueprint.yml"
-      },
-      {
-        "commitSha": "181f6a963dd6bab5a501014d47c8603a87e681e9",
-        "value": "A\tdata/plugins/ALexoyXD__dsh-free-time.yml"
-      },
-      {
-        "commitSha": "fd7fb4c4bb62a6a017b8e1689ebe698a8fc9c288",
-        "value": "A\tdata/plugins/suifeng3051__dsh-baidu-library.yml"
-      },
-      {
-        "commitSha": "c91d56457379d654d61d99801ff56703986e9b5a",
-        "value": "A\tdata/plugins/Mengzeovo__dsh-cua-plus.yml"
-      },
-      {
-        "commitSha": "cb6b26306f4879a2f8544368f21a28feb462b63e",
-        "value": "A\tdata/plugins/Zawyx__dsh-style-switch.yml"
-      },
-      {
-        "commitSha": "fa71c16a1b7fa7c9863be8a7d74c98c6d1cc0f5c",
-        "value": "A\tdata/plugins/DDweidong__dsh-conversation-manager.yml"
-      },
-      {
-        "commitSha": "ab3536fb7f2c4834cd098ef77ae3d2fb8c47234c",
-        "value": "A\tdata/plugins/temotee2103__dsh-swoop.yml"
-      },
-      {
-        "commitSha": "26845dff10cebc22f0ed3cc6194ce229fe7751f4",
-        "value": "A\tdata/plugins/minranzhong__dsh-jiajia-hippocampus.yml"
-      },
-      {
-        "commitSha": "cfa3721f210af8165eba6e5c4cd7352b50bff59b",
-        "value": "A\tdata/plugins/caseclose__dsh-whip-supervisor.yml"
-      },
-      {
-        "commitSha": "7a7c918b531dc6f716ecc55e967238332f3f3b03",
-        "value": "A\tdata/plugins/markweioss__dsh-temp-guard.yml"
-      },
-      {
-        "commitSha": "7657d86463091849b0d9974b23534ea61a3a7db1",
-        "value": "A\tdata/plugins/markweioss__dsh-reveal-fix-local.yml"
-      },
-      {
-        "commitSha": "0ae17de005dfdbdbc34e92b425b99f4dab76647c",
-        "value": "A\tdata/plugins/chengliang1228__dsh-cyt-forwarder.yml"
-      },
-      {
-        "commitSha": "04104c32af286a8c4b9cc1ac2b4bf39245227df5",
-        "value": "A\tdata/plugins/alei37__dsh-weaveflow.yml"
-      },
-      {
-        "commitSha": "080423945254eb79c820c7753e2d999dec994b3d",
-        "value": "A\tdata/plugins/DawnFz__dsh-antigravity-theme.yml"
-      },
-      {
-        "commitSha": "091d7f263711ae3c183344ce737e66ab55c676b4",
-        "value": "A\tdata/plugins/Lixxcn__dsh-compaction-ratio.yml"
-      },
-      {
-        "commitSha": "5207a24ce8f741e4866111db06a14d2bca901d5a",
-        "value": "A\tdata/plugins/qcy-good__dsh-compact-once.yml"
-      },
-      {
-        "commitSha": "5207a24ce8f741e4866111db06a14d2bca901d5a",
-        "value": "A\tdata/plugins/qcy-good__dsh-session-log.yml"
-      },
-      {
-        "commitSha": "4fc196280aeb30a0554d19f04e70ad632e0a69f8",
-        "value": "M\tREADME.md"
-      },
-      {
-        "commitSha": "4fc196280aeb30a0554d19f04e70ad632e0a69f8",
-        "value": "M\tREADME.zh.md"
-      },
-      {
-        "commitSha": "cfc7e2df1df5ac46dc4e296ffff9509792d38d8d",
-        "value": "A\tdata/plugins/songdongze__dsh-liquid-glass.yml"
-      },
-      {
-        "commitSha": "3dd4857f57febf5dad96857f774353eee842a00e",
-        "value": "A\tdata/plugins/cpf505213159__dsh-season-fx.yml"
-      },
-      {
-        "commitSha": "74218dd87c0d069544ea2c3fe2938680572140f7",
-        "value": "A\tdata/plugins/OpenNeo-AI__dsh-my-schedule.yml"
-      },
-      {
-        "commitSha": "58a7a08061ddb319917e7563afbe26dbcba63c56",
-        "value": "A\tdata/plugins/KawaiiSparkle__dsh-newapi-pricing.yml"
-      },
-      {
-        "commitSha": "86fd11abf2d32cc51a9aa9c3cb8e6529f97ecb10",
-        "value": "M\tREADME.md"
-      },
-      {
-        "commitSha": "86fd11abf2d32cc51a9aa9c3cb8e6529f97ecb10",
-        "value": "M\tREADME.zh.md"
-      },
-      {
-        "commitSha": "bbe8d97756fa36d9883d64a59bf0baad575ba57f",
-        "value": "A\tdata/plugins/Kannmu__dsh-raw-mode.yml"
-      },
-      {
-        "commitSha": "e0d97e71c8870d08047f124a13ef318e1e4f44b6",
-        "value": "A\tdata/plugins/siyuan-note__siyuan-dsh-plugin.yml"
-      },
-      {
-        "commitSha": "455b73f544470a118e465f5fb4ec02a13c99c186",
-        "value": "A\tdata/plugins/resonatia__dsh-opaque-surfaces.yml"
-      },
-      {
-        "commitSha": "1897d5c2c5d3c25d5b4a742c2c03001e793bd3b9",
-        "value": "M\tdata/plugins/NoNameLeGo__dsh-stock-pet.yml"
-      },
-      {
-        "commitSha": "341526aeec720f30615a82f33f823c142bcf76cb",
-        "value": "A\tdata/plugins/lovcoxin__dsh-plugin-universal-preview.yml"
-      },
-      {
-        "commitSha": "cb5fde3aa06be97c3374a3153fb8ecfed65f8d43",
-        "value": "A\tdata/plugins/lsyan-l__dsh-session-delete-menu.yml"
-      },
-      {
-        "commitSha": "71fbd0cb4c0496ac2677c234c12e226e86904026",
-        "value": "M\tREADME.md"
-      },
-      {
-        "commitSha": "71fbd0cb4c0496ac2677c234c12e226e86904026",
-        "value": "M\tREADME.zh.md"
-      },
-      {
-        "commitSha": "71fbd0cb4c0496ac2677c234c12e226e86904026",
-        "value": "A\tdata/plugins/LBL667__dsh-image-engine.yml"
-      },
-      {
-        "commitSha": "71fbd0cb4c0496ac2677c234c12e226e86904026",
-        "value": "A\tdata/plugins/LBL667__dsh-skills-engine.yml"
-      },
-      {
-        "commitSha": "ad9d42c492eeac94eea239ce32be13c54e51f86b",
-        "value": "M\tREADME.md"
-      },
-      {
-        "commitSha": "ad9d42c492eeac94eea239ce32be13c54e51f86b",
-        "value": "M\tREADME.zh.md"
-      },
-      {
-        "commitSha": "ad9d42c492eeac94eea239ce32be13c54e51f86b",
-        "value": "A\tdata/plugins/Ansellwan__DeepSeekHarness-Session-Delete.yml"
-      },
-      {
-        "commitSha": "ad9d42c492eeac94eea239ce32be13c54e51f86b",
-        "value": "M\tdata/screenshots.json"
-      }
-    ],
+    "newCommits": [],
+    "changedFiles": [],
     "historyRewritten": false,
     "recoveredFromHistory": false,
     "recoveryCompletedAt": "2026-08-14T05:57:52.118Z",
@@ -320996,12 +318785,12 @@
         ]
       }
     ],
-    "contentFingerprint": "fa012f2f40eee8cd8a3b1e76a0685d7be28081ec7397a2a2b97b15126cbf6636",
-    "websiteFingerprint": "b328e813991bf68e54a1ee7a6c570f007a3800cd7af34b726df892ead97c21a5",
+    "contentFingerprint": "09cc3dc6f5bd8eb4d0b54ab80488bc30b6c0b3ad7d9e0c3a1714c58c7b6b7cf9",
+    "websiteFingerprint": "56af9a80891e233337b781f3787ce5bbafbb3946ca797992038f6d2df16bf586",
     "rawFingerprints": {
       "raw:README.md": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/README.md",
-        "checkedAt": "2026-12-19T02:18:24.059Z",
+        "checkedAt": "2026-12-19T08:03:51.733Z",
         "status": "ok",
         "length": 5983979,
         "fingerprint": "65a1ad0ccaa602d019c46242c474e24ea560896bd0c4a856c3a7418a868b173d",
@@ -321010,7 +318799,7 @@
       },
       "raw:README.zh.md": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/README.zh.md",
-        "checkedAt": "2026-12-19T02:18:24.059Z",
+        "checkedAt": "2026-12-19T08:03:51.733Z",
         "status": "ok",
         "length": 3220759,
         "fingerprint": "39cf42f12c1053a996ac1140714e1d0f621d71f8d0f69f231f298df2c51e925c",
@@ -321019,7 +318808,7 @@
       },
       "raw:docs/index.html": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/index.html",
-        "checkedAt": "2026-12-19T02:18:24.059Z",
+        "checkedAt": "2026-12-19T08:03:51.733Z",
         "status": "failed",
         "length": 14,
         "fingerprint": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
@@ -321028,7 +318817,7 @@
       },
       "raw:docs/zh/index.html": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/zh/index.html",
-        "checkedAt": "2026-12-19T02:18:24.059Z",
+        "checkedAt": "2026-12-19T08:03:51.733Z",
         "status": "failed",
         "length": 14,
         "fingerprint": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
@@ -321037,7 +318826,7 @@
       },
       "raw:docs/sitemap.xml": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/sitemap.xml",
-        "checkedAt": "2026-12-19T02:18:24.059Z",
+        "checkedAt": "2026-12-19T08:03:51.733Z",
         "status": "failed",
         "length": 14,
         "fingerprint": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
@@ -321046,7 +318835,7 @@
       },
       "raw:docs/feed.xml": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/feed.xml",
-        "checkedAt": "2026-12-19T02:18:24.059Z",
+        "checkedAt": "2026-12-19T08:03:51.733Z",
         "status": "failed",
         "length": 14,
         "fingerprint": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
@@ -321055,7 +318844,7 @@
       },
       "raw:docs/zh/feed.xml": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/zh/feed.xml",
-        "checkedAt": "2026-12-19T02:18:24.059Z",
+        "checkedAt": "2026-12-19T08:03:51.733Z",
         "status": "failed",
         "length": 14,
         "fingerprint": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
@@ -321064,7 +318853,7 @@
       },
       "raw:docs/plugins.json": {
         "url": "https://raw.githubusercontent.com/awesome-dsh-plugin/awesome-dsh-plugin/main/docs/plugins.json",
-        "checkedAt": "2026-12-19T02:18:24.059Z",
+        "checkedAt": "2026-12-19T08:03:51.733Z",
         "status": "failed",
         "length": 14,
         "fingerprint": "d5558cd419c8d46bdc958064cb97f963d1ea793866414c025906ec15033512ed",
@@ -321081,7 +318870,7 @@
       "sitemap": {
         "reachable": true,
         "status": 200,
-        "indexedPages": 3346,
+        "indexedPages": 3386,
         "urls": [
           "https://awesome-dsh-plugin.com/",
           "https://awesome-dsh-plugin.com/zh/",
@@ -321197,6 +318986,7 @@
           "https://awesome-dsh-plugin.com/p/chenxiachan/thoughtdag--dsh/",
           "https://awesome-dsh-plugin.com/p/ChenYiming-aaa/dsh-ui-ux-pro-max/",
           "https://awesome-dsh-plugin.com/p/ChimeSky/dsh-a2ui/",
+          "https://awesome-dsh-plugin.com/p/Choi-Peng/dsh-footer-order/",
           "https://awesome-dsh-plugin.com/p/CVEO/dsh-digital-earth/",
           "https://awesome-dsh-plugin.com/p/DamonKoy/dsh-web-ui--packages-dsh-aionui-panel/",
           "https://awesome-dsh-plugin.com/p/DamonKoy/dsh-web-ui--packages-dsh-liangshen/",
@@ -321283,17 +319073,17 @@
           "https://awesome-dsh-plugin.com/p/lukeinx/dsh-workboard/",
           "https://awesome-dsh-plugin.com/p/lukstei/dsh-plugins--packages-dsh-client-favicon/",
           "https://awesome-dsh-plugin.com/p/lukstei/dsh-plugins--packages-dsh-client-kanban/",
+          "https://awesome-dsh-plugin.com/p/lukstei/dsh-plugins--packages-dsh-client-split-view/",
           "https://awesome-dsh-plugin.com/p/luoshuizhiwei/dsh-desktop-restart/",
           "https://awesome-dsh-plugin.com/p/lxj5820/dsh-boot-animation/",
           "https://awesome-dsh-plugin.com/p/LyaxZ/dsh-fonttune/",
-          "https://awesome-dsh-plugin.com/p/LyaxZ/dsh-quick-toc/",
           "https://awesome-dsh-plugin.com/p/lyhue1991/dsh-soup/",
           "https://awesome-dsh-plugin.com/p/Lzh3070/dsh-file-review-tab/",
           "https://awesome-dsh-plugin.com/p/magian1127/deepseek-harness-zh_pro/",
+          "https://awesome-dsh-plugin.com/p/MaxBill/dsh-file-explorer/",
           "https://awesome-dsh-plugin.com/p/Meredith2328/dsh-sticky-note/",
           "https://awesome-dsh-plugin.com/p/Merziller/prompt-fusion/",
           "https://awesome-dsh-plugin.com/p/MeteorNOX/DeepSeek-Balance-Whale-Widget/",
-          "https://awesome-dsh-plugin.com/p/mhlywxl/dsh-split-workspace/",
           "https://awesome-dsh-plugin.com/p/MichengAI/dsh-codex-ui/",
           "https://awesome-dsh-plugin.com/p/Microqian2th/dsh-codex-effort-slider/",
           "https://awesome-dsh-plugin.com/p/Mombrane/dsh-subagent-monitor/",
@@ -321326,7 +319116,6 @@
           "https://awesome-dsh-plugin.com/p/SnowCrescenter-tech/dsh-milestone/",
           "https://awesome-dsh-plugin.com/p/songoao25/dsh-bottom-info-bar--plugin/",
           "https://awesome-dsh-plugin.com/p/SpookySandwich/dsh-plugin-smooth-stream/",
-          "https://awesome-dsh-plugin.com/p/surfishs/dsh-prompt-enhance/",
           "https://awesome-dsh-plugin.com/p/TaoruiLiu19/DSH-LLSA--packages-hud/",
           "https://awesome-dsh-plugin.com/p/taxueseek/dsh-files/",
           "https://awesome-dsh-plugin.com/p/tingfeng347/dsh-vscode-workbench/",
@@ -321514,7 +319303,6 @@
           "https://awesome-dsh-plugin.com/p/FishBottle7/opencode2dsh--packages-plugin/",
           "https://awesome-dsh-plugin.com/p/franksong2702/dsh-codex-connect/",
           "https://awesome-dsh-plugin.com/p/fu827707013/dsh-codebuddy-cli/",
-          "https://awesome-dsh-plugin.com/p/Gaudi-XIX/dsh-agy-cli/",
           "https://awesome-dsh-plugin.com/p/GooDAnDReaDY/dsh-clinebot/",
           "https://awesome-dsh-plugin.com/p/GooDAnDReaDY/dsh-key-rotation/",
           "https://awesome-dsh-plugin.com/p/GooDAnDReaDY/dsh-model-sync/",
@@ -321536,11 +319324,16 @@
           "https://awesome-dsh-plugin.com/p/KouzakiUmi/dsh-antigravity-acp/",
           "https://awesome-dsh-plugin.com/p/KouzakiUmi/dsh-volcengine-provider/",
           "https://awesome-dsh-plugin.com/p/lcestou/dsh-oh-my-claude/",
+          "https://awesome-dsh-plugin.com/p/lili-luo/dsh-plugin-bundle--dsh-llm-antigravity-acp/",
+          "https://awesome-dsh-plugin.com/p/lili-luo/dsh-plugin-bundle--dsh-llm-devin-acp/",
+          "https://awesome-dsh-plugin.com/p/lili-luo/dsh-plugin-bundle--dsh-llm-dumate/",
+          "https://awesome-dsh-plugin.com/p/LingMowen/dsh-magpie-hub/",
           "https://awesome-dsh-plugin.com/p/LiZhenNet/dsh-antigravity/",
           "https://awesome-dsh-plugin.com/p/lninghaha/dsh-coding-subscription-oauth/",
           "https://awesome-dsh-plugin.com/p/lujianjun19/dsh-llm-github-copilot/",
           "https://awesome-dsh-plugin.com/p/Mars-Sea/dsh-commandcode-provider/",
           "https://awesome-dsh-plugin.com/p/masknull/dsh-qoder-connect/",
+          "https://awesome-dsh-plugin.com/p/mhlywxl/dsh-think-effort/",
           "https://awesome-dsh-plugin.com/p/mo-n/dsh-provider-qoder/",
           "https://awesome-dsh-plugin.com/p/modelgo/dsh-modelgo-provider/",
           "https://awesome-dsh-plugin.com/p/MorseWayne/dsh-agy-acp/",
@@ -321627,12 +319420,14 @@
           "https://awesome-dsh-plugin.com/p/1420079678-ctrl/agent-body--workspace-plugins-dsh-zero-residence/",
           "https://awesome-dsh-plugin.com/p/1Lany2a/dsh-post-owner--plugins-dsh-domain-bridge/",
           "https://awesome-dsh-plugin.com/p/240xu/dsh-message-ops/",
+          "https://awesome-dsh-plugin.com/p/angel291592/dsh-myintent/",
           "https://awesome-dsh-plugin.com/p/Anionex/dsh-turn-rewind/",
           "https://awesome-dsh-plugin.com/p/Anlerway/dsh-session-navigator/",
           "https://awesome-dsh-plugin.com/p/baixianger/dsh-chat/",
           "https://awesome-dsh-plugin.com/p/BananaSoldier01/dsh-tidychat/",
           "https://awesome-dsh-plugin.com/p/baosfeng/my-dsh-plugins--plugins-dsh-my-opencode-session-header/",
           "https://awesome-dsh-plugin.com/p/better-er/dsh-pause/",
+          "https://awesome-dsh-plugin.com/p/BlueOcean3214/dsh-handoff-session/",
           "https://awesome-dsh-plugin.com/p/Cerbur/clutch-dsh--packages-clutch-dsh-title/",
           "https://awesome-dsh-plugin.com/p/Chael-Chael/dsh-reference-anything/",
           "https://awesome-dsh-plugin.com/p/Chang-Tong/dsh-unified-context/",
@@ -321672,6 +319467,7 @@
           "https://awesome-dsh-plugin.com/p/liangmianya/dsh-synapse/",
           "https://awesome-dsh-plugin.com/p/lij0000-arch/dsh-workspace-migrate/",
           "https://awesome-dsh-plugin.com/p/limbo947/dsh-recall-plugin/",
+          "https://awesome-dsh-plugin.com/p/lingda-ai/dsh-plugin-replay/",
           "https://awesome-dsh-plugin.com/p/lsz-asd/dsh-plugin-session-delete/",
           "https://awesome-dsh-plugin.com/p/lukstei/dsh-plugins--packages-dsh-scratch-dir/",
           "https://awesome-dsh-plugin.com/p/lukstei/dsh-plugins--packages-dsh-session-handoff/",
@@ -321745,6 +319541,7 @@
           "https://awesome-dsh-plugin.com/p/Breeze136/dsh-kb-rag--npm-package/",
           "https://awesome-dsh-plugin.com/p/bufan528/dsh-longterm-memory/",
           "https://awesome-dsh-plugin.com/p/Catwb/dsh-solution-ledger/",
+          "https://awesome-dsh-plugin.com/p/CooperZhuang/dsh-plugins-cooper-custom--packages-dsh-cross-memory/",
           "https://awesome-dsh-plugin.com/p/csyangwen/dsh-memory-evolve/",
           "https://awesome-dsh-plugin.com/p/dafantong01/dsh-memory-palace/",
           "https://awesome-dsh-plugin.com/p/danshuyue/dsh-agent-soul/",
@@ -321761,6 +319558,7 @@
           "https://awesome-dsh-plugin.com/p/EscapeKarma/dsh-memory-evolve/",
           "https://awesome-dsh-plugin.com/p/EternalNight996/dsh-memory-eternal/",
           "https://awesome-dsh-plugin.com/p/EternalNight996/memory-eternal/",
+          "https://awesome-dsh-plugin.com/p/EvoMap/evolver-agent-plugin--hosts-dsh-dist/",
           "https://awesome-dsh-plugin.com/p/fangqiuci/feiyu-brain/",
           "https://awesome-dsh-plugin.com/p/Firefox2100/dsh-agentic-roleplay--packages-dsh-roleplay-state/",
           "https://awesome-dsh-plugin.com/p/freehul/sgme/",
@@ -321862,6 +319660,8 @@
           "https://awesome-dsh-plugin.com/p/cherrchen/dsh-plugin-multi-root-workspace/",
           "https://awesome-dsh-plugin.com/p/CheshireJCat/blender/",
           "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-design/",
+          "https://awesome-dsh-plugin.com/p/cheso-ai-platform/dsh-cheso-translate/",
+          "https://awesome-dsh-plugin.com/p/Chsw-CC/dsh-lazy-tools/",
           "https://awesome-dsh-plugin.com/p/cobola/dsh-geo/",
           "https://awesome-dsh-plugin.com/p/cogito0823/dsh-motion/",
           "https://awesome-dsh-plugin.com/p/copylee711/dsh-academic/",
@@ -322064,6 +319864,7 @@
           "https://awesome-dsh-plugin.com/p/yikart/AiToEarn--skills-dsh-plugin-aitoearn/",
           "https://awesome-dsh-plugin.com/p/yjl9903/AnimeGarden--plugins-dsh/",
           "https://awesome-dsh-plugin.com/p/Yu-tao-Li/dsh-computer-use-win/",
+          "https://awesome-dsh-plugin.com/p/Yu-tao-Li/dsh-reference-checker/",
           "https://awesome-dsh-plugin.com/p/YunzhouLi-hub/dsh-overall-mcp/",
           "https://awesome-dsh-plugin.com/p/Yurzi/dsh-pdf-mineru/",
           "https://awesome-dsh-plugin.com/p/Yuuyuko-uu/dsh-bili-subagent/",
@@ -322129,6 +319930,7 @@
           "https://awesome-dsh-plugin.com/p/guohwa/dsh-plugin-image-workbench/",
           "https://awesome-dsh-plugin.com/p/Harm0ny-AI/Video2Agent--packages-dsh-video2agent/",
           "https://awesome-dsh-plugin.com/p/jing-hy/picturereader/",
+          "https://awesome-dsh-plugin.com/p/jx70/dsh-comfyui-link/",
           "https://awesome-dsh-plugin.com/p/jyh20030112/dsh-visual-plugin/",
           "https://awesome-dsh-plugin.com/p/kadaliao/dsh-images/",
           "https://awesome-dsh-plugin.com/p/kingcharleslzy-ai/dsh-qwen-studio/",
@@ -322144,6 +319946,7 @@
           "https://awesome-dsh-plugin.com/p/savinglighting/dsh-sd-bridge-guard/",
           "https://awesome-dsh-plugin.com/p/shet114513/dsh-streamvision/",
           "https://awesome-dsh-plugin.com/p/sunxin-ai/dsh-design-qa/",
+          "https://awesome-dsh-plugin.com/p/Tencent/workrally-for-dsh/",
           "https://awesome-dsh-plugin.com/p/Yang-wudi/dsh-video-gen/",
           "https://awesome-dsh-plugin.com/p/ysr666/dsh-vision-router/",
           "https://awesome-dsh-plugin.com/p/1624318455/dsh-plugin-tts/",
@@ -322181,6 +319984,7 @@
           "https://awesome-dsh-plugin.com/p/Ethereal-Space-one/code2kb-agent-toolkit/",
           "https://awesome-dsh-plugin.com/p/Geekhyt/dsh-markdown-studio/",
           "https://awesome-dsh-plugin.com/p/GGboya/dsh-paper-reader/",
+          "https://awesome-dsh-plugin.com/p/gifts1912/markdown-mindmap-inkmap--packages-harness/",
           "https://awesome-dsh-plugin.com/p/hairyf/dsh-office-kit/",
           "https://awesome-dsh-plugin.com/p/hanfang5057-byte/co-space--adapters-dsh/",
           "https://awesome-dsh-plugin.com/p/hanzhangzzz/dsh-diagram/",
@@ -322245,6 +320049,7 @@
           "https://awesome-dsh-plugin.com/p/PerryLink/dsh-plugin-guide/",
           "https://awesome-dsh-plugin.com/p/QingYunA/answer-me-with-html/",
           "https://awesome-dsh-plugin.com/p/qkycir-123/dsh-run2skill/",
+          "https://awesome-dsh-plugin.com/p/rj-yejianping/dsh-skill-pool/",
           "https://awesome-dsh-plugin.com/p/sagirimo/BioDSH--packages-dsh-biodsh/",
           "https://awesome-dsh-plugin.com/p/sandbaseai/sandbase-skills/",
           "https://awesome-dsh-plugin.com/p/SAXEM1997/dsh-ppt-master-wrapper/",
@@ -322310,6 +320115,7 @@
           "https://awesome-dsh-plugin.com/p/fan56/dsh-orchestrator/",
           "https://awesome-dsh-plugin.com/p/feigo313/dsh-leader/",
           "https://awesome-dsh-plugin.com/p/fengshenx/dsh-leader-agent/",
+          "https://awesome-dsh-plugin.com/p/floohubAI/worklog--plugins-dsh/",
           "https://awesome-dsh-plugin.com/p/fuhefei/dsh-sentinel/",
           "https://awesome-dsh-plugin.com/p/fujingzhai/youxia-dsh-plugins--dsh-pi-mode/",
           "https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/",
@@ -322323,7 +320129,6 @@
           "https://awesome-dsh-plugin.com/p/huangziyuan-general/dsh-novel-forge/",
           "https://awesome-dsh-plugin.com/p/hunmer/dsh-team-control--dsh-plugin/",
           "https://awesome-dsh-plugin.com/p/huxint/dsh-team/",
-          "https://awesome-dsh-plugin.com/p/ifrankwang/openspec-agents/",
           "https://awesome-dsh-plugin.com/p/ionaryu/dsh-swarm-board/",
           "https://awesome-dsh-plugin.com/p/ityyq777/dsh-workbench--packages-tasks/",
           "https://awesome-dsh-plugin.com/p/Jackywxsz/DSH-Creator/",
@@ -322378,6 +320183,7 @@
           "https://awesome-dsh-plugin.com/p/omnimux-ai/omnimux-client--plugins-plugins-omnimux-workflow/",
           "https://awesome-dsh-plugin.com/p/onesmash/dsh-reflex/",
           "https://awesome-dsh-plugin.com/p/orziz/odai--dsh-plugin/",
+          "https://awesome-dsh-plugin.com/p/oxmumu3/dsh-family-assistant/",
           "https://awesome-dsh-plugin.com/p/oxmumu3/dsh-project-companion/",
           "https://awesome-dsh-plugin.com/p/PensiveFei/deep-read-summarize/",
           "https://awesome-dsh-plugin.com/p/PerryLink/dsh-background-agents/",
@@ -322416,7 +320222,6 @@
           "https://awesome-dsh-plugin.com/p/xiebaiyuan/dsh-lead-mode/",
           "https://awesome-dsh-plugin.com/p/xx-hub/dsh-craft-your-textbook/",
           "https://awesome-dsh-plugin.com/p/yangdcm/dsh-expert-team/",
-          "https://awesome-dsh-plugin.com/p/yankeguo/dsh-devlead--packages-bundle/",
           "https://awesome-dsh-plugin.com/p/Yuuyuko-uu/dsh-speak-up/",
           "https://awesome-dsh-plugin.com/p/zaki-zeyi/dsh-follow/",
           "https://awesome-dsh-plugin.com/p/ZhuFrank/dsh-master-plugin--packages-dsh-master/",
@@ -322432,6 +320237,7 @@
           "https://awesome-dsh-plugin.com/p/DietCokewithSugar/dsh-user-experience/",
           "https://awesome-dsh-plugin.com/p/f-e-n-g-0531/dsh-code-review/",
           "https://awesome-dsh-plugin.com/p/f-e-n-g-0531/dsh-vcs/",
+          "https://awesome-dsh-plugin.com/p/gifts1912/ClaimDiff--packages-harness/",
           "https://awesome-dsh-plugin.com/p/GooDAnDReaDY/dsh-gitea/",
           "https://awesome-dsh-plugin.com/p/huanyu-a/dsh-profile-config-sync/",
           "https://awesome-dsh-plugin.com/p/ItQianChen/dsh-github-flow/",
@@ -322512,7 +320318,6 @@
           "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-mcp-registry/",
           "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-preset-doctor/",
           "https://awesome-dsh-plugin.com/p/EasonMWS/dsh-plugin-health/",
-          "https://awesome-dsh-plugin.com/p/f-e-n-g-0531/dsh-code-report/",
           "https://awesome-dsh-plugin.com/p/fakechris/dsh-harness-ops--plugins-dsh-restart-recover/",
           "https://awesome-dsh-plugin.com/p/first-fluke/oh-my-agent--integrations-dsh/",
           "https://awesome-dsh-plugin.com/p/Fishquito7/dsh-skill-mcp-panel/",
@@ -322529,8 +320334,10 @@
           "https://awesome-dsh-plugin.com/p/kanneiren/dsh-network-settings/",
           "https://awesome-dsh-plugin.com/p/Kide-Lee/dsh-locus-bridge/",
           "https://awesome-dsh-plugin.com/p/kirkchinese/harness-forge--packages-plugin/",
+          "https://awesome-dsh-plugin.com/p/Leonlee114514/dsh-better-debug/",
           "https://awesome-dsh-plugin.com/p/lire1131/dsh-undo-savepoint/",
           "https://awesome-dsh-plugin.com/p/loongsuite/dsh-plugin/",
+          "https://awesome-dsh-plugin.com/p/lukstei/dsh-plugins--packages-dsh-debug/",
           "https://awesome-dsh-plugin.com/p/lukstei/dsh-plugins--packages-dsh-log/",
           "https://awesome-dsh-plugin.com/p/memorax-ai/dsh-harmony/",
           "https://awesome-dsh-plugin.com/p/MichengAI/dsh-simplify/",
@@ -322538,6 +320345,7 @@
           "https://awesome-dsh-plugin.com/p/minivv/dsh-agent-skills/",
           "https://awesome-dsh-plugin.com/p/multica-ai/dsh-multica-runtime/",
           "https://awesome-dsh-plugin.com/p/muyuanjin/dsh-ptc-plus/",
+          "https://awesome-dsh-plugin.com/p/NamesMT/dsh-home-hosted/",
           "https://awesome-dsh-plugin.com/p/omdsh-dev/dsh-plugin-check/",
           "https://awesome-dsh-plugin.com/p/omdsh-dev/stent/",
           "https://awesome-dsh-plugin.com/p/PerryLink/dsh-fast/",
@@ -322659,6 +320467,7 @@
           "https://awesome-dsh-plugin.com/p/liguobao/ds-harness-remote/",
           "https://awesome-dsh-plugin.com/p/LinYanZhi/dsh-mesh--packages-dsh-mesh/",
           "https://awesome-dsh-plugin.com/p/llifco/dsh-plugin-reverse-proxy/",
+          "https://awesome-dsh-plugin.com/p/lukstei/dsh-plugins--packages-dsh-client-pwa/",
           "https://awesome-dsh-plugin.com/p/mexiaosqwq/dsh-web-mobile/",
           "https://awesome-dsh-plugin.com/p/mrRisega/dsh-remote--packages-dsh-remote-web/",
           "https://awesome-dsh-plugin.com/p/Mrsirlila/dsh-pocket-plus--plugin/",
@@ -322848,6 +320657,7 @@
           "https://awesome-dsh-plugin.com/zh/p/chenxiachan/thoughtdag--dsh/",
           "https://awesome-dsh-plugin.com/zh/p/ChenYiming-aaa/dsh-ui-ux-pro-max/",
           "https://awesome-dsh-plugin.com/zh/p/ChimeSky/dsh-a2ui/",
+          "https://awesome-dsh-plugin.com/zh/p/Choi-Peng/dsh-footer-order/",
           "https://awesome-dsh-plugin.com/zh/p/CVEO/dsh-digital-earth/",
           "https://awesome-dsh-plugin.com/zh/p/DamonKoy/dsh-web-ui--packages-dsh-aionui-panel/",
           "https://awesome-dsh-plugin.com/zh/p/DamonKoy/dsh-web-ui--packages-dsh-liangshen/",
@@ -322934,17 +320744,17 @@
           "https://awesome-dsh-plugin.com/zh/p/lukeinx/dsh-workboard/",
           "https://awesome-dsh-plugin.com/zh/p/lukstei/dsh-plugins--packages-dsh-client-favicon/",
           "https://awesome-dsh-plugin.com/zh/p/lukstei/dsh-plugins--packages-dsh-client-kanban/",
+          "https://awesome-dsh-plugin.com/zh/p/lukstei/dsh-plugins--packages-dsh-client-split-view/",
           "https://awesome-dsh-plugin.com/zh/p/luoshuizhiwei/dsh-desktop-restart/",
           "https://awesome-dsh-plugin.com/zh/p/lxj5820/dsh-boot-animation/",
           "https://awesome-dsh-plugin.com/zh/p/LyaxZ/dsh-fonttune/",
-          "https://awesome-dsh-plugin.com/zh/p/LyaxZ/dsh-quick-toc/",
           "https://awesome-dsh-plugin.com/zh/p/lyhue1991/dsh-soup/",
           "https://awesome-dsh-plugin.com/zh/p/Lzh3070/dsh-file-review-tab/",
           "https://awesome-dsh-plugin.com/zh/p/magian1127/deepseek-harness-zh_pro/",
+          "https://awesome-dsh-plugin.com/zh/p/MaxBill/dsh-file-explorer/",
           "https://awesome-dsh-plugin.com/zh/p/Meredith2328/dsh-sticky-note/",
           "https://awesome-dsh-plugin.com/zh/p/Merziller/prompt-fusion/",
           "https://awesome-dsh-plugin.com/zh/p/MeteorNOX/DeepSeek-Balance-Whale-Widget/",
-          "https://awesome-dsh-plugin.com/zh/p/mhlywxl/dsh-split-workspace/",
           "https://awesome-dsh-plugin.com/zh/p/MichengAI/dsh-codex-ui/",
           "https://awesome-dsh-plugin.com/zh/p/Microqian2th/dsh-codex-effort-slider/",
           "https://awesome-dsh-plugin.com/zh/p/Mombrane/dsh-subagent-monitor/",
@@ -322977,7 +320787,6 @@
           "https://awesome-dsh-plugin.com/zh/p/SnowCrescenter-tech/dsh-milestone/",
           "https://awesome-dsh-plugin.com/zh/p/songoao25/dsh-bottom-info-bar--plugin/",
           "https://awesome-dsh-plugin.com/zh/p/SpookySandwich/dsh-plugin-smooth-stream/",
-          "https://awesome-dsh-plugin.com/zh/p/surfishs/dsh-prompt-enhance/",
           "https://awesome-dsh-plugin.com/zh/p/TaoruiLiu19/DSH-LLSA--packages-hud/",
           "https://awesome-dsh-plugin.com/zh/p/taxueseek/dsh-files/",
           "https://awesome-dsh-plugin.com/zh/p/tingfeng347/dsh-vscode-workbench/",
@@ -323165,7 +320974,6 @@
           "https://awesome-dsh-plugin.com/zh/p/FishBottle7/opencode2dsh--packages-plugin/",
           "https://awesome-dsh-plugin.com/zh/p/franksong2702/dsh-codex-connect/",
           "https://awesome-dsh-plugin.com/zh/p/fu827707013/dsh-codebuddy-cli/",
-          "https://awesome-dsh-plugin.com/zh/p/Gaudi-XIX/dsh-agy-cli/",
           "https://awesome-dsh-plugin.com/zh/p/GooDAnDReaDY/dsh-clinebot/",
           "https://awesome-dsh-plugin.com/zh/p/GooDAnDReaDY/dsh-key-rotation/",
           "https://awesome-dsh-plugin.com/zh/p/GooDAnDReaDY/dsh-model-sync/",
@@ -323187,11 +320995,16 @@
           "https://awesome-dsh-plugin.com/zh/p/KouzakiUmi/dsh-antigravity-acp/",
           "https://awesome-dsh-plugin.com/zh/p/KouzakiUmi/dsh-volcengine-provider/",
           "https://awesome-dsh-plugin.com/zh/p/lcestou/dsh-oh-my-claude/",
+          "https://awesome-dsh-plugin.com/zh/p/lili-luo/dsh-plugin-bundle--dsh-llm-antigravity-acp/",
+          "https://awesome-dsh-plugin.com/zh/p/lili-luo/dsh-plugin-bundle--dsh-llm-devin-acp/",
+          "https://awesome-dsh-plugin.com/zh/p/lili-luo/dsh-plugin-bundle--dsh-llm-dumate/",
+          "https://awesome-dsh-plugin.com/zh/p/LingMowen/dsh-magpie-hub/",
           "https://awesome-dsh-plugin.com/zh/p/LiZhenNet/dsh-antigravity/",
           "https://awesome-dsh-plugin.com/zh/p/lninghaha/dsh-coding-subscription-oauth/",
           "https://awesome-dsh-plugin.com/zh/p/lujianjun19/dsh-llm-github-copilot/",
           "https://awesome-dsh-plugin.com/zh/p/Mars-Sea/dsh-commandcode-provider/",
           "https://awesome-dsh-plugin.com/zh/p/masknull/dsh-qoder-connect/",
+          "https://awesome-dsh-plugin.com/zh/p/mhlywxl/dsh-think-effort/",
           "https://awesome-dsh-plugin.com/zh/p/mo-n/dsh-provider-qoder/",
           "https://awesome-dsh-plugin.com/zh/p/modelgo/dsh-modelgo-provider/",
           "https://awesome-dsh-plugin.com/zh/p/MorseWayne/dsh-agy-acp/",
@@ -323278,12 +321091,14 @@
           "https://awesome-dsh-plugin.com/zh/p/1420079678-ctrl/agent-body--workspace-plugins-dsh-zero-residence/",
           "https://awesome-dsh-plugin.com/zh/p/1Lany2a/dsh-post-owner--plugins-dsh-domain-bridge/",
           "https://awesome-dsh-plugin.com/zh/p/240xu/dsh-message-ops/",
+          "https://awesome-dsh-plugin.com/zh/p/angel291592/dsh-myintent/",
           "https://awesome-dsh-plugin.com/zh/p/Anionex/dsh-turn-rewind/",
           "https://awesome-dsh-plugin.com/zh/p/Anlerway/dsh-session-navigator/",
           "https://awesome-dsh-plugin.com/zh/p/baixianger/dsh-chat/",
           "https://awesome-dsh-plugin.com/zh/p/BananaSoldier01/dsh-tidychat/",
           "https://awesome-dsh-plugin.com/zh/p/baosfeng/my-dsh-plugins--plugins-dsh-my-opencode-session-header/",
           "https://awesome-dsh-plugin.com/zh/p/better-er/dsh-pause/",
+          "https://awesome-dsh-plugin.com/zh/p/BlueOcean3214/dsh-handoff-session/",
           "https://awesome-dsh-plugin.com/zh/p/Cerbur/clutch-dsh--packages-clutch-dsh-title/",
           "https://awesome-dsh-plugin.com/zh/p/Chael-Chael/dsh-reference-anything/",
           "https://awesome-dsh-plugin.com/zh/p/Chang-Tong/dsh-unified-context/",
@@ -323323,6 +321138,7 @@
           "https://awesome-dsh-plugin.com/zh/p/liangmianya/dsh-synapse/",
           "https://awesome-dsh-plugin.com/zh/p/lij0000-arch/dsh-workspace-migrate/",
           "https://awesome-dsh-plugin.com/zh/p/limbo947/dsh-recall-plugin/",
+          "https://awesome-dsh-plugin.com/zh/p/lingda-ai/dsh-plugin-replay/",
           "https://awesome-dsh-plugin.com/zh/p/lsz-asd/dsh-plugin-session-delete/",
           "https://awesome-dsh-plugin.com/zh/p/lukstei/dsh-plugins--packages-dsh-scratch-dir/",
           "https://awesome-dsh-plugin.com/zh/p/lukstei/dsh-plugins--packages-dsh-session-handoff/",
@@ -323396,6 +321212,7 @@
           "https://awesome-dsh-plugin.com/zh/p/Breeze136/dsh-kb-rag--npm-package/",
           "https://awesome-dsh-plugin.com/zh/p/bufan528/dsh-longterm-memory/",
           "https://awesome-dsh-plugin.com/zh/p/Catwb/dsh-solution-ledger/",
+          "https://awesome-dsh-plugin.com/zh/p/CooperZhuang/dsh-plugins-cooper-custom--packages-dsh-cross-memory/",
           "https://awesome-dsh-plugin.com/zh/p/csyangwen/dsh-memory-evolve/",
           "https://awesome-dsh-plugin.com/zh/p/dafantong01/dsh-memory-palace/",
           "https://awesome-dsh-plugin.com/zh/p/danshuyue/dsh-agent-soul/",
@@ -323412,6 +321229,7 @@
           "https://awesome-dsh-plugin.com/zh/p/EscapeKarma/dsh-memory-evolve/",
           "https://awesome-dsh-plugin.com/zh/p/EternalNight996/dsh-memory-eternal/",
           "https://awesome-dsh-plugin.com/zh/p/EternalNight996/memory-eternal/",
+          "https://awesome-dsh-plugin.com/zh/p/EvoMap/evolver-agent-plugin--hosts-dsh-dist/",
           "https://awesome-dsh-plugin.com/zh/p/fangqiuci/feiyu-brain/",
           "https://awesome-dsh-plugin.com/zh/p/Firefox2100/dsh-agentic-roleplay--packages-dsh-roleplay-state/",
           "https://awesome-dsh-plugin.com/zh/p/freehul/sgme/",
@@ -323513,6 +321331,8 @@
           "https://awesome-dsh-plugin.com/zh/p/cherrchen/dsh-plugin-multi-root-workspace/",
           "https://awesome-dsh-plugin.com/zh/p/CheshireJCat/blender/",
           "https://awesome-dsh-plugin.com/zh/p/cheso-ai-platform/dsh-cheso-design/",
+          "https://awesome-dsh-plugin.com/zh/p/cheso-ai-platform/dsh-cheso-translate/",
+          "https://awesome-dsh-plugin.com/zh/p/Chsw-CC/dsh-lazy-tools/",
           "https://awesome-dsh-plugin.com/zh/p/cobola/dsh-geo/",
           "https://awesome-dsh-plugin.com/zh/p/cogito0823/dsh-motion/",
           "https://awesome-dsh-plugin.com/zh/p/copylee711/dsh-academic/",
@@ -323715,6 +321535,7 @@
           "https://awesome-dsh-plugin.com/zh/p/yikart/AiToEarn--skills-dsh-plugin-aitoearn/",
           "https://awesome-dsh-plugin.com/zh/p/yjl9903/AnimeGarden--plugins-dsh/",
           "https://awesome-dsh-plugin.com/zh/p/Yu-tao-Li/dsh-computer-use-win/",
+          "https://awesome-dsh-plugin.com/zh/p/Yu-tao-Li/dsh-reference-checker/",
           "https://awesome-dsh-plugin.com/zh/p/YunzhouLi-hub/dsh-overall-mcp/",
           "https://awesome-dsh-plugin.com/zh/p/Yurzi/dsh-pdf-mineru/",
           "https://awesome-dsh-plugin.com/zh/p/Yuuyuko-uu/dsh-bili-subagent/",
@@ -323780,6 +321601,7 @@
           "https://awesome-dsh-plugin.com/zh/p/guohwa/dsh-plugin-image-workbench/",
           "https://awesome-dsh-plugin.com/zh/p/Harm0ny-AI/Video2Agent--packages-dsh-video2agent/",
           "https://awesome-dsh-plugin.com/zh/p/jing-hy/picturereader/",
+          "https://awesome-dsh-plugin.com/zh/p/jx70/dsh-comfyui-link/",
           "https://awesome-dsh-plugin.com/zh/p/jyh20030112/dsh-visual-plugin/",
           "https://awesome-dsh-plugin.com/zh/p/kadaliao/dsh-images/",
           "https://awesome-dsh-plugin.com/zh/p/kingcharleslzy-ai/dsh-qwen-studio/",
@@ -323795,6 +321617,7 @@
           "https://awesome-dsh-plugin.com/zh/p/savinglighting/dsh-sd-bridge-guard/",
           "https://awesome-dsh-plugin.com/zh/p/shet114513/dsh-streamvision/",
           "https://awesome-dsh-plugin.com/zh/p/sunxin-ai/dsh-design-qa/",
+          "https://awesome-dsh-plugin.com/zh/p/Tencent/workrally-for-dsh/",
           "https://awesome-dsh-plugin.com/zh/p/Yang-wudi/dsh-video-gen/",
           "https://awesome-dsh-plugin.com/zh/p/ysr666/dsh-vision-router/",
           "https://awesome-dsh-plugin.com/zh/p/1624318455/dsh-plugin-tts/",
@@ -323832,6 +321655,7 @@
           "https://awesome-dsh-plugin.com/zh/p/Ethereal-Space-one/code2kb-agent-toolkit/",
           "https://awesome-dsh-plugin.com/zh/p/Geekhyt/dsh-markdown-studio/",
           "https://awesome-dsh-plugin.com/zh/p/GGboya/dsh-paper-reader/",
+          "https://awesome-dsh-plugin.com/zh/p/gifts1912/markdown-mindmap-inkmap--packages-harness/",
           "https://awesome-dsh-plugin.com/zh/p/hairyf/dsh-office-kit/",
           "https://awesome-dsh-plugin.com/zh/p/hanfang5057-byte/co-space--adapters-dsh/",
           "https://awesome-dsh-plugin.com/zh/p/hanzhangzzz/dsh-diagram/",
@@ -323896,6 +321720,7 @@
           "https://awesome-dsh-plugin.com/zh/p/PerryLink/dsh-plugin-guide/",
           "https://awesome-dsh-plugin.com/zh/p/QingYunA/answer-me-with-html/",
           "https://awesome-dsh-plugin.com/zh/p/qkycir-123/dsh-run2skill/",
+          "https://awesome-dsh-plugin.com/zh/p/rj-yejianping/dsh-skill-pool/",
           "https://awesome-dsh-plugin.com/zh/p/sagirimo/BioDSH--packages-dsh-biodsh/",
           "https://awesome-dsh-plugin.com/zh/p/sandbaseai/sandbase-skills/",
           "https://awesome-dsh-plugin.com/zh/p/SAXEM1997/dsh-ppt-master-wrapper/",
@@ -323961,6 +321786,7 @@
           "https://awesome-dsh-plugin.com/zh/p/fan56/dsh-orchestrator/",
           "https://awesome-dsh-plugin.com/zh/p/feigo313/dsh-leader/",
           "https://awesome-dsh-plugin.com/zh/p/fengshenx/dsh-leader-agent/",
+          "https://awesome-dsh-plugin.com/zh/p/floohubAI/worklog--plugins-dsh/",
           "https://awesome-dsh-plugin.com/zh/p/fuhefei/dsh-sentinel/",
           "https://awesome-dsh-plugin.com/zh/p/fujingzhai/youxia-dsh-plugins--dsh-pi-mode/",
           "https://awesome-dsh-plugin.com/zh/p/gluztm/dsh-chief/",
@@ -323974,7 +321800,6 @@
           "https://awesome-dsh-plugin.com/zh/p/huangziyuan-general/dsh-novel-forge/",
           "https://awesome-dsh-plugin.com/zh/p/hunmer/dsh-team-control--dsh-plugin/",
           "https://awesome-dsh-plugin.com/zh/p/huxint/dsh-team/",
-          "https://awesome-dsh-plugin.com/zh/p/ifrankwang/openspec-agents/",
           "https://awesome-dsh-plugin.com/zh/p/ionaryu/dsh-swarm-board/",
           "https://awesome-dsh-plugin.com/zh/p/ityyq777/dsh-workbench--packages-tasks/",
           "https://awesome-dsh-plugin.com/zh/p/Jackywxsz/DSH-Creator/",
@@ -324029,6 +321854,7 @@
           "https://awesome-dsh-plugin.com/zh/p/omnimux-ai/omnimux-client--plugins-plugins-omnimux-workflow/",
           "https://awesome-dsh-plugin.com/zh/p/onesmash/dsh-reflex/",
           "https://awesome-dsh-plugin.com/zh/p/orziz/odai--dsh-plugin/",
+          "https://awesome-dsh-plugin.com/zh/p/oxmumu3/dsh-family-assistant/",
           "https://awesome-dsh-plugin.com/zh/p/oxmumu3/dsh-project-companion/",
           "https://awesome-dsh-plugin.com/zh/p/PensiveFei/deep-read-summarize/",
           "https://awesome-dsh-plugin.com/zh/p/PerryLink/dsh-background-agents/",
@@ -324067,7 +321893,6 @@
           "https://awesome-dsh-plugin.com/zh/p/xiebaiyuan/dsh-lead-mode/",
           "https://awesome-dsh-plugin.com/zh/p/xx-hub/dsh-craft-your-textbook/",
           "https://awesome-dsh-plugin.com/zh/p/yangdcm/dsh-expert-team/",
-          "https://awesome-dsh-plugin.com/zh/p/yankeguo/dsh-devlead--packages-bundle/",
           "https://awesome-dsh-plugin.com/zh/p/Yuuyuko-uu/dsh-speak-up/",
           "https://awesome-dsh-plugin.com/zh/p/zaki-zeyi/dsh-follow/",
           "https://awesome-dsh-plugin.com/zh/p/ZhuFrank/dsh-master-plugin--packages-dsh-master/",
@@ -324083,6 +321908,7 @@
           "https://awesome-dsh-plugin.com/zh/p/DietCokewithSugar/dsh-user-experience/",
           "https://awesome-dsh-plugin.com/zh/p/f-e-n-g-0531/dsh-code-review/",
           "https://awesome-dsh-plugin.com/zh/p/f-e-n-g-0531/dsh-vcs/",
+          "https://awesome-dsh-plugin.com/zh/p/gifts1912/ClaimDiff--packages-harness/",
           "https://awesome-dsh-plugin.com/zh/p/GooDAnDReaDY/dsh-gitea/",
           "https://awesome-dsh-plugin.com/zh/p/huanyu-a/dsh-profile-config-sync/",
           "https://awesome-dsh-plugin.com/zh/p/ItQianChen/dsh-github-flow/",
@@ -324163,7 +321989,6 @@
           "https://awesome-dsh-plugin.com/zh/p/drscrewdriver/dsh-mcp-registry/",
           "https://awesome-dsh-plugin.com/zh/p/drscrewdriver/dsh-preset-doctor/",
           "https://awesome-dsh-plugin.com/zh/p/EasonMWS/dsh-plugin-health/",
-          "https://awesome-dsh-plugin.com/zh/p/f-e-n-g-0531/dsh-code-report/",
           "https://awesome-dsh-plugin.com/zh/p/fakechris/dsh-harness-ops--plugins-dsh-restart-recover/",
           "https://awesome-dsh-plugin.com/zh/p/first-fluke/oh-my-agent--integrations-dsh/",
           "https://awesome-dsh-plugin.com/zh/p/Fishquito7/dsh-skill-mcp-panel/",
@@ -324180,8 +322005,10 @@
           "https://awesome-dsh-plugin.com/zh/p/kanneiren/dsh-network-settings/",
           "https://awesome-dsh-plugin.com/zh/p/Kide-Lee/dsh-locus-bridge/",
           "https://awesome-dsh-plugin.com/zh/p/kirkchinese/harness-forge--packages-plugin/",
+          "https://awesome-dsh-plugin.com/zh/p/Leonlee114514/dsh-better-debug/",
           "https://awesome-dsh-plugin.com/zh/p/lire1131/dsh-undo-savepoint/",
           "https://awesome-dsh-plugin.com/zh/p/loongsuite/dsh-plugin/",
+          "https://awesome-dsh-plugin.com/zh/p/lukstei/dsh-plugins--packages-dsh-debug/",
           "https://awesome-dsh-plugin.com/zh/p/lukstei/dsh-plugins--packages-dsh-log/",
           "https://awesome-dsh-plugin.com/zh/p/memorax-ai/dsh-harmony/",
           "https://awesome-dsh-plugin.com/zh/p/MichengAI/dsh-simplify/",
@@ -324189,6 +322016,7 @@
           "https://awesome-dsh-plugin.com/zh/p/minivv/dsh-agent-skills/",
           "https://awesome-dsh-plugin.com/zh/p/multica-ai/dsh-multica-runtime/",
           "https://awesome-dsh-plugin.com/zh/p/muyuanjin/dsh-ptc-plus/",
+          "https://awesome-dsh-plugin.com/zh/p/NamesMT/dsh-home-hosted/",
           "https://awesome-dsh-plugin.com/zh/p/omdsh-dev/dsh-plugin-check/",
           "https://awesome-dsh-plugin.com/zh/p/omdsh-dev/stent/",
           "https://awesome-dsh-plugin.com/zh/p/PerryLink/dsh-fast/",
@@ -324310,6 +322138,7 @@
           "https://awesome-dsh-plugin.com/zh/p/liguobao/ds-harness-remote/",
           "https://awesome-dsh-plugin.com/zh/p/LinYanZhi/dsh-mesh--packages-dsh-mesh/",
           "https://awesome-dsh-plugin.com/zh/p/llifco/dsh-plugin-reverse-proxy/",
+          "https://awesome-dsh-plugin.com/zh/p/lukstei/dsh-plugins--packages-dsh-client-pwa/",
           "https://awesome-dsh-plugin.com/zh/p/mexiaosqwq/dsh-web-mobile/",
           "https://awesome-dsh-plugin.com/zh/p/mrRisega/dsh-remote--packages-dsh-remote-web/",
           "https://awesome-dsh-plugin.com/zh/p/Mrsirlila/dsh-pocket-plus--plugin/",
@@ -324498,7 +322327,7 @@
         "copyInstall": true,
         "installEntry": true
       },
-      "pluginDetailPages": 1651
+      "pluginDetailPages": 1671
     },
     "apiStatus": "ok"
   },
@@ -324555,9 +322384,9 @@
     "historicalSnapshotCount": 24,
     "source": {
       "catalog": "data/catalog-v2.json",
-      "checkedAt": "2026-12-19T02:18:24.059Z",
-      "updatedAt": "2026-12-19T02:17:01.262Z",
-      "sourceCommit": "6110449818657ddfd3d548afd1648d90955754ae246ecdce2055b0ae3baffa3f",
+      "checkedAt": "2026-12-19T08:03:51.733Z",
+      "updatedAt": "2026-12-19T08:02:36.212Z",
+      "sourceCommit": "b1ba1d7b4bcdde4337e9d4a5c4d6702fe31b6c9a316de7869e526a5b1a983d1c",
       "siteRoot": "/Users/wangyidong/project/deepseek-plugin-store-site",
       "siteSourceAvailable": false,
       "siteCatalogPluginCount": null
@@ -324591,16 +322420,15 @@
     }
   ],
   "change": {
-    "commitChanged": true,
+    "commitChanged": false,
     "websiteChanged": true,
     "contentChanged": true,
-    "previousCommit": "41e5d5db0f501d718ce028dfe0e0dee8b1e263b0",
-    "previousContentFingerprint": "6440d1f7ea0b2e3c8911a8d404866e887fc7960ecaec2e696a89cd4292ce45e1",
+    "previousCommit": "edb224dca23869b2220cf6bc55975a50bf853256",
+    "previousContentFingerprint": "fa012f2f40eee8cd8a3b1e76a0685d7be28081ec7397a2a2b97b15126cbf6636",
     "summary": [
-      "148 new upstream commits",
       "website home fingerprint changed",
       "raw or website content fingerprint changed",
-      "metrics changed: stars 26855 -> 26856, forks 11864 -> 11870, pluginEntries 16300 -> 16390, indexedPages 3348 -> 3346"
+      "metrics changed: stars 26856 -> 26871, forks 11870 -> 11890, indexedPages 3346 -> 3386"
     ]
   },
   "processing": {
@@ -388850,13 +386678,6 @@
   ],
   "history": [
     {
-      "checkedAt": "2026-11-29T01:23:57.042Z",
-      "contentFingerprint": "b2feb5867b48d0517474b26b4ed386a5883f4f256640c73c0922bfcecd965384",
-      "upstreamCommit": "72c0d1253ea3fd60e88217d2719b567844c4e306",
-      "status": "partial",
-      "summary": "4 new upstream commits; website home fingerprint changed; raw or website content fingerprint changed; metrics changed: stars 25827 -> 25828, forks 10050 -> 10059, pluginEntries 13752 -> 13753, indexedPages 27494 -> 27556"
-    },
-    {
       "checkedAt": "2026-11-29T08:54:54.056Z",
       "contentFingerprint": "a61391173f8c19caeacee3a5fd1d9f1a2478ee9f70339f00c68a6a5b92e70748",
       "upstreamCommit": "72c0d1253ea3fd60e88217d2719b567844c4e306",
@@ -389016,6 +386837,13 @@
       "upstreamCommit": "edb224dca23869b2220cf6bc55975a50bf853256",
       "status": "partial",
       "summary": "148 new upstream commits; website home fingerprint changed; raw or website content fingerprint changed; metrics changed: stars 26855 -> 26856, forks 11864 -> 11870, pluginEntries 16300 -> 16390, indexedPages 3348 -> 3346"
+    },
+    {
+      "checkedAt": "2026-12-19T08:03:51.733Z",
+      "contentFingerprint": "09cc3dc6f5bd8eb4d0b54ab80488bc30b6c0b3ad7d9e0c3a1714c58c7b6b7cf9",
+      "upstreamCommit": "edb224dca23869b2220cf6bc55975a50bf853256",
+      "status": "partial",
+      "summary": "website home fingerprint changed; raw or website content fingerprint changed; metrics changed: stars 26856 -> 26871, forks 11870 -> 11890, indexedPages 3346 -> 3386"
     }
   ]
 }
